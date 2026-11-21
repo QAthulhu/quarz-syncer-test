@@ -2,7 +2,7 @@
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
 created: 2024-08-29T21:18:19.638Z
-modified: 2026-11-21T15:02:58.057Z
+modified: 2026-11-21T15:10:48.989Z
 cssclasses:
   - keep-loaded
 ---
@@ -21,16 +21,17 @@ cssclasses:
 >
 > ###### Geography
 >
-> Type |  Stat |
-> \---|---|
-> Type | City |
-> Region | [[The World/Regions/The Black Lands.md|The Black Lands]] |
+> | Type | Stat |
+> | --- | --- |
+> | Type | City |
+> | Region | [[The World/Regions/The Black Lands.md|The Black Lands]] |
 >
 > ###### Politics
 >
-> Type |  Stat |
-> \---|---|
-> Govt Type | Mayoral |
+> | Type | Stat |
+> | --- | --- |
+> | Govt Type | Mayoral |
+>
 > |Position4|Official|
 > |---|---|
 > |Mayor|[[_Players and PCs/PCs/Valor Strongheart|Valor Strongheart]]|
