@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: qathulhu.github.io/quarz-syncer-tests
+  baseUrl: qathulhu.github.io/quarz-syncer-test
   ignorePatterns:
     - private
     - templates
