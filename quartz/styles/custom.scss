@@ -1,3 +1,48 @@
-@use "./variables.scss" as *;
+// Palette sampled from the Obsidian (ITS wotc-beyond, light) screenshots
+$bg: #fff9f0;
+$red: #c14343;
+$orange: #f4a460;
+$text: #412f2f;
+$sand: #fbe2c5;
 
-// put your custom CSS here!
+:root,
+:root[saved-theme="light"] {
+  --light: #{$bg} !important;
+  --lightgray: #{$sand} !important;
+  --darkgray: #{$text} !important;
+  --dark: #{$red} !important;
+  --secondary: #{$red} !important;
+  --tertiary: #{$orange} !important;
+  --highlight: rgba(244, 164, 96, 0.18) !important;
+}
+
+body,
+#quartz-body,
+.page,
+.center {
+  background-color: $bg !important;
+}
+
+.center h1,
+.center h2,
+.center h3,
+.center h4 {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif !important;
+}
+
+.center h1 {
+  color: $red !important;
+  border-bottom: 3px solid !important;
+  border-image: linear-gradient(90deg, $red, rgba(193, 67, 67, 0)) 1 !important;
+}
+
+.center h2 {
+  color: $orange !important;
+  border-bottom: 3px solid !important;
+  border-image: linear-gradient(90deg, $orange, rgba(244, 164, 96, 0)) 1 !important;
+}
+
+.center a.internal {
+  color: $red !important;
+  background-color: transparent !important;
+}
