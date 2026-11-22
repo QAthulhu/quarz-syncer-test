@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: The Black Lands
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -86,7 +86,7 @@ plugins:
     order: 50
     layout:
       position: left
-      priority: 30
+      priority: 40
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -246,7 +246,7 @@ plugins:
         - tags
         - aliases
       excludedProperties: []
-      hidePropertiesView: false
+      hidePropertiesView: true
     order: 5
     layout:
       position: beforeBody
