@@ -46,3 +46,41 @@ body,
   color: $red !important;
   background-color: transparent !important;
 }
+// Second pass: remaining blocks
+$row: #fce9d2;
+$row-alt: #fdefde;
+
+.sidebar,
+.sidebar.left,
+.sidebar.right {
+  background-color: $bg !important;
+}
+
+.graph-outer,
+#graph-container,
+.graph-container,
+.backlinks,
+.backlinks ul,
+.backlinks li,
+.backlinks li a,
+.search .search-button {
+  background-color: $bg !important;
+}
+
+.center td {
+  background-color: $row !important;
+}
+
+.center tbody tr:nth-child(even) td {
+  background-color: $row-alt !important;
+}
+
+.breadcrumb-element a {
+  color: $red !important;
+}
+
+// Guess: removes a leftover second underline under headings
+.center h1::after,
+.center h2::after {
+  display: none !important;
+}
