@@ -84,3 +84,20 @@ $row-alt: #fdefde;
 .center h2::after {
   display: none !important;
 }
+
+// Give the body more room: no right sidebar
+@media all and (min-width: 801px) {
+  .page {
+    max-width: 1500px !important;
+  }
+  .page > #quartz-body {
+    grid-template-columns: 320px minmax(0, 1fr) !important;
+    grid-template-areas:
+      "grid-sidebar-left grid-header"
+      "grid-sidebar-left grid-center"
+      "grid-sidebar-left grid-footer" !important;
+  }
+  .sidebar.right {
+    display: none !important;
+  }
+}
