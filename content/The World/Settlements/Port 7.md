@@ -2,7 +2,7 @@
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
 created: 2024-08-29T21:18:19.638Z
-modified: 2026-11-22T12:33:11.814Z
+modified: 2026-11-22T12:42:01.524Z
 ---
 
 > [!infobox|right]
