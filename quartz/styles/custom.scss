@@ -101,3 +101,22 @@ $row-alt: #fdefde;
     display: none !important;
   }
 }
+
+// Infobox look
+.callout[data-callout^="infobox"] :is(h1, h2, h3, h4, h5, h6) {
+  background-color: $sand !important;
+  color: $text !important;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif !important;
+}
+
+.callout[data-callout^="infobox"] ul {
+  list-style-type: "◆  " !important;
+}
+
+.callout[data-callout^="infobox"] li::marker {
+  color: $red !important;
+}
+
+.callout[data-callout^="infobox"] strong {
+  color: $text !important;
+}
