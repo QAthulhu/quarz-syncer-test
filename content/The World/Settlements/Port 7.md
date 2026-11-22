@@ -2,9 +2,7 @@
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
 created: 2024-08-29T21:18:19.638Z
-modified: 2026-11-21T15:10:48.989Z
-cssclasses:
-  - keep-loaded
+modified: 2026-11-22T12:33:11.814Z
 ---
 
 > [!infobox|right]
@@ -21,23 +19,18 @@ cssclasses:
 >
 > ###### Geography
 >
-> | Type | Stat |
-> | --- | --- |
-> | Type | City |
-> | Region | [[The World/Regions/The Black Lands.md|The Black Lands]] |
+> - **Type:** City
+> - **Region:** [[The World/Regions/The Black Lands.md|The Black Lands]]
 >
 > ###### Politics
 >
-> | Type | Stat |
-> | --- | --- |
-> | Govt Type | Mayoral |
+> - **Govt Type:** Mayoral
 >
-> |Position4|Official|
-> |---|---|
-> |Mayor|[[_Players and PCs/PCs/Valor Strongheart|Valor Strongheart]]|
-> |Mayor's Assistant|[[The World/NPCs/Trixi Vance|Trixi Vance]]|
-> |Vice Mayor|[[The World/NPCs/Percival Quibblesworth|Percival Quibblesworth]]|
-> |Guard Captain|[[The World/NPCs/Greg Hashimoto|Greg Hashimoto]]|
+> - **Mayor:** [[_Players and PCs/PCs/Valor Strongheart|Valor Strongheart]]
+
+- **Mayor's Assistant:** [[The World/NPCs/Trixi Vance|Trixi Vance]]
+- **Vice Mayor:** [[The World/NPCs/Percival Quibblesworth|Percival Quibblesworth]]
+- **Guard Captain:** [[The World/NPCs/Greg Hashimoto|Greg Hashimoto]]
 
 # Overview
 
