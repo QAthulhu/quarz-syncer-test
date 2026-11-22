@@ -109,7 +109,7 @@ plugins:
     options:
       theme: its-theme
       mode: both
-      variation: ttrpg-dnd
+      variation: wotc-beyond
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
