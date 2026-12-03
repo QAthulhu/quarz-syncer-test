@@ -2,7 +2,7 @@
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
 created: 2024-08-29T21:18:19.638Z
-modified: 2026-12-03T19:52:43.294Z
+modified: 2026-12-03T20:20:13.208Z
 ---
 
 > [!infobox|right]
@@ -38,6 +38,7 @@ modified: 2026-12-03T19:52:43.294Z
 Port town in [[The Black Lands]], now a wasteland.
 
 # Map
+<button class="map-toggle" onclick="document.body.classList.toggle('zm-open')">⛶ Open / close full map</button>
 ```zoommap
 imageBases:
   - path: z_assets/images/Port 7/IMG-Port 7 Map-20260724031324762.webp
@@ -63,50 +64,49 @@ view:
 ```
 
 # People
+#### Citizens
+|Name|Description|Race|Occupation|
+|---|---|---|---|
+|[[_Players and PCs/PCs/Barney Soggybottom\|Barney Soggybottom]]|A former fisherman on the search for an actual job to pay bills.|Human|Rat-catcher|
+|[[_Players and PCs/PCs/Hjalmar Tordorroch\|Hjalmar Tordorroch]]|A writer and musician working as chief storyteller and head curator of the [[Hall of Heroes\|Hall of Heroes]]|Human|Curator|
+|[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|A retired adventurer and the current mayor of [[Port 7\|Port 7]].|Human|Mayor|
+|[[The World/NPCs/Coach Meatgrip\|Coach Meatgrip]]|Retired grudgby player and coach for the [[Mithril Stronghearts\|Mithril Stronghearts]].|Dwarf|Grudgby Coach|
+|[[The World/NPCs/Fabio\|Fabio]]|The majestic Fabio.|Horse|Horse|
+|[[The World/NPCs/Gizmo Rockstein\|Gizmo Rockstein]]|A gnome artificer that is more than meets the eye.|[[z_assets/CLI/races/gnome\|Gnome]]|Artificer|
+|[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]|Captain of the [[Sandstone Sentinels\|Sandstone Sentinels]] in [[Port 7\|Port 7]].|Human|Guard Captain|
+|[[The World/NPCs/Grease\|Grease]]|[[Gizmo\|Gizmo]]'s former assisstant and mechanic of [[The Gizmo\|The Gizmo]]|[[z_assets/CLI/races/half-orc\|Half-Orc]]|Mechanic|
+|[[The World/NPCs/Hot Pockets\|Hot Pockets]]|An enterprising merchant and businessman.|Gnome|Merchant|
+|[[The World/NPCs/Jason\|Jason]]|A bright young boy.|Human|Ship Hand|
+|[[The World/NPCs/Kiki the Mokonoko\|Kiki the Mokonoko]]|An orange mokonoko with a parrot head and affinity to fire. It is proud and bold, always leading when walking.|Mokonoko|Mount|
+|[[The World/NPCs/Lunchbox Dreggs\|Lunchbox Dreggs]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]] and assistant florist.|Goliath|Assistant Florist|
+|[[The World/NPCs/Max Steel\|Max Steel]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]], now head of security for [[Valor's Vault\|Valor's Vault]].|Half-Orc|Bouncer|
+|[[The World/NPCs/Meowra\|Meowra]]|A cleric at a temple in [[Port 7\|Port 7]]|Tabaxi|Cleric|
+|[[The World/NPCs/Nine Featherfalls\|Nine Featherfalls]]|The local cleric of [[Port 7\|Port 7]] and tavern owner of [[The Solemn Sphere\|The Solemn Sphere]]|Human|Innkeeper|
+|[[The World/NPCs/Percival Quibblesworth\|Percival Quibblesworth]]|The Vice Mayor of [[Port 7\|Port 7]].|Human|Vice Mayor|
+|[[The World/NPCs/Robutt\|Robutt]]|A robot created by [[Gizmo Rockson\|Gizmo Rockson]].|Robot|Servant|
+|[[The World/NPCs/Trixi Vance\|Trixi Vance]]|Former grudgby player and assistant to Mayor [[Valor Strongheart\|Valor Strongheart]].|Fire Genasi|Mayor's Assistant|
 
-## Citizens
-| Name                                                                 | Description                                                                                                    | Race                                         | Occupation        |
-| -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ----------------- |
-| [[_Players and PCs/PCs/Barney Soggybottom.md\|Barney Soggybottom]]   | A former fisherman on the search for an actual job to pay bills.                                               | Human                                        | Rat-catcher       |
-| [[The World/NPCs/Coach Meatgrip.md\|Coach Meatgrip]]                 | Retired grudgby player and coach for the [[Mithril Stronghearts]].                                             | Dwarf                                        | Grudgby Coach     |
-| [[The World/NPCs/Fabio.md\|Fabio]]                                   | The majestic Fabio.                                                                                            | Horse                                        | Horse             |
-| [[The World/NPCs/Gizmo Rockstein.md\|Gizmo Rockstein]]               | A gnome artificer that is more than meets the eye.                                                             | [[z_assets/CLI/races/gnome.md\|Gnome]]       | Artificer         |
-| [[The World/NPCs/Grease.md\|Grease]]                                 | [[Gizmo]]'s former assisstant and mechanic of [[The Gizmo]]                                                    | [[z_assets/CLI/races/half-orc.md\|Half-Orc]] | Mechanic          |
-| [[The World/NPCs/Greg Hashimoto.md\|Greg Hashimoto]]                 | Captain of the [[Sandstone Sentinels]] in [[Port 7]].                                                          | Human                                        | Guard Captain     |
-| [[_Players and PCs/PCs/Hjalmar Tordorroch.md\|Hjalmar Tordorroch]]   | A writer and musician working as chief storyteller and head curator of the [[Hall of Heroes]]                  | Human                                        | Curator           |
-| [[The World/NPCs/Hot Pockets.md\|Hot Pockets]]                       | An enterprising merchant and businessman.                                                                      | Gnome                                        | Merchant          |
-| [[The World/NPCs/Jason.md\|Jason]]                                   | A bright young boy.                                                                                            | Human                                        | Ship Hand         |
-| [[The World/NPCs/Kiki the Mokonoko.md\|Kiki the Mokonoko]]           | An orange mokonoko with a parrot head and affinity to fire. It is proud and bold, always leading when walking. | Mokonoko                                     | Mount             |
-| [[The World/NPCs/Lunchbox Dreggs.md\|Lunchbox Dreggs]]               | Former [[Titanium Tarrasques\|Titanium Tarrasque]] and assistant florist.                                      | Goliath                                      | Assistant Florist |
-| [[The World/NPCs/Max Steel.md\|Max Steel]]                           | Former [[Titanium Tarrasques\|Titanium Tarrasque]], now head of security for [[Valor's Vault]].                | Half-Orc                                     | Bouncer           |
-| [[The World/NPCs/Meowra.md\|Meowra]]                                 | A cleric at a temple in [[Port 7]]                                                                             | Tabaxi                                       | Cleric            |
-| [[The World/NPCs/Nine Featherfalls.md\|Nine Featherfalls]]           | The local cleric of [[Port 7]] and tavern owner of [[The Solemn Sphere]]                                       | Human                                        | Innkeeper         |
-| [[The World/NPCs/Percival Quibblesworth.md\|Percival Quibblesworth]] | The Vice Mayor of [[Port 7]].                                                                                  | Human                                        | Vice Mayor        |
-| [[The World/NPCs/Robutt.md\|Robutt]]                                 | A robot created by [[Gizmo Rockson]].                                                                          | Robot                                        | Servant           |
-| [[The World/NPCs/Trixi Vance.md\|Trixi Vance]]                       | Former grudgby player and assistant to Mayor [[Valor Strongheart]].                                            | Fire Genasi                                  | Mayor's Assistant |
-| [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]]     | A retired adventurer and the current mayor of [[Port 7]].                                                      | Human                                        | Mayor             |
-
-## Visitors
-| Name                                                                             | Description                                                                     | Race                                            | Occupation |
-| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------- | ---------- |
-| [[The World/NPCs/Agahnim.md\|Agahnim]]                                           | A wizard on the search for [[The Sovereign]].                                   | Human                                           | Wizard     |
-| [[_Players and PCs/PCs/Bartholomeus.md\|Bartholomeus]]                           | A strange foreign wizard in thick robes that can control the forces of gravity. | Unknown                                         | Adventurer |
-| [[_Players and PCs/PCs/Cad Cloudpaw.md\|Cad Cloudpaw]]                           | A ranger from the party of heroes that can travel through planes.               | Harengon                                        | Adventurer |
-| [[_Players and PCs/PCs/Copernicus.md\|Copernicus]]                               | A traveling author on the search for the Purple Lights                          | [[z_assets/CLI/races/gnome.md\|Gnome]]          | Author     |
-| [[_Players and PCs/PCs/Duriks.md\|Duriks]]                                       | A dwarven craftsman that inspires others through song.                          | Dwarf                                           | Craftsman  |
-| [[_Players and PCs/PCs/Franklyn Woo.md\|Franklyn Woo]]                           | A courier of the [[Woo Clan]] with a penchant for breaking shins.               | [[z_assets/CLI/races/human.md\|Human]]          | Mailman    |
-| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]] | Half-Elf druid on a search to find her destiny.                                 | Half-Elf                                        | Adventurer |
-| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                             | Centaur Sorcerer whose courage and strength is only beaten by her heart.        | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]] | Adventurer |
-| [[The World/NPCs/Igor Rykov.md\|Igor Rykov]]                                     | Warrior of the [[Ironhoof]] and father of [[Helga Rykov]].                      | Centaur                                         | Warrior    |
-| [[_Players and PCs/PCs/Igvar.md\|Igvar]]                                         | Short goblin Rune Knight                                                        | [[z_assets/CLI/races/goblin-mpmm.md\|Goblin]]   | Adventurer |
-| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                               | A prodigous wizard with limitless imagination and potential.                    | Human-[[aasimar-mpmm\|Aasimar]]                 | Adventurer |
-| [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]                 | A member of the [[Takers Guild]].                                               | Human                                           | Thief      |
-| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                             | Life domain cleric of [[Lliira]] struggling with matters of the heart.          | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]  | Adventurer |
-| [[_Players and PCs/PCs/Ovo.md\|Ovo]]                                             | A mystical guardian charged with protecting [[John Faruz]].                     | Owlin                                           | Guardian   |
-| [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]                           | A traveling bard and a gambling addict.                                         | [[z_assets/CLI/races/halfling.md\|Halfling]]    | Adventurer |
-| [[_Players and PCs/PCs/Rook Sandstone.md\|Rook Sandstone]]                       | Earth Genasi Paladin with a love for mayonnaise.                                | Earth Genasi                                    | Adventurer |
-| [[The World/NPCs/Sylris Hunt.md\|Sylris Hunt]]                                   | Spymaster of [[unnamed elf settlement]].                                        |                                                 | Spymaster  |
-
+#### Visitors
+|Name|Description|Race|Occupation|
+|---|---|---|---|
+|[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|A strange foreign wizard in thick robes that can control the forces of gravity.|Unknown|Adventurer|
+|[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|A ranger from the party of heroes that can travel through planes.|Harengon|Adventurer|
+|[[_Players and PCs/PCs/Copernicus\|Copernicus]]|A traveling author on the search for the Purple Lights|[[z_assets/CLI/races/gnome\|Gnome]]|Author|
+|[[_Players and PCs/PCs/Duriks\|Duriks]]|A dwarven craftsman that inspires others through song.|Dwarf|Craftsman|
+|[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|[[z_assets/CLI/races/human\|Human]]|Mailman|
+|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|Half-Elf druid on a search to find her destiny.|Half-Elf|Adventurer|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Adventurer|
+|[[_Players and PCs/PCs/Igvar\|Igvar]]|Short goblin Rune Knight|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Adventurer|
+|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|A prodigous wizard with limitless imagination and potential.|Human-[[aasimar-mpmm\|Aasimar]]|Adventurer|
+|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|Human|Thief|
+|[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Adventurer|
+|[[_Players and PCs/PCs/Ovo\|Ovo]]|A mystical guardian charged with protecting [[John Faruz\|John Faruz]].|Owlin|Guardian|
+|[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|A traveling bard and a gambling addict.|[[z_assets/CLI/races/halfling\|Halfling]]|Adventurer|
+|[[_Players and PCs/PCs/Rook Sandstone\|Rook Sandstone]]|Earth Genasi Paladin with a love for mayonnaise.|Earth Genasi|Adventurer|
+|[[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain\|Seven Solemn Sun Fells The Mountain]]|A dragonborn cleric that saved the world.|Dragonborn|Adventurer|
+|[[The World/NPCs/Agahnim\|Agahnim]]|A wizard on the search for [[The Sovereign\|The Sovereign]].|Human|Wizard|
+|[[The World/NPCs/Igor Rykov\|Igor Rykov]]|Warrior of the [[Ironhoof\|Ironhoof]] and father of [[Helga Rykov\|Helga Rykov]].|Centaur|Warrior|
+|[[The World/NPCs/Sylris Hunt\|Sylris Hunt]]|Spymaster of [[unnamed elf settlement\|unnamed elf settlement]].||Spymaster|
 
 # Points of Interest
 | Name                                                                 | Description                                                                                | Type   |
