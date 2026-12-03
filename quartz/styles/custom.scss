@@ -182,17 +182,13 @@ footer {
 
 // =============================================================================
 // 5. BREADCRUMBS
-//    Show only the immediate parent, as plain text
+//    Show only the parent and the current page, as plain text
 // =============================================================================
 .breadcrumb-container .breadcrumb-element {
   display: none !important;
 
-  &:nth-last-child(2) {
+  &:nth-last-child(-n + 2) {
     display: inline-block !important;
-
-    p {
-      display: none !important;
-    }
 
     a {
       pointer-events: none !important;
@@ -223,5 +219,53 @@ footer {
 
   ul {
     list-style-type: "◆  " !important;
+  }
+}
+
+// =============================================================================
+// 7. BACKLINKS
+//    Plain list instead of bordered boxes
+// =============================================================================
+.backlinks {
+  ul {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0.5rem 0 0 !important;
+  }
+
+  li {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0.15rem 0 !important;
+
+    // The empty box at the bottom of the list
+    &:empty {
+      display: none !important;
+    }
+
+    &::before {
+      content: "◆";
+      font-size: 0.6em;
+      margin-right: 0.5rem;
+      vertical-align: middle;
+    }
+  }
+
+  a {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    text-decoration: none !important;
+    font-weight: 500 !important;
+  }
+}
+
+:root[saved-theme="light"] .backlinks {
+  li::before,
+  a {
+    color: $red !important;
   }
 }
