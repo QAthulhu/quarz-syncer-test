@@ -2,7 +2,7 @@
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
 created: 2026-11-23T14:50:48.971Z
-modified: 2026-12-03T07:22:37.599Z
+modified: 2026-12-03T07:49:18.068Z
 ---
 
 > [!infobox|right]
@@ -35,7 +35,7 @@ modified: 2026-12-03T07:22:37.599Z
 
 
 # Overview
-Port town in The Black Lands, now a desert wasteland.
+Port town in [[The Black Lands]], now a wasteland.
 
 # Map
 ```zoommap
