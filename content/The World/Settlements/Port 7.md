@@ -2,7 +2,7 @@
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
 created: 2024-08-29T21:18:19.638Z
-modified: 2026-12-03T20:36:52.601Z
+modified: 2026-12-03T20:45:19.443Z
 ---
 
 > [!infobox|right]
@@ -38,10 +38,8 @@ modified: 2026-12-03T20:36:52.601Z
 Port town in [[The Black Lands]], now a wasteland.
 
 # Map
-<button class="map-toggle" onclick="document.body.classList.toggle('zm-open');setTimeout(function(){var b=document.querySelector('.zm-hud__button');if(b){b.click()}},150)">⛶ Open / close full map</button>
-```html
-<img src="x" style="display:none" onerror="(function(){if(window._zl)return;window._zl=1;function f(){document.querySelectorAll('.zm-marker').forEach(function(m){var i=m.querySelector('.zm-marker-inv');if(!i)return;var r=/scale\(([\d.]+)\)/.exec(i.style.transform||'');if(!r)return;m.querySelectorAll('.zm-marker-label,.zm-marker-tooltip').forEach(function(l){l.style.scale=r[1];l.style.transformOrigin=l.style.bottom==='100%'?'50% 100%':'50% 0'})});requestAnimationFrame(f)}f()})()">
-```
+<button class="map-toggle" onclick="zmToggle()">⛶ Open / close full map<img src="x" style="display:none" onerror="(function(){if(window.zmToggle){return;}var T=0.45;function sc(){var w=document.querySelector('.zm-world');var m=w&&/scale3d\(([\d.]+)/.exec(w.style.transform);return m?parseFloat(m[1]):0;}window.zmToggle=function(){var o=document.body.classList.toggle('zm-open');setTimeout(function(){var r=document.querySelector('.zm-hud__button');if(r){r.click();}if(o){setTimeout(function(){var c=document.querySelector('.zm-clip');if(!c){return;}var b=c.getBoundingClientRect();var n=0;(function s(){if(sc()>=T||n++>40){return;}c.dispatchEvent(new WheelEvent('wheel',{deltaY:-100,clientX:b.left+b.width/2,clientY:b.top+b.height/2,bubbles:true,cancelable:true}));requestAnimationFrame(s);})();},150);}},150);};document.addEventListener('click',function(e){if(!document.body.classList.contains('zm-open')&&e.target.closest&&e.target.closest('.zm-root')&&!e.target.closest('.map-toggle')){window.zmToggle();}},true);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('zm-open')){window.zmToggle();}});document.addEventListener('wheel',function(e){var c=e.target.closest&&e.target.closest('.zm-clip');if(!c){return;}var r=c.closest('.zm-root');var g;try{g=JSON.parse(r.getAttribute('data-qz-ttrpg-map-cfg')).yaml;}catch(x){return;}var s=sc();if((e.deltaY<0&&g.maxZoom&&s>=g.maxZoom-0.001)||(e.deltaY>0&&g.minZoom&&s<=g.minZoom+0.001)){e.preventDefault();e.stopImmediatePropagation();}},{capture:true,passive:false});(function f(){document.querySelectorAll('.zm-marker').forEach(function(m){var i=m.querySelector('.zm-marker-inv');var r=i&&/scale\(([\d.]+)\)/.exec(i.style.transform||'');if(!r){return;}m.querySelectorAll('.zm-marker-label,.zm-marker-tooltip').forEach(function(l){l.style.scale=r[1];l.style.transformOrigin=(l.style.bottom==='100%')?'50% 100%':'50% 0';});});requestAnimationFrame(f);})();})();"></button>
+
 ```zoommap
 imageBases:
   - path: z_assets/images/Port 7/IMG-Port 7 Map-20260724031324762.webp
