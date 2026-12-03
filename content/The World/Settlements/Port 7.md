@@ -26,7 +26,7 @@ modified: 2026-12-03T07:22:37.599Z
 > | --- | --- |
 > | Govt Type | Mayoral |
 >
-> |Position4|Official|
+> |Position|Official|
 > |---|---|
 > |Mayor|[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|
 > |Mayor's Assistant|[[The World/NPCs/Trixi Vance\|Trixi Vance]]|
@@ -90,8 +90,7 @@ view:
 | [[_Players and PCs/PCs/Rook Sandstone.md\|Rook Sandstone]]                                           | Earth Genasi Paladin with a love for mayonnaise.                                                               | Adventurer                                    | [[The World/Settlements/Port 7.md\|Port 7]]           |
 | [[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain.md\|Seven Solemn Sun Fells The Mountain]] | A dragonborn cleric that saved the world.                                                                      | Adventurer                                    | [[The World/POI/Seven's Grave.md\|Seven's Grave]]     |
 | [[The World/NPCs/Trixi Vance.md\|Trixi Vance]]                                                       | Former grudgby player and assistant to Mayor [[Valor Strongheart]].                                            | Mayor's Assistant                             | [[The World/Settlements/Port 7.md\|Port 7]]           |
-| [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]]                                     | A retired adventurer and the current mayor of [[Port 7]].
-                                                     | Mayor                                         | [[The World/Settlements/Port 7.md\|Port 7]]           |
+| [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]]                                     | A retired adventurer and the current mayor of [[Port 7]].                                                      | Mayor                                         | [[The World/Settlements/Port 7.md\|Port 7]]           |
 
 ## Visitors
 | File                                                             | Description                                                                     | Occupation                                     | Current Location                            |
@@ -100,8 +99,7 @@ view:
 | [[_Players and PCs/PCs/Bartholomeus.md\|Bartholomeus]]           | A strange foreign wizard in thick robes that can control the forces of gravity. | Adventurer                                     | [[The World/Settlements/Port 7.md\|Port 7]] |
 | [[_Players and PCs/PCs/Copernicus.md\|Copernicus]]               | A traveling author on the search for the Purple Lights                          | Author                                         | [[The World/Settlements/Port 7.md\|Port 7]] |
 | [[_Players and PCs/PCs/Duriks.md\|Duriks]]                       | A dwarven craftsman that inspires others through song.                          | <ul><li>Craftsman</li><li>Adventurer</li></ul> | [[The World/Settlements/Port 7.md\|Port 7]] |
-| [[_Players and PCs/PCs/Franklyn Woo.md\|Franklyn Woo]]           | A courier of the [[Woo Clan]] with a penchant for breaking shins.
-              | Mailman                                        | [[The World/Settlements/Port 7.md\|Port 7]] |
+| [[_Players and PCs/PCs/Franklyn Woo.md\|Franklyn Woo]]           | A courier of the [[Woo Clan]] with a penchant for breaking shins.               | Mailman                                        | [[The World/Settlements/Port 7.md\|Port 7]] |
 | [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]             | Centaur Sorcerer whose courage and strength is only beaten by her heart.        | Adventurer                                     | [[The World/Settlements/Port 7.md\|Port 7]] |
 | [[The World/NPCs/Igor Rykov.md\|Igor Rykov]]                     | Warrior of the [[Ironhoof]] and father of [[Helga Rykov]].                      | Warrior                                        | [[The World/Settlements/Port 7.md\|Port 7]] |
 | [[_Players and PCs/PCs/Igvar.md\|Igvar]]                         | Short goblin Rune Knight                                                        | Adventurer                                     | [[The World/Settlements/Port 7.md\|Port 7]] |

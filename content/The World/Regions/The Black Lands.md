@@ -36,26 +36,26 @@ Basic overview
 ## Kingdoms
 #### [[The World/Regions/Droskyn|Droskyn]]
 
-|Settlement1|Type|Description|Leader|Government|
+|Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Dominion of Droskyn\|Dominion of Droskyn]]|Kingdom|The dominion of [[The Gods of Destruction\|God of Destruction]] and Vampire Lord [[Dong Yue\|Dong Yue]]|[[The World/NPCs/Dong Yue\|Dong Yue]]|-|
 
 #### [[The World/Regions/Lendor Peninsula|Lendor Peninsula]]
 
-|Settlement2|Type|Description|Leader|Government|
+|Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Port 8\|Port 8]]|City|A large port city ruled by the [[Daughters of Lethander\|Daughters of Lethander]] and in a rivalry with [[The Shades\|The Shades]]|[[The World/NPCs/Mother Ludmilla\|Mother Ludmilla]]|Theocratic|
 |[[The World/Settlements/The Shades\|The Shades]]|City|A large, independent city ruled by the [[Council Dusk\|Council Dusk]] and in a geopolitical rivalry with [[Port 8\|Port 8]].|[[The World/Factions/Council Dusk\|Council Dusk]]|Council Republic|
 
 #### [[The World/Regions/Ravosian Highlands|Ravosian Highlands]]
 
-|Settlement1|Type|Description|Leader|Government|
+|Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Ravosia\|Ravosia]]|Kingdom|A proud, militant kingdom in [[The Black Lands\|The Black Lands]].|[[Edric Vorteil\|Edric Vorteil]]|Feudal Monarchy|
 
 #### [[The World/Regions/The Black Lands|The Black Lands]]
 
-|Settlement6|Type|Description|Leader|Government|
+|Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/City of Diamond Ores\|City of Diamond Ores]]|City|A large city to the south of [[The Black Lands\|The Black Lands]] that has made its fortunes in mining.|-|-|
 |[[The World/Settlements/Chimera\|Chimera]]|City|A city in the deserts of [[The Black Lands\|The Black Lands]]|-|-|
@@ -66,19 +66,19 @@ Basic overview
 ## Settlements
 #### [[The World/Regions/Blackpool|Blackpool]]
 
-|Settlement1|Type|Description|Leader|Government|
+|Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Northwood\|Northwood]]|Village|A village in [[Blackpool\|Blackpool]].||Communal|
 
 #### [[The World/Regions/Droskyn|Droskyn]]
 
-|Settlement1|Type|Description|Leader|Government|
+|Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Droskin City\|Droskin City]]|City|The capital of the [[Dominion of Droskin\|Dominion of Droskin]] and seat of power of [[Dong Yue\|Dong Yue]].|[[The World/NPCs/Dong Yue\|Dong Yue]]|-|
 
 #### [[The World/Regions/Lendor Peninsula|Lendor Peninsula]]
 
-|Settlement3|Type|Description|Leader|Government|
+|Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Bridgertown\|Bridgertown]]|City|A small, bustling town of trade and commerce located on a bridge on the [[Noon River\|Noon River]]||-|
 |[[The World/Settlements/Port 8\|Port 8]]|City|A large port city ruled by the [[Daughters of Lethander\|Daughters of Lethander]] and in a rivalry with [[The Shades\|The Shades]]|[[The World/NPCs/Mother Ludmilla\|Mother Ludmilla]]|Theocratic|
@@ -86,7 +86,7 @@ Basic overview
 
 #### [[The World/Regions/The Black Lands|The Black Lands]]
 
-|Settlement5|Type|Description|Leader|Government|
+|Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/City of Diamond Ores\|City of Diamond Ores]]|City|A large city to the south of [[The Black Lands\|The Black Lands]] that has made its fortunes in mining.|-|-|
 |[[The World/Settlements/Chimera\|Chimera]]|City|A city in the deserts of [[The Black Lands\|The Black Lands]]|-|-|
@@ -96,7 +96,7 @@ Basic overview
 
 #### [[The World/Settlements/Mischief|Mischief]]
 
-|Settlement3|Type|Description|Leader|Government|
+|Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Diamond City\|Diamond City]]|City|A city of riches where the high-rollers of [[Mischief\|Mischief]] reside.|[[The World/NPCs/Ajax\|Ajax]]|Mayoral|
 |[[The World/Settlements/Kaynamen's Drop\|Kaynamen's Drop]]|City|The undercity of [[Mischief\|Mischief]] where poorer communities live.||-|
@@ -104,17 +104,17 @@ Basic overview
 
 #### [[The World/Settlements/Redwatch March|Redwatch March]]
 
-|Settlement1|Type|Description|Leader|Government|
+|Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Redwatch Keep\|Redwatch Keep]]|City|A fortress-city within [[Redwatch March\|Redwatch March]] and strategic military location in the duchy of [[Auvell\|Auvell]].|Castellan|Military Governship|
 
 #### [[The World/Settlements/The Hollowfields|The Hollowfields]]
 
-|Settlement1|Type|Description|Leader|Government|
+|Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Black Hollow\|Black Hollow]]|Village|A small village on the far outskirts of [[The Hollowfields\|The Hollowfields]] now reduced to rubble and ash.||Mayoral|
 # Points of Interest
-|Name26|Description|Type|
+|Name|Description|Type|
 |---|---|---|
 |[[The World/POI/Ancient Mistletoe\|Ancient Mistletoe]]|An ancient mistletoe tree growing in the central plaza of [[Crossed Mistletoe\|Crossed Mistletoe]].|Tree|
 |[[The World/POI/Diamond Tower\|Diamond Tower]]|A large tower, hotel, casino, and central office of [[Ajax\|Ajax]] in [[Diamond City\|Diamond City]].|Tower|
@@ -144,7 +144,7 @@ Basic overview
 |[[The World/POI/The Sunspire\|The Sunspire]]|A 100-foot temple in [[Port 8\|Port 8]], serving as the spiritual center for the [[Daughters of Lethander\|Daughters of Lethander]].|Temple|
 
 # Factions
-|Name28|Description|
+|Name|Description|
 |---|---|
 |[[The World/Factions/Council Dusk\|Council Dusk]]|The ruling body of [[The Shades\|The Shades]] composed of the leaders of the six major factions.|
 |[[The World/Factions/Daughters of Lethander\|Daughters of Lethander]]|Worshippers of the sun god [[Lethander\|Lethander]] and rulers of [[Port 8\|Port 8]]|
