@@ -272,8 +272,7 @@ footer {
 
 // =============================================================================
 // 7. MAP MARKER LABELS
-//    Labels sit inside the zoomed-out map, so the font size is set larger
-//    than the size you see on screen.
+//    Normal on-screen size. The script in the note keeps them constant.
 // =============================================================================
 .zm-marker-label,
 .zm-marker-tooltip {
@@ -285,7 +284,6 @@ footer {
 
 // =============================================================================
 // 8. MAP: THUMBNAIL, CLICK TO TOGGLE FULL SCREEN
-//    The note has a button that toggles the "zm-open" class on <body>.
 // =============================================================================
 .map-toggle {
   display: inline-block;
@@ -299,13 +297,26 @@ footer {
   cursor: pointer;
 }
 
-// Thumbnail: the whole map shrunk to 40%, not draggable, controls hidden
-.zm-root {
-  zoom: 0.4;
-  pointer-events: none;
+// Thumbnail: static 320x320 picture of the map (4096px map * 0.078125 = 320px)
+body:not(.zm-open) .zm-root {
+  width: 320px !important;
+  height: 320px !important;
+  overflow: hidden;
+  border-radius: 6px;
+  cursor: pointer;
 
-  .zm-hud {
-    visibility: hidden;
+  .zm-hud,
+  .zm-overlays,
+  .zm-mapgrid,
+  .zm-markers,
+  .zm-draw,
+  .zm-text {
+    display: none !important;
+  }
+
+  .zm-world {
+    transform: scale(0.078125) !important;
+    transform-origin: 0 0 !important;
   }
 }
 
@@ -321,19 +332,13 @@ body.zm-open .zm-root {
   height: 100vh !important;
   max-width: none !important;
   margin: 0 !important;
-  zoom: 1 !important;
   z-index: 10000 !important;
-  pointer-events: auto !important;
   background: #1b1b1b !important;
 
   .zm-viewport,
   .zm-clip {
     width: 100% !important;
     height: 100% !important;
-  }
-
-  .zm-hud {
-    visibility: visible;
   }
 }
 
