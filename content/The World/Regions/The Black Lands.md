@@ -150,24 +150,24 @@ Basic overview
 |[[The World/Factions/Daughters of Lethander\|Daughters of Lethander]]|Worshippers of the sun god [[Lethander\|Lethander]] and rulers of [[Port 8\|Port 8]]|
 |[[The World/Factions/Hell 43\|Hell 43]]|One of the ruling factions of [[The Shades\|The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets.|
 |[[The World/Factions/Heroes of 47\|Heroes of 47]]|One of the factions playing the games in [[Mischief\|Mischief]].|
-|[[The World/Factions/House Sturgil\|House Sturgil]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
 |[[The World/Factions/House Rostrum\|House Rostrum]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
+|[[The World/Factions/House Sturgil\|House Sturgil]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
 |[[The World/Factions/House Venture\|House Venture]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
 |[[The World/Factions/Lodge of Weavers\|Lodge of Weavers]]|One of the ruling factions of [[The Shades\|The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle\|The Pinnacle]].|
 |[[The World/Factions/Mithril Stronghearts\|Mithril Stronghearts]]|The official grudgby team of [[Port 7\|Port 7]].|
 |[[The World/Factions/Sandstone Sentinels\|Sandstone Sentinels]]|The town guard of [[Port 7\|Port 7]].|
-|[[The World/Factions/Takers Guild\|Takers Guild]]|A thieves guild that spans [[The Black Lands\|The Black Lands]].|
-|[[The World/Factions/Red Cloaks\|Red Cloaks]]|The military arm of [[The Shades\|The Shades]] and controlled by [[The Stalwarts\|The Stalwarts]].|
 |[[The World/Factions/Planar Vanguards\|Planar Vanguards]]|A group of dimensional travelers.|
+|[[The World/Factions/Red Cloaks\|Red Cloaks]]|The military arm of [[The Shades\|The Shades]] and controlled by [[The Stalwarts\|The Stalwarts]].|
 |[[The World/Factions/House of Hearts\|House of Hearts]]|A ruling faction in [[Mischief\|Mischief]] favored by [[Tyche\|Tyche]] himself.|
+|[[The World/Factions/Takers Guild\|Takers Guild]]|A thieves guild that spans [[The Black Lands\|The Black Lands]].|
 |[[The World/Factions/The Beggar King\|The Beggar King]]|One of the ruling factions of [[The Shades\|The Shades]]. Represents the poor and marginalized.|
-|[[The World/Factions/The Gods of Destruction\|The Gods of Destruction]]|The dark gods that rule over [[The Black Lands\|The Black Lands]].|
 |[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
+|[[The World/Factions/The Gods of Destruction\|The Gods of Destruction]]|The dark gods that rule over [[The Black Lands\|The Black Lands]].|
+|[[The World/Factions/The Gizmo Crew\|The Gizmo Crew]]|The crew of [[The Gizmo\|The Gizmo]].|
 |[[The World/Factions/The Grey Vicars\|The Grey Vicars]]|A mysterious order dedicated to preventing dimensional travelers.|
 |[[The World/Factions/The Harpers\|The Harpers]]|The Harpers are a semi-secret organization dedicated to preserving historical lore, maintaining the balance between nature and civilization, and defending the innocent from the forces of evil.|
-|[[The World/Factions/The Gizmo Crew\|The Gizmo Crew]]|The crew of [[The Gizmo\|The Gizmo]].|
-|[[The World/Factions/The Lucky Syndicate\|The Lucky Syndicate]]|One of the teams residing in [[Mischief\|Mischief]] trying to win their games.|
 |[[The World/Factions/The Made\|The Made]]|A former ruling faction of [[The Shades\|The Shades]], now defunct.|
+|[[The World/Factions/The Lucky Syndicate\|The Lucky Syndicate]]|One of the teams residing in [[Mischief\|Mischief]] trying to win their games.|
 |[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
 |[[The World/Factions/The Medicant Knights\|The Medicant Knights]]|A subgroup within [[The Beggar King\|The Beggar King]] that serve as their protectors and warriors.|
 |[[The World/Factions/The Stalwarts\|The Stalwarts]]|One of the ruling factions of [[The Shades\|The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion.|
