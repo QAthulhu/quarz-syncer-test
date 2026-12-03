@@ -24,7 +24,7 @@ modified: 2026-12-03T18:06:51.926Z
 Basic overview
 
 # Regions
-| File                                                          | Description                                                                                       |
+| Name                                                          | Description                                                                                       |
 | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
 | [[The World/Regions/Droskyn.md\|Droskyn]]                     | A region cloaked in perpetual night and ruled by the vampire lord [[Dong Yue]].                   |
 | [[The World/Regions/Gont.md\|Gont]]                           | An island south of the main continent of [[The Black Lands]].                                     |
