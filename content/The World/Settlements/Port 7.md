@@ -1,43 +1,43 @@
 ---
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
-created: 2024-08-29T21:18:19.638Z
-modified: 2026-11-22T12:42:01.524Z
+created: 2026-11-23T14:50:48.971Z
+modified: 2026-12-03T07:22:37.599Z
 ---
 
 > [!infobox|right]
->
 > # Port 7
->
 > ![[z_assets/images/Valor's Vault/IMG-Valor's Vault-20260728234354912.webp|IMG-Valor's Vault-20260728234354912.webp]]
->
 > # Theme
->
 > <div>
 > <iframe width="100%" height="220" src="https://www.youtube.com/embed/64elMyXoBtQ?controls=1&modestbranding=1&rel=0" frameborder="0" allowfullscreen></iframe>
 > </div>
->
+> 
 > ###### Geography
 >
-> - **Type:** City
-> - **Region:** [[The World/Regions/The Black Lands.md|The Black Lands]]
+> | Type | Stat |
+> | --- | --- |
+> | Type | City |
+> | Region | [[The World/Regions/The Black Lands.md\|The Black Lands]] |
 >
 > ###### Politics
 >
-> - **Govt Type:** Mayoral
+> | Type | Stat |
+> | --- | --- |
+> | Govt Type | Mayoral |
 >
-> - **Mayor:** [[_Players and PCs/PCs/Valor Strongheart|Valor Strongheart]]
+> |Position4|Official|
+> |---|---|
+> |Mayor|[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|
+> |Mayor's Assistant|[[The World/NPCs/Trixi Vance\|Trixi Vance]]|
+> |Vice Mayor|[[The World/NPCs/Percival Quibblesworth\|Percival Quibblesworth]]|
+> |Guard Captain|[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]|
 
-- **Mayor's Assistant:** [[The World/NPCs/Trixi Vance|Trixi Vance]]
-- **Vice Mayor:** [[The World/NPCs/Percival Quibblesworth|Percival Quibblesworth]]
-- **Guard Captain:** [[The World/NPCs/Greg Hashimoto|Greg Hashimoto]]
 
 # Overview
-
 Port town in The Black Lands, now a desert wasteland.
 
 # Map
-
 ```zoommap
 imageBases:
   - path: z_assets/images/Port 7/IMG-Port 7 Map-20260724031324762.webp
@@ -65,7 +65,6 @@ view:
 # People
 
 ## Citizens
-
 | File                                                                                                 | Description                                                                                                    | Occupation                                    | Current Location                                      |
 | ---------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | ----------------------------------------------------- |
 | [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]]                                     | A changeling warlock on the hunt for [[The Lucky Sindicate]]                                                   | Adventurer                                    | [[The World/Settlements/Bridgertown.md\|Bridgertown]] |
@@ -78,7 +77,6 @@ view:
 | [[The World/NPCs/Grease.md\|Grease]]                                                                 | [[Gizmo]]'s former assisstant and mechanic of [[The Gizmo]]                                                    | Mechanic                                      | [[The World/Vehicles/The Gizmo.md\|The Gizmo]]        |
 | [[The World/NPCs/Greg Hashimoto.md\|Greg Hashimoto]]                                                 | Captain of the [[Sandstone Sentinels]] in [[Port 7]].                                                          | Guard Captain                                 | [[The World/Settlements/Port 7.md\|Port 7]]           |
 | [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]]                     | Half-Elf druid on a search to find her destiny.                                                                | Adventurer                                    | [[The World/Settlements/Port 7.md\|Port 7]]           |
-| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                                                 | Centaur Sorcerer whose courage and strength is only beaten by her heart.                                       | Adventurer                                    | [[The World/Settlements/Port 7.md\|Port 7]]           |
 | [[_Players and PCs/PCs/Hjalmar Tordorroch.md\|Hjalmar Tordorroch]]                                   | A writer and musician working as chief storyteller and head curator of the [[Hall of Heroes]]                  | Curator                                       | [[The World/Settlements/Port 7.md\|Port 7]]           |
 | [[The World/NPCs/Hot Pockets.md\|Hot Pockets]]                                                       | An enterprising merchant and businessman.                                                                      | Merchant                                      | [[The World/Settlements/Port 7.md\|Port 7]]           |
 | [[The World/NPCs/Jason.md\|Jason]]                                                                   | A bright young boy.                                                                                            | Ship Hand                                     | [[The World/Settlements/Port 7.md\|Port 7]]           |
@@ -93,10 +91,9 @@ view:
 | [[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain.md\|Seven Solemn Sun Fells The Mountain]] | A dragonborn cleric that saved the world.                                                                      | Adventurer                                    | [[The World/POI/Seven's Grave.md\|Seven's Grave]]     |
 | [[The World/NPCs/Trixi Vance.md\|Trixi Vance]]                                                       | Former grudgby player and assistant to Mayor [[Valor Strongheart]].                                            | Mayor's Assistant                             | [[The World/Settlements/Port 7.md\|Port 7]]           |
 | [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]]                                     | A retired adventurer and the current mayor of [[Port 7]].
-| Mayor                                         | [[The World/Settlements/Port 7.md\|Port 7]]           |
+                                                     | Mayor                                         | [[The World/Settlements/Port 7.md\|Port 7]]           |
 
 ## Visitors
-
 | File                                                             | Description                                                                     | Occupation                                     | Current Location                            |
 | ---------------------------------------------------------------- | ------------------------------------------------------------------------------- | ---------------------------------------------- | ------------------------------------------- |
 | [[The World/NPCs/Agahnim.md\|Agahnim]]                           | A wizard on the search for [[The Sovereign]].                                   | Wizard                                         | [[The World/Settlements/Port 7.md\|Port 7]] |
@@ -104,8 +101,9 @@ view:
 | [[_Players and PCs/PCs/Copernicus.md\|Copernicus]]               | A traveling author on the search for the Purple Lights                          | Author                                         | [[The World/Settlements/Port 7.md\|Port 7]] |
 | [[_Players and PCs/PCs/Duriks.md\|Duriks]]                       | A dwarven craftsman that inspires others through song.                          | <ul><li>Craftsman</li><li>Adventurer</li></ul> | [[The World/Settlements/Port 7.md\|Port 7]] |
 | [[_Players and PCs/PCs/Franklyn Woo.md\|Franklyn Woo]]           | A courier of the [[Woo Clan]] with a penchant for breaking shins.
-| Mailman                                        | [[The World/Settlements/Port 7.md\|Port 7]] |
-| [[The World/NPCs/Igor Rykov.md\|Igor Rykov]]                     | The leader of the [[Rykov Clan]] and father of [[Helga Rykov]].                 | Leader of the [[Rykov Clan]]                   | [[The World/Settlements/Port 7.md\|Port 7]] |
+              | Mailman                                        | [[The World/Settlements/Port 7.md\|Port 7]] |
+| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]             | Centaur Sorcerer whose courage and strength is only beaten by her heart.        | Adventurer                                     | [[The World/Settlements/Port 7.md\|Port 7]] |
+| [[The World/NPCs/Igor Rykov.md\|Igor Rykov]]                     | Warrior of the [[Ironhoof]] and father of [[Helga Rykov]].                      | Warrior                                        | [[The World/Settlements/Port 7.md\|Port 7]] |
 | [[_Players and PCs/PCs/Igvar.md\|Igvar]]                         | Short goblin Rune Knight                                                        | Adventurer                                     | [[The World/Settlements/Port 7.md\|Port 7]] |
 | [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]               | A prodigous wizard with limitless imagination and potential.                    | Adventurer                                     | [[The World/Settlements/Port 7.md\|Port 7]] |
 | [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]] | A member of the [[Takers Guild]].                                               | Thief                                          | [[The World/Settlements/Port 7.md\|Port 7]] |
@@ -114,8 +112,8 @@ view:
 | [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]           | A traveling bard and a gambling addict.                                         | Adventurer                                     | [[The World/Settlements/Port 7.md\|Port 7]] |
 | [[The World/NPCs/Sylris Hunt.md\|Sylris Hunt]]                   | Spymaster of [[unnamed elf settlement]].                                        | Spymaster                                      | [[The World/Settlements/Port 7.md\|Port 7]] |
 
-# Points of Interest
 
+# Points of Interest
 | File                                                                 | Description                                                                                | Type                                 |
 | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------ |
 | [[The World/POI/Gizmo's House.md\|Gizmo's House]]                    | [[Gizmo]]'s house in [[Port 7]].                                                           | House                                |
@@ -125,8 +123,8 @@ view:
 | [[The World/Establishments/The Solemn Sphere.md\|The Solemn Sphere]] | A simple tavern and inn run by [[Nine Featherfalls]].                                      | <ul><li>Tavern</li><li>Inn</li></ul> |
 | [[The World/Establishments/Valor's Vault.md\|Valor's Vault]]         | A casino in [[Port 7]].                                                                    | Casino                               |
 
-# Factions
 
+# Factions
 | File                                                                 | Description                              |
 | -------------------------------------------------------------------- | ---------------------------------------- |
 | [[The World/Factions/Mithril Stronghearts.md\|Mithril Stronghearts]] | The official grudgby team of [[Port 7]]. |
