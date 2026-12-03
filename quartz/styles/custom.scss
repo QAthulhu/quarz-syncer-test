@@ -1,7 +1,7 @@
 @use "./syncer";
 
 // Palette sampled from the Obsidian (ITS wotc-beyond, light) screenshots
-$bg: #fff9f0;
+$bg: #fff8ec;
 $red: #c14343;
 $orange: #f4a460;
 $text: #412f2f;
@@ -132,6 +132,21 @@ $row-alt: #fdefde;
 .callout[data-callout^="infobox"] strong {
   color: $text !important;
 }
+
+// Center the infobox titles
+.callout[data-callout^="infobox"] :is(h1, h2, h3, h4, h5, h6) {
+  text-align: center !important;
+  justify-content: center !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.callout[data-callout^="infobox"] :is(h1, h2, h3, h4, h5, h6) a[role="anchor"] {
+  display: none !important;
+}
+
 // Remove empty margins and the big top gap
 .page {
   max-width: none !important;
@@ -151,17 +166,45 @@ $row-alt: #fdefde;
     padding-top: 1.5rem !important;
   }
 }
+// Remove side and bottom gaps
+@media all and (min-width: 801px) {
+  html,
+  body,
+  #quartz-root,
+  .page,
+  .page > #quartz-body {
+    max-width: none !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    box-sizing: border-box !important;
+  }
 
-// Center the infobox titles
-.callout[data-callout^="infobox"] :is(h1, h2, h3, h4, h5, h6) {
-  text-align: center !important;
-  justify-content: center !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
+  .sidebar.left {
+    left: 0 !important;
+  }
+
+  .sidebar.right {
+    right: 0 !important;
+  }
+
+  .page > #quartz-body .center {
+    padding-right: 1rem !important;
+  }
 }
 
-.callout[data-callout^="infobox"] :is(h1, h2, h3, h4, h5, h6) a[role="anchor"] {
-  display: none !important;
+// Bottom gap
+.page,
+#quartz-root,
+body {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+footer {
+  margin-top: 1rem !important;
+  margin-bottom: 0 !important;
+  padding-bottom: 1rem !important;
 }
