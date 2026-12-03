@@ -2,7 +2,7 @@
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
 created: 2024-08-29T21:18:19.638Z
-modified: 2026-12-03T20:34:30.272Z
+modified: 2026-12-03T20:36:52.601Z
 ---
 
 > [!infobox|right]
@@ -39,6 +39,9 @@ Port town in [[The Black Lands]], now a wasteland.
 
 # Map
 <button class="map-toggle" onclick="document.body.classList.toggle('zm-open');setTimeout(function(){var b=document.querySelector('.zm-hud__button');if(b){b.click()}},150)">⛶ Open / close full map</button>
+```html
+<img src="x" style="display:none" onerror="(function(){if(window._zl)return;window._zl=1;function f(){document.querySelectorAll('.zm-marker').forEach(function(m){var i=m.querySelector('.zm-marker-inv');if(!i)return;var r=/scale\(([\d.]+)\)/.exec(i.style.transform||'');if(!r)return;m.querySelectorAll('.zm-marker-label,.zm-marker-tooltip').forEach(function(l){l.style.scale=r[1];l.style.transformOrigin=l.style.bottom==='100%'?'50% 100%':'50% 0'})});requestAnimationFrame(f)}f()})()">
+```
 ```zoommap
 imageBases:
   - path: z_assets/images/Port 7/IMG-Port 7 Map-20260724031324762.webp
