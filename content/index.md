@@ -1,6 +1,6 @@
 ---
 publish: true
-created: 2026-12-02T16:47:57.183Z
+created: 2026-06-24T17:27:43.615Z
 modified: 2026-12-03T07:50:49.244Z
 ---
 
@@ -75,37 +75,35 @@ templater true
 
 
 ## 📜 Featured Character
-### [[_Players and PCs/PCs/Kinch na Shannach|Kinch na Shannach]]
+### [[_Players and PCs/PCs/Lilix Malorum|Lilix Malorum]]
 
-![](app://94e258ff8551c619045684d9f5c43003e4e2/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Kinch na Shannach-20251024030619883.webp?1761246379880)
+![](app://e2c4236931919a40915f58831c01f3a214de/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526)
 
 Basic Information
 
 Race
 
-Human
+[[z_assets/CLI/races/tiefling|Tiefling]]
 
 Class
 
-[[z_assets/CLI/classes/rogue-arcane-trickster|Arcane Trickster]] [[z_assets/CLI/classes/rogue|Rogue]]
+[[z_assets/CLI/classes/cleric-grave-domain-xge|Grave Domain]] [[z_assets/CLI/classes/cleric|Cleric]]
 
 Gender
 
-Male
+Female
 
 Occupation
 
-Thief
+General
 
 Home
 
-[[The World/Settlements/Northwood|Northwood]]
+[[The World/Regions/Hell|Hell]]
 
 Current Location
 
-[[The World/Settlements/Port 7|Port 7]]
-
-A member of the [[Takers Guild|Takers Guild]].
+[[The World/Regions/Hell|Hell]]
 
 🎲 Random Article
 
