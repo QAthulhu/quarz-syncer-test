@@ -1,13 +1,30 @@
 @use "./syncer";
 
-// Palette sampled from the Obsidian (ITS wotc-beyond, light) screenshots
+// =============================================================================
+// 1. PALETTE
+//    Sampled from Obsidian (ITS Theme, wotc-beyond, light mode)
+// =============================================================================
 $bg: #fff8ec;
 $red: #c14343;
 $orange: #f4a460;
 $text: #412f2f;
 $sand: #fbe2c5;
+$row: #fce9d2;
+$row-alt: #fdefde;
+$glow: #fdd29e;
 
-:root,
+$font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+@mixin heading-underline($color) {
+  color: $color !important;
+  border-bottom: 3px solid !important;
+  border-image: linear-gradient(90deg, $color, rgba($color, 0)) 1 !important;
+}
+
+// =============================================================================
+// 2. LIGHT-MODE COLOURS
+//    Scoped to light mode so the site's dark mode keeps the theme's own colours.
+// =============================================================================
 :root[saved-theme="light"] {
   --light: #{$bg} !important;
   --lightgray: #{$sand} !important;
@@ -16,157 +33,106 @@ $sand: #fbe2c5;
   --secondary: #{$red} !important;
   --tertiary: #{$orange} !important;
   --highlight: rgba(244, 164, 96, 0.18) !important;
+
+  // Page, sidebar, and sidebar widget backgrounds
+  body,
+  #quartz-body,
+  .page,
+  .center,
+  .sidebar,
+  .backlinks,
+  .backlinks :is(ul, li, a),
+  .search .search-button {
+    background-color: $bg !important;
+  }
+
+  // Headings
+  .center h1 {
+    @include heading-underline($red);
+  }
+
+  .center h2 {
+    @include heading-underline($orange);
+  }
+
+  // Internal links
+  .center a.internal {
+    color: $red !important;
+    background-color: transparent !important;
+  }
+
+  // Table rows
+  .center td {
+    background-color: $row !important;
+  }
+
+  .center tbody tr:nth-child(even) td {
+    background-color: $row-alt !important;
+  }
+
+  // Edge glow, like the Obsidian ITS theme
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    box-shadow: inset 0 0 50px $glow;
+  }
+
+  // Infobox colours
+  .callout[data-callout^="infobox"] {
+    :is(h1, h2, h3, h4, h5, h6) {
+      background-color: $sand !important;
+      color: $text !important;
+      font-family: $font-sans !important;
+    }
+
+    li::marker {
+      color: $red !important;
+    }
+
+    strong {
+      color: $text !important;
+    }
+  }
 }
 
-body,
-#quartz-body,
-.page,
-.center {
-  background-color: $bg !important;
+// =============================================================================
+// 3. TYPOGRAPHY
+// =============================================================================
+.center :is(h1, h2, h3, h4) {
+  font-family: $font-sans !important;
 }
 
-.center h1,
-.center h2,
-.center h3,
-.center h4 {
-  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif !important;
-}
-
-.center h1 {
-  color: $red !important;
-  border-bottom: 3px solid !important;
-  border-image: linear-gradient(90deg, $red, rgba(193, 67, 67, 0)) 1 !important;
-}
-
-.center h2 {
-  color: $orange !important;
-  border-bottom: 3px solid !important;
-  border-image: linear-gradient(90deg, $orange, rgba(244, 164, 96, 0)) 1 !important;
-}
-
-.center a.internal {
-  color: $red !important;
-  background-color: transparent !important;
-}
-// Second pass: remaining blocks
-$row: #fce9d2;
-$row-alt: #fdefde;
-
-.sidebar,
-.sidebar.left,
-.sidebar.right {
-  background-color: $bg !important;
-}
-
-.graph-outer,
-#graph-container,
-.graph-container,
-.backlinks,
-.backlinks ul,
-.backlinks li,
-.backlinks li a,
-.search .search-button {
-  background-color: $bg !important;
-}
-
-.center td {
-  background-color: $row !important;
-}
-
-.center tbody tr:nth-child(even) td {
-  background-color: $row-alt !important;
-}
-
-.breadcrumb-element a {
-  color: $red !important;
-}
-
-// Edge glow like the Obsidian ITS theme (sampled from screenshot)
-:root[saved-theme="light"] body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 9999;
-  box-shadow: inset 0 0 50px rgba(253, 210, 158, 1);
-}
-
-// Guess: removes a leftover second underline under headings
-.center h1::after,
-.center h2::after {
+// Removes a leftover second underline under headings
+.center :is(h1, h2)::after {
   display: none !important;
 }
 
-// Give the body more room: no right sidebar
-@media all and (min-width: 801px) {
-  .page {
-    max-width: 1500px !important;
-  }
-  .page > #quartz-body {
-    grid-template-columns: 320px minmax(0, 1fr) !important;
-    grid-template-areas:
-      "grid-sidebar-left grid-header"
-      "grid-sidebar-left grid-center"
-      "grid-sidebar-left grid-footer" !important;
-  }
-  .sidebar.right {
-    display: none !important;
-  }
-}
-
-// Infobox look
-.callout[data-callout^="infobox"] :is(h1, h2, h3, h4, h5, h6) {
-  background-color: $sand !important;
-  color: $text !important;
-  font-family: "Inter", "Segoe UI", system-ui, sans-serif !important;
-}
-
-.callout[data-callout^="infobox"] ul {
-  list-style-type: "◆  " !important;
-}
-
-.callout[data-callout^="infobox"] li::marker {
-  color: $red !important;
-}
-
-.callout[data-callout^="infobox"] strong {
-  color: $text !important;
-}
-
-// Center the infobox titles
-.callout[data-callout^="infobox"] :is(h1, h2, h3, h4, h5, h6) {
-  text-align: center !important;
-  justify-content: center !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-}
-
-.callout[data-callout^="infobox"] :is(h1, h2, h3, h4, h5, h6) a[role="anchor"] {
-  display: none !important;
-}
-
-// Remove empty margins and the big top gap
+// =============================================================================
+// 4. PAGE LAYOUT
+//    Full-width page, left sidebar only, no outer margins
+// =============================================================================
 .page {
   max-width: none !important;
   margin: 0 !important;
   padding: 0 !important;
 }
 
-@media all and (min-width: 801px) {
-  .page > #quartz-body {
-    padding: 0 1rem !important;
-    column-gap: 1rem !important;
-  }
-  .page > #quartz-body .page-header {
-    margin-top: 1rem !important;
-  }
-  .sidebar {
-    padding-top: 1.5rem !important;
-  }
+// No gap at the bottom of the page
+#quartz-root,
+body {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
 }
-// Remove side and bottom gaps
+
+footer {
+  margin-top: 1rem !important;
+  margin-bottom: 0 !important;
+  padding-bottom: 1rem !important;
+}
+
 @media all and (min-width: 801px) {
   html,
   body,
@@ -182,29 +148,80 @@ $row-alt: #fdefde;
     box-sizing: border-box !important;
   }
 
+  .page > #quartz-body {
+    padding: 0 !important;
+    column-gap: 1rem !important;
+    grid-template-columns: 320px minmax(0, 1fr) !important;
+    grid-template-areas:
+      "grid-sidebar-left grid-header"
+      "grid-sidebar-left grid-center"
+      "grid-sidebar-left grid-footer" !important;
+
+    .page-header {
+      margin-top: 1rem !important;
+    }
+
+    .center {
+      padding-right: 1rem !important;
+    }
+  }
+
+  .sidebar {
+    padding-top: 1.5rem !important;
+  }
+
   .sidebar.left {
     left: 0 !important;
   }
 
+  // The right sidebar is unused
   .sidebar.right {
-    right: 0 !important;
-  }
-
-  .page > #quartz-body .center {
-    padding-right: 1rem !important;
+    display: none !important;
   }
 }
 
-// Bottom gap
-.page,
-#quartz-root,
-body {
-  padding-bottom: 0 !important;
-  margin-bottom: 0 !important;
+// =============================================================================
+// 5. BREADCRUMBS
+//    Show only the immediate parent, as plain text
+// =============================================================================
+.breadcrumb-container .breadcrumb-element {
+  display: none !important;
+
+  &:nth-last-child(2) {
+    display: inline-block !important;
+
+    p {
+      display: none !important;
+    }
+
+    a {
+      pointer-events: none !important;
+      cursor: default !important;
+      text-decoration: none !important;
+      color: var(--darkgray) !important;
+    }
+  }
 }
 
-footer {
-  margin-top: 1rem !important;
-  margin-bottom: 0 !important;
-  padding-bottom: 1rem !important;
+// =============================================================================
+// 6. INFOBOX STRUCTURE
+//    Centered titles, diamond bullets
+// =============================================================================
+.callout[data-callout^="infobox"] {
+  :is(h1, h2, h3, h4, h5, h6) {
+    text-align: center !important;
+    justify-content: center !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+
+    a[role="anchor"] {
+      display: none !important;
+    }
+  }
+
+  ul {
+    list-style-type: "◆  " !important;
+  }
 }
