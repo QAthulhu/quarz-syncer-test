@@ -271,11 +271,59 @@ footer {
 }
 
 // =============================================================================
-// 8. MAP MARKER LABELS
+// 8. MAP: THUMBNAIL, CLICK TO TOGGLE FULL SCREEN
+//    The note has a button that toggles the "zm-open" class on <body>.
 // =============================================================================
-[class*="zm-"][class*="label"],
-[class*="marker"][class*="label"] {
-  font-size: 14px !important;
-  line-height: 1.25 !important;
-  padding: 2px 6px !important;
+.map-toggle {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid $red;
+  border-radius: 6px;
+  background: $bg;
+  color: $red;
+  font: inherit;
+  cursor: pointer;
+}
+
+// Thumbnail: the whole map box shrunk to 40%, not draggable
+*:has(> .zm-clip) {
+  zoom: 0.4;
+  pointer-events: none;
+}
+
+// Full screen
+body.zm-open {
+  overflow: hidden;
+}
+
+body.zm-open *:has(> .zm-clip) {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: none !important;
+  margin: 0 !important;
+  zoom: 1 !important;
+  z-index: 10000 !important;
+  pointer-events: auto !important;
+  background: #1b1b1b !important;
+}
+
+body.zm-open .zm-clip {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+body.zm-open .map-toggle {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 10001;
+}
+
+.zm-marker-tooltip {
+  font-size: 28px !important;
+  line-height: 1.2 !important;
+  padding: 3px 10px !important;
 }
