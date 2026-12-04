@@ -1,8 +1,8 @@
 ---
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
-created: 2026-12-03T20:57:24.607Z
-modified: 2026-12-04T08:59:38.533Z
+created: 2024-08-29T21:18:19.638Z
+modified: 2026-12-04T09:31:29.551Z
 ---
 
 > [!infobox|right]
@@ -69,7 +69,25 @@ view:
   centerX: 0.303353
   centerY: 0.406792
 ```
-
+```zoommap
+imageBases:
+  - path: z_assets/images/Faerun Map/IMG-Faerun Map-20260713175514537.png
+markers: faerun.markers.json
+markerLayers:
+  - Default
+minZoom: 0.25
+maxZoom: 2
+wrap: false
+responsive: false
+height: 600px
+resizable: false
+resizeHandle: native
+render: dom
+imageRendering: auto
+id: map-faerun-1
+align: left
+width: 800px
+```
 # People
 #### Citizens
 |Name|Description|Race|Occupation|
@@ -80,10 +98,10 @@ view:
 |[[The World/NPCs/Coach Meatgrip\|Coach Meatgrip]]|Retired grudgby player and coach for the [[Mithril Stronghearts\|Mithril Stronghearts]].|Dwarf|Grudgby Coach|
 |[[The World/NPCs/Fabio\|Fabio]]|The majestic Fabio.|Horse|Horse|
 |[[The World/NPCs/Gizmo Rockstein\|Gizmo Rockstein]]|A gnome artificer that is more than meets the eye.|[[z_assets/CLI/races/gnome\|Gnome]]|Artificer|
-|[[The World/NPCs/Grease\|Grease]]|[[Gizmo\|Gizmo]]'s former assisstant and mechanic of [[The Gizmo\|The Gizmo]]|[[z_assets/CLI/races/half-orc\|Half-Orc]]|Mechanic|
 |[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]|Captain of the [[Sandstone Sentinels\|Sandstone Sentinels]] in [[Port 7\|Port 7]].|Human|Guard Captain|
-|[[The World/NPCs/Jason\|Jason]]|A bright young boy.|Human|Ship Hand|
+|[[The World/NPCs/Grease\|Grease]]|[[Gizmo\|Gizmo]]'s former assisstant and mechanic of [[The Gizmo\|The Gizmo]]|[[z_assets/CLI/races/half-orc\|Half-Orc]]|Mechanic|
 |[[The World/NPCs/Hot Pockets\|Hot Pockets]]|An enterprising merchant and businessman.|Gnome|Merchant|
+|[[The World/NPCs/Jason\|Jason]]|A bright young boy.|Human|Ship Hand|
 |[[The World/NPCs/Kiki the Mokonoko\|Kiki the Mokonoko]]|An orange mokonoko with a parrot head and affinity to fire. It is proud and bold, always leading when walking.|Mokonoko|Mount|
 |[[The World/NPCs/Lunchbox Dreggs\|Lunchbox Dreggs]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]] and assistant florist.|Goliath|Assistant Florist|
 |[[The World/NPCs/Max Steel\|Max Steel]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]], now head of security for [[Valor's Vault\|Valor's Vault]].|Half-Orc|Bouncer|
@@ -97,16 +115,16 @@ view:
 |Name|Description|Race|Occupation|
 |---|---|---|---|
 |[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|A strange foreign wizard in thick robes that can control the forces of gravity.|Unknown|Adventurer|
-|[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|A ranger from the party of heroes that can travel through planes.|Harengon|Adventurer|
 |[[_Players and PCs/PCs/Copernicus\|Copernicus]]|A traveling author on the search for the Purple Lights|[[z_assets/CLI/races/gnome\|Gnome]]|Author|
+|[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|A ranger from the party of heroes that can travel through planes.|Harengon|Adventurer|
 |[[_Players and PCs/PCs/Duriks\|Duriks]]|A dwarven craftsman that inspires others through song.|Dwarf|Craftsman|
-|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|Half-Elf druid on a search to find her destiny.|Half-Elf|Adventurer|
 |[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|[[z_assets/CLI/races/human\|Human]]|Mailman|
 |[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Adventurer|
-|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|A prodigous wizard with limitless imagination and potential.|Human-[[aasimar-mpmm\|Aasimar]]|Adventurer|
-|[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Adventurer|
+|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|Half-Elf druid on a search to find her destiny.|Half-Elf|Adventurer|
 |[[_Players and PCs/PCs/Igvar\|Igvar]]|Short goblin Rune Knight|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Adventurer|
+|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|A prodigous wizard with limitless imagination and potential.|Human-[[aasimar-mpmm\|Aasimar]]|Adventurer|
 |[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|Human|Thief|
+|[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Adventurer|
 |[[_Players and PCs/PCs/Ovo\|Ovo]]|A mystical guardian charged with protecting [[John Faruz\|John Faruz]].|Owlin|Guardian|
 |[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|A traveling bard and a gambling addict.|[[z_assets/CLI/races/halfling\|Halfling]]|Adventurer|
 |[[_Players and PCs/PCs/Rook Sandstone\|Rook Sandstone]]|Earth Genasi Paladin with a love for mayonnaise.|Earth Genasi|Adventurer|

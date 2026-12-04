@@ -1,6 +1,6 @@
 ---
 publish: true
-created: 2026-12-02T16:47:57.183Z
+created: 2026-06-24T17:27:43.615Z
 modified: 2026-12-03T07:50:49.244Z
 ---
 
@@ -75,23 +75,23 @@ templater true
 
 
 ## 📜 Featured Character
-### [[_Players and PCs/PCs/Omisha|Omisha]]
+### [[_Players and PCs/PCs/Manny the Manotaur|Manny the Manotaur]]
 
-![](app://94e258ff8551c619045684d9f5c43003e4e2/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Omisha-20240829043457794.webp?1724877297791)
+![](app://bdd933962e13c47a4d4d95d34f55c177ba48/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Manny the Manotaur/IMG-Manny the Manotaur-20261125021633016.webp?1795544193018)
 
 Basic Information
 
 Race
 
-Aasimar
+[[centaur-mpmm|Centaur]]-[[minotaur-mpmm|Minotaur]]
 
 Class
 
-Grave Domain Cleric
+[[z_assets/CLI/classes/barbarian-path-of-the-totem-warrior|Path of the Totem Warrior]] [[z_assets/CLI/classes/barbarian|Barbarian]]
 
 Gender
 
-Female
+Male
 
 Occupation
 
@@ -99,13 +99,13 @@ Adventurer
 
 Home
 
-Unknown
+[[The World/Regions/The Ring of Hooves|The Ring of Hooves]]
 
 Current Location
 
-[[The World/Settlements/Port 8|Port 8]]
+[[The World/Settlements/Port Meridian|Port Meridian]]
 
-A cleric who must learn to control the power bestowed upon her by her divine lineage.
+An outcast of the [[Windhoof|Windhoof]], he seeks to bring home a trophy to earn his place.
 
 🎲 Random Article
 
