@@ -283,11 +283,12 @@ footer {
 }
 
 // =============================================================================
-// 8. MAP: THUMBNAIL, CLICK TO TOGGLE FULL SCREEN
+// 8. MAPS: THUMBNAILS, CLICK A MAP TO OPEN IT FULL SCREEN
+//    The script in the note adds "zm-big" to the map you open and
+//    "zm-wait" while it sets its opening zoom.
 // =============================================================================
 .map-toggle {
-  display: inline-block;
-  margin: 0 0 0.5rem;
+  display: none;
   padding: 0.3rem 0.8rem;
   border: 1px solid $red;
   border-radius: 6px;
@@ -297,8 +298,23 @@ footer {
   cursor: pointer;
 }
 
-// Thumbnail: static 320x320 picture of the map (4096px map * 0.078125 = 320px)
-body:not(.zm-open) .zm-root {
+body.zm-open {
+  overflow: hidden;
+}
+
+body.zm-open .map-toggle {
+  display: inline-block;
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 10001;
+}
+
+// Thumbnails: every map that isn't full screen
+.zm-root:not(.zm-big) {
+  display: inline-block !important;
+  vertical-align: top;
+  margin: 0 0.75rem 0.75rem 0 !important;
   width: 320px !important;
   height: 320px !important;
   overflow: hidden;
@@ -314,18 +330,15 @@ body:not(.zm-open) .zm-root {
     display: none !important;
   }
 
+  // --zs is set by the script: 320px divided by the map's own size
   .zm-world {
-    transform: scale(0.078125) !important;
+    transform: scale(var(--zs, 0.078125)) !important;
     transform-origin: 0 0 !important;
   }
 }
 
 // Full screen
-body.zm-open {
-  overflow: hidden;
-}
-
-body.zm-open .zm-root {
+.zm-root.zm-big {
   position: fixed !important;
   inset: 0 !important;
   width: 100vw !important;
@@ -342,15 +355,7 @@ body.zm-open .zm-root {
   }
 }
 
-body.zm-open .map-toggle {
-  position: fixed;
-  top: 12px;
-  right: 12px;
-  z-index: 10001;
-}
-
-// While the map sets its opening zoom, show the dark full-screen backdrop
-// right away and hide only the map contents
-body.zm-opening .zm-root > * {
+// Dark backdrop shows right away, map contents appear once zoomed
+.zm-root.zm-wait > * {
   visibility: hidden !important;
 }
