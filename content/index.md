@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-06-24T17:27:43.615Z
-modified: 2026-12-03T07:50:49.244Z
+modified: 2026-12-04T17:23:07.218Z
 ---
 
 ```ad-quote
@@ -20,26 +20,6 @@ The greater world remains undiscovered, but kingdoms have arisen in the East.
 
 - [[Player List]]
 
-```button
-name New Session
-type note(New Session, tab) template
-action session
-templater true
-```
-
-```button
-name New PC
-type note(_Temp/NPC <% tp.date.now("YYYYMMDDHHmmss") %>, tab) template
-action PC
-templater true
-```
-
-```button
-name New NPC
-type note(_Temp/NPC <% tp.date.now("YYYYMMDDHHmmss") %>, tab) template
-action NPC
-templater true
-```
 ## 🕯️ Recent Sessions
 - [[Sessions by Date]]
 - [[Sessions by Campaign]]
@@ -108,10 +88,3 @@ Current Location
 A Scribe Wizard in search of purpose and knowledge.
 
 🎲 Random Article
-
-```ad-info
-test
-```
-
-## 🔗 Indexes
-- [[Monster Database]]
