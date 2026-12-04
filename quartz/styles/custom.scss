@@ -349,7 +349,8 @@ body.zm-open .map-toggle {
   z-index: 10001;
 }
 
-// Hide the map while it sets its opening zoom
-body.zm-opening .zm-root {
-  opacity: 0 !important;
+// While the map sets its opening zoom, show the dark full-screen backdrop
+// right away and hide only the map contents
+body.zm-opening .zm-root > * {
+  visibility: hidden !important;
 }
