@@ -31,7 +31,7 @@ The greater world remains undiscovered, but kingdoms have arisen in the East.
 |September 06, 2026|[[_Sessions/The Heart of Faerun/THOF - S01E12 - AW- 09-06-26\|AW]]|The Heart of Faerun|12|10|
 |August 23, 2026|[[_Sessions/The Heart of Faerun/THOF - S01E11 - AW - 08-23-26\|AW]]|The Heart of Faerun|11|8|
 |August 17, 2026|[[_Sessions/The Heart of Faerun/THOF - S01E10 - Maya falls in love with Remy - 08-17-26\|Maya falls in love with Remy]]|The Heart of Faerun|10|8|
-|August 02, 2026|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|The Heart of Faerun|1|3|
+|August 02, 2026|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|News Team Assemble|1|3|
 |July 19, 2026|[[_Sessions/The Heart of Faerun/THOF - S01E09 - AW - 07-19-26\|AW]]|The Heart of Faerun|9|8|
 ## 🎲 Campaigns
 |Campaign|First Session|Latest Session|Episodes|
@@ -47,9 +47,9 @@ The greater world remains undiscovered, but kingdoms have arisen in the East.
 |One Shot|First Session|Latest Session|Episodes|
 |---|---|---|---|
 |It's Always Sunny in Port 7|[[_Sessions/One Shots/It's Always Sunny in Port 7/IASIP7 - S01E01 - Valor Loses Port 7 in a Bet - 06-15-25\|Valor Loses Port 7 in a Bet]]|[[_Sessions/One Shots/It's Always Sunny in Port 7/IASIP7 - S01E01 - Valor Loses Port 7 in a Bet - 06-15-25\|Valor Loses Port 7 in a Bet]]|1|
+|News Team Assemble|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|1|
 |Silence of the Yams|[[_Sessions/One Shots/Silence of the Yams/SOTY - S01E01 - Air Spud - 09-27-26\|Air Spud]]|[[_Sessions/One Shots/Silence of the Yams/SOTY - S01E01 - Air Spud - 09-27-26\|Air Spud]]|1|
 |The Game of Valrois|[[_Sessions/One Shots/The Game of Valrois/TGOV - E01 - Wedding Troubles - 02-22-25\|Wedding Troubles]]|[[_Sessions/One Shots/The Game of Valrois/TGOV - E01 - Wedding Troubles - 02-22-25\|Wedding Troubles]]|1|
-|The Heart of Faerun|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|1|
 |The Masquerade of Mysteries|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E01 - The Masquerade - 01-27-25\|The Masquerade]]|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E02 - The Masquerade Unveiled - 02-02-25\|The Masquerade Unveiled]]|2|
 |To Hell And Back Again|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|1|
 

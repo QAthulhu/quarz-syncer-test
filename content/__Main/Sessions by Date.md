@@ -59,7 +59,7 @@ modified: 2026-12-04T17:06:59.454Z
 |June 28, 2026|The Heart of Faerun|7|[[_Sessions/The Heart of Faerun/THOF - S01E07 - AW - 06-28-26\|aw]]|
 |July 05, 2026|The Heart of Faerun|8|[[_Sessions/The Heart of Faerun/THOF - S01E08 - AW - 07-05-26\|AW]]|
 |July 19, 2026|The Heart of Faerun|9|[[_Sessions/The Heart of Faerun/THOF - S01E09 - AW - 07-19-26\|AW]]|
-|August 02, 2026|The Heart of Faerun|1|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|
+|August 02, 2026|News Team Assemble|1|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|
 |August 17, 2026|The Heart of Faerun|10|[[_Sessions/The Heart of Faerun/THOF - S01E10 - Maya falls in love with Remy - 08-17-26\|Maya falls in love with Remy]]|
 |August 23, 2026|The Heart of Faerun|11|[[_Sessions/The Heart of Faerun/THOF - S01E11 - AW - 08-23-26\|AW]]|
 |September 06, 2026|The Heart of Faerun|12|[[_Sessions/The Heart of Faerun/THOF - S01E12 - AW- 09-06-26\|AW]]|

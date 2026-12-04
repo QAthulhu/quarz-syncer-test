@@ -10,6 +10,12 @@ modified: 2026-12-04T17:06:56.255Z
 |---|---|---|---|
 |1|[[_Sessions/One Shots/It's Always Sunny in Port 7/IASIP7 - S01E01 - Valor Loses Port 7 in a Bet - 06-15-25\|Valor Loses Port 7 in a Bet]]|June 15, 2025|5|
 
+## News Team Assemble
+
+|Session|Title|Date|Lvl|
+|---|---|---|---|
+|1|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|August 02, 2026|3|
+
 ## Silence of the Yams
 
 |Session|Title|Date|Lvl|
@@ -86,7 +92,6 @@ modified: 2026-12-04T17:06:56.255Z
 |Session|Title|Date|Lvl|
 |---|---|---|---|
 |1|[[_Sessions/The Heart of Faerun/THOF - S01E01 - AW - 05-17-26\|aw]]|May 17, 2026|6|
-|1|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|August 02, 2026|3|
 |2|[[_Sessions/The Heart of Faerun/THOF - S01E02 - AW - 05-24-26\|aw]]|May 24, 2026|6|
 |3|[[_Sessions/The Heart of Faerun/THOF - S01E03 - AW - 05-31-26\|aw]]|May 31, 2026|6|
 |4|[[_Sessions/The Heart of Faerun/THOF - S01E04 - AW - 06-07-26\|aw]]|June 07, 2026|6|
