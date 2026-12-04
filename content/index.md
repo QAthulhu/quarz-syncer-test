@@ -75,37 +75,37 @@ templater true
 
 
 ## 📜 Featured Character
-### [[_Players and PCs/PCs/Manny the Manotaur|Manny the Manotaur]]
+### [[_Players and PCs/PCs/Maya intra Meti|Maya intra Meti]]
 
-![](app://bdd933962e13c47a4d4d95d34f55c177ba48/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Manny the Manotaur/IMG-Manny the Manotaur-20261125021633016.webp?1795544193018)
+![](app://bdd933962e13c47a4d4d95d34f55c177ba48/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Maya intra Meti/IMG-Maya intra Meti-20261125022129236.webp?1795544489237)
 
 Basic Information
 
 Race
 
-[[centaur-mpmm|Centaur]]-[[minotaur-mpmm|Minotaur]]
+[[z_assets/CLI/races/human|Human]]
 
 Class
 
-[[z_assets/CLI/classes/barbarian-path-of-the-totem-warrior|Path of the Totem Warrior]] [[z_assets/CLI/classes/barbarian|Barbarian]]
+[[z_assets/CLI/classes/wizard-order-of-scribes-tce|Order of Scribes]] [[z_assets/CLI/classes/wizard|Wizard]]
 
 Gender
 
-Male
+Female
 
 Occupation
 
-Adventurer
+Mercenary
 
 Home
 
-[[The World/Regions/The Ring of Hooves|The Ring of Hooves]]
+Unknown
 
 Current Location
 
 [[The World/Settlements/Port Meridian|Port Meridian]]
 
-An outcast of the [[Windhoof|Windhoof]], he seeks to bring home a trophy to earn his place.
+A Scribe Wizard in search of purpose and knowledge.
 
 🎲 Random Article
 
