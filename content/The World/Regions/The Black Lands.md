@@ -1,7 +1,7 @@
 ---
 publish: true
 description: A land ruled by [[The Gods of Destruction]] and [[The Betrayer God]]
-created: 2024-08-29T21:18:19.623Z
+created: 2026-12-03T18:06:51.926Z
 modified: 2026-12-03T18:06:51.926Z
 ---
 
@@ -69,12 +69,7 @@ Basic overview
 |Name|Description|Type|
 |---|---|---|
 |[[The World/POI/Ancient Mistletoe\|Ancient Mistletoe]]|An ancient mistletoe tree growing in the central plaza of [[Crossed Mistletoe\|Crossed Mistletoe]].|Tree|
-|[[The World/POI/Bridge of Ursel\|Bridge of Ursel]]|The massive bridge leading from the [[Durinhold Entrance Plaza\|Durinhold Entrance Plaza]] to the [[Durinhold City Ruins\|Inner City]]. It is 150ft long, 30ft wide, and is 100ft above the lava moat.|- Bridge|
 |[[The World/POI/Diamond Tower\|Diamond Tower]]|A large tower, hotel, casino, and central office of [[Ajax\|Ajax]] in [[Diamond City\|Diamond City]].|Tower|
-|[[The World/POI/Durinhold City Ruins\|Durinhold City Ruins]]|The ruins of the city of Durinhold|- District<br>- Ruins|
-|[[The World/POI/Durinhold Deep Roads\|Durinhold Deep Roads]]|Large, carved tunnels leading from [[Durinhold\|Durinhold]] to the cave system of [[Mount Hoxxes\|Mount Hoxxes]]|Tunnel|
-|[[The World/POI/Durinhold Entrance Plaza\|Durinhold Entrance Plaza]]|A plaza at the entrance of [[Durinhold\|Durinhold]]. Has four large dwarven statues leading to [[Durin's Bane Bridge\|Durin's Bane Bridge]]|Plaza|
-|[[The World/POI/Durinhold Vault\|Durinhold Vault]]|A massive vault at the edge of [[Durinhold\|Durinhold]] holding unknown secrets.|Vault|
 |[[The World/POI/Eternal Ember\|Eternal Ember]]|An ever-burning mystical blue flame used by [[The Tinkers\|The Tinkers]] to create [[The Made\|The Made]].|Flame|
 |[[The World/POI/Gizmo's House\|Gizmo's House]]|[[Gizmo\|Gizmo]]'s house in [[Port 7\|Port 7]].|House|
 |[[The World/POI/Gizmo's Lab\|Gizmo's Lab]]|A multi-level underground laboratory hidden beneath [[Gizmo's House\|Gizmo's House]].|Laboratory|
@@ -84,7 +79,6 @@ Basic overview
 |[[The World/POI/House Venture Palace\|House Venture Palace]]|The palace of [[House Venture\|House Venture]] located in [[Raven's Rest\|Raven's Rest]].|Palace|
 |[[The World/POI/House Venture Vault\|House Venture Vault]]|A massive vault located within the [[House Venture Palace\|House Venture Palace]] said to contain [[The Pact of Gold and Thread\|The Pact of Gold and Thread]].|Vault|
 |[[The World/POI/Main Forge\|Main Forge]]|A massive forge at the center of [[Ace's Foundry\|Ace's Foundry]] billowing out blue smoke from its chimney|Forge|
-|[[The World/POI/Mount Hoxxes\|Mount Hoxxes]]|A massive mountain in [[The Black Lands\|The Black Lands]] rich in ores and metals known for its ever-changing caves and tunnels. Being mined by [[Deep Rock Global\|Deep Rock Global]]|Mountain|
 |[[The World/POI/Mount Thargrum\|Mount Thargrum]]|A mountain in that is rich in ore and inhabited by [[The Stone Foot Clan\|The Stone Foot Clan]]|Mountain|
 |[[The World/POI/Nest of Elation\|Nest of Elation]]|A temple devoted to [[Lliira\|Lliira]] and home of [[Leda Swanec\|Leda Swanec]].|Temple|
 |[[The World/POI/Noon River\|Noon River]]|A massive river that cuts accross [[Lendor Peninsula\|Lendor Peninsula]] from northeast to southwest|River|
@@ -106,30 +100,29 @@ Basic overview
 |---|---|
 |[[The World/Factions/Council Dusk\|Council Dusk]]|The ruling body of [[The Shades\|The Shades]] composed of the leaders of the six major factions.|
 |[[The World/Factions/Daughters of Lethander\|Daughters of Lethander]]|Worshippers of the sun god [[Lethander\|Lethander]] and rulers of [[Port 8\|Port 8]]|
-|[[The World/Factions/Deep Rock Global\|Deep Rock Global]]|Dwarven mining company funding expeditions into [[Mount Hoxxes\|Mount Hoxxes]].|
-|[[The World/Factions/Hell 43\|Hell 43]]|One of the ruling factions of [[The Shades\|The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets.|
 |[[The World/Factions/Heroes of 47\|Heroes of 47]]|One of the factions playing the games in [[Mischief\|Mischief]].|
-|[[The World/Factions/House of Hearts\|House of Hearts]]|A ruling faction in [[Mischief\|Mischief]] favored by [[Tyche\|Tyche]] himself.|
+|[[The World/Factions/Hell 43\|Hell 43]]|One of the ruling factions of [[The Shades\|The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets.|
 |[[The World/Factions/House Rostrum\|House Rostrum]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
 |[[The World/Factions/House Venture\|House Venture]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
-|[[The World/Factions/Lodge of Weavers\|Lodge of Weavers]]|One of the ruling factions of [[The Shades\|The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle\|The Pinnacle]].|
 |[[The World/Factions/House Sturgil\|House Sturgil]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
 |[[The World/Factions/Mithril Stronghearts\|Mithril Stronghearts]]|The official grudgby team of [[Port 7\|Port 7]].|
+|[[The World/Factions/Lodge of Weavers\|Lodge of Weavers]]|One of the ruling factions of [[The Shades\|The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle\|The Pinnacle]].|
+|[[The World/Factions/Sandstone Sentinels\|Sandstone Sentinels]]|The town guard of [[Port 7\|Port 7]].|
 |[[The World/Factions/Planar Vanguards\|Planar Vanguards]]|A group of dimensional travelers.|
 |[[The World/Factions/Red Cloaks\|Red Cloaks]]|The military arm of [[The Shades\|The Shades]] and controlled by [[The Stalwarts\|The Stalwarts]].|
-|[[The World/Factions/Sandstone Sentinels\|Sandstone Sentinels]]|The town guard of [[Port 7\|Port 7]].|
-|[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
 |[[The World/Factions/Takers Guild\|Takers Guild]]|A thieves guild that spans [[The Black Lands\|The Black Lands]].|
 |[[The World/Factions/The Beggar King\|The Beggar King]]|One of the ruling factions of [[The Shades\|The Shades]]. Represents the poor and marginalized.|
-|[[The World/Factions/The Gizmo Crew\|The Gizmo Crew]]|The crew of [[The Gizmo\|The Gizmo]].|
+|[[The World/Factions/House of Hearts\|House of Hearts]]|A ruling faction in [[Mischief\|Mischief]] favored by [[Tyche\|Tyche]] himself.|
+|[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
 |[[The World/Factions/The Gods of Destruction\|The Gods of Destruction]]|The dark gods that rule over [[The Black Lands\|The Black Lands]].|
+|[[The World/Factions/The Gizmo Crew\|The Gizmo Crew]]|The crew of [[The Gizmo\|The Gizmo]].|
+|[[The World/Factions/The Lucky Syndicate\|The Lucky Syndicate]]|One of the teams residing in [[Mischief\|Mischief]] trying to win their games.|
 |[[The World/Factions/The Grey Vicars\|The Grey Vicars]]|A mysterious order dedicated to preventing dimensional travelers.|
 |[[The World/Factions/The Harpers\|The Harpers]]|The Harpers are a semi-secret organization dedicated to preserving historical lore, maintaining the balance between nature and civilization, and defending the innocent from the forces of evil.|
-|[[The World/Factions/The Lucky Syndicate\|The Lucky Syndicate]]|One of the teams residing in [[Mischief\|Mischief]] trying to win their games.|
 |[[The World/Factions/The Made\|The Made]]|A former ruling faction of [[The Shades\|The Shades]], now defunct.|
-|[[The World/Factions/The Medicant Knights\|The Medicant Knights]]|A subgroup within [[The Beggar King\|The Beggar King]] that serve as their protectors and warriors.|
 |[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
+|[[The World/Factions/The Medicant Knights\|The Medicant Knights]]|A subgroup within [[The Beggar King\|The Beggar King]] that serve as their protectors and warriors.|
 |[[The World/Factions/The Stalwarts\|The Stalwarts]]|One of the ruling factions of [[The Shades\|The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion.|
-|[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
 |[[The World/Factions/Titanium Tarrasques\|Titanium Tarrasques]]|The elite grudgby team of [[Port 6\|Port 6]].|
+|[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
 |[[The World/Factions/Wayward Sons of Serret\|Wayward Sons of Serret]]|Rebels fighting back against the [[Kingdom of Norholt\|Kingdom of Norholt]].|

@@ -1,6 +1,6 @@
 ---
 publish: true
-created: 2026-06-24T17:27:43.615Z
+created: 2026-12-02T16:47:57.183Z
 modified: 2026-12-03T07:50:49.244Z
 ---
 
@@ -75,19 +75,19 @@ templater true
 
 
 ## 📜 Featured Character
-### [[_Players and PCs/PCs/Lilix Malorum|Lilix Malorum]]
+### [[_Players and PCs/PCs/Omisha|Omisha]]
 
-![](app://e2c4236931919a40915f58831c01f3a214de/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526)
+![](app://94e258ff8551c619045684d9f5c43003e4e2/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Omisha-20240829043457794.webp?1724877297791)
 
 Basic Information
 
 Race
 
-[[z_assets/CLI/races/tiefling|Tiefling]]
+Aasimar
 
 Class
 
-[[z_assets/CLI/classes/cleric-grave-domain-xge|Grave Domain]] [[z_assets/CLI/classes/cleric|Cleric]]
+Grave Domain Cleric
 
 Gender
 
@@ -95,15 +95,17 @@ Female
 
 Occupation
 
-General
+Adventurer
 
 Home
 
-[[The World/Regions/Hell|Hell]]
+Unknown
 
 Current Location
 
-[[The World/Regions/Hell|Hell]]
+[[The World/Settlements/Port 8|Port 8]]
+
+A cleric who must learn to control the power bestowed upon her by her divine lineage.
 
 🎲 Random Article
 

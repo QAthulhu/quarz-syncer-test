@@ -1,8 +1,8 @@
 ---
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
-created: 2024-08-29T21:18:19.638Z
-modified: 2026-12-03T20:57:24.607Z
+created: 2026-12-03T20:57:24.607Z
+modified: 2026-12-04T08:59:38.533Z
 ---
 
 > [!infobox|right]
@@ -35,10 +35,16 @@ modified: 2026-12-03T20:57:24.607Z
 
 
 # Overview
-Port town in [[The Black Lands]], now a wasteland.
+
+**Port 7** is a former port town situated on the eastern coast of [[the Black Lands]]. During the [[Cataclysm]], the Black Lands collided with the western coast of [[Faerûn]], leaving Port 7 landlocked. The town and its surrounding lands were further devastated by a Tarrasque attack.
+
+Following the reconstruction of Port 7, [[Valor Strongheart]] retired from his life as an adventurer to become its mayor, eventually establishing a governing council with vice mayor [[Percival Quibblesworth]] and guard captain [[Greg Hashimoto]].
+
+Since then, Port 7 has developed into a growing center of trade and a refuge for displaced populations. The town is known for its legendary heroes, eccentric residents, and the unconventional leadership of its mayor.
+
 
 # Map
-<button class="map-toggle" onclick="zmToggle()">⛶ Open / close full map<img src="x" style="display:none" onerror="(function(){if(window.zmToggle){return;}var T=0.45;function sc(){var w=document.querySelector('.zm-world');var m=w&&/scale3d\(([\d.]+)/.exec(w.style.transform);return m?parseFloat(m[1]):0;}function reveal(){setTimeout(function(){document.body.classList.remove('zm-opening');},250);}window.zmToggle=function(){var o=document.body.classList.toggle('zm-open');document.body.classList.remove('zm-opening');if(!o){return;}document.body.classList.add('zm-opening');setTimeout(function(){document.body.classList.remove('zm-opening');},3000);setTimeout(function(){var r=document.querySelector('.zm-hud__button');if(r){r.click();}setTimeout(function(){var c=document.querySelector('.zm-clip');if(!c){reveal();return;}var b=c.getBoundingClientRect();var n=0;(function s(){if(sc()>=T||n++>40){reveal();return;}c.dispatchEvent(new WheelEvent('wheel',{deltaY:-100,clientX:b.left+b.width/2,clientY:b.top+b.height/2,bubbles:true,cancelable:true}));requestAnimationFrame(s);})();},150);},150);};document.addEventListener('click',function(e){if(e.isTrusted&&!document.body.classList.contains('zm-open')&&e.target.closest&&e.target.closest('.zm-root')&&!e.target.closest('.map-toggle')){window.zmToggle();}},true);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('zm-open')){window.zmToggle();}});document.addEventListener('wheel',function(e){var c=e.target.closest&&e.target.closest('.zm-clip');if(!c){return;}var r=c.closest('.zm-root');var g;try{g=JSON.parse(r.getAttribute('data-qz-ttrpg-map-cfg')).yaml;}catch(x){return;}var s=sc();if((e.deltaY<0&&g.maxZoom&&s>=g.maxZoom-0.001)||(e.deltaY>0&&g.minZoom&&s<=g.minZoom+0.001)){e.preventDefault();e.stopImmediatePropagation();}},{capture:true,passive:false});(function f(){document.querySelectorAll('.zm-marker').forEach(function(m){var i=m.querySelector('.zm-marker-inv');var r=i&&/scale\(([\d.]+)\)/.exec(i.style.transform||'');if(!r){return;}m.querySelectorAll('.zm-marker-label,.zm-marker-tooltip').forEach(function(l){l.style.scale=r[1];l.style.transformOrigin=(l.style.bottom==='100%')?'50% 100%':'50% 0';});});requestAnimationFrame(f);})();})();"></button>
+<button class="map-toggle" onclick="zmToggle()">⛶ Open / close full map<img src="x" style="display:none" onerror="(function(){if(window.zmToggle){return;}var T=0.45;function sc(){var w=document.querySelector('.zm-world');var m=w&&/scale3d\(([\d.]+)/.exec(w.style.transform);return m?parseFloat(m[1]):0;}function done(){setTimeout(function(){document.body.classList.remove('zm-opening');},60);}function fire(c,b){c.dispatchEvent(new WheelEvent('wheel',{deltaY:-100,clientX:b.left+b.width/2,clientY:b.top+b.height/2,bubbles:true,cancelable:true}));}function fine(c,b,n){if(sc()>=T||n>8){done();return;}fire(c,b);requestAnimationFrame(function(){fine(c,b,n+1);});}function zoom(){var c=document.querySelector('.zm-clip');if(!c){done();return;}var b=c.getBoundingClientRect();var s0=sc();fire(c,b);requestAnimationFrame(function(){var s1=sc();if(s1>=T){done();return;}if(s1<=s0){fine(c,b,0);return;}var k=Math.ceil(Math.log(T/s1)/Math.log(s1/s0));var i;for(i=0;i<k;i++){fire(c,b);}requestAnimationFrame(function(){fine(c,b,0);});});}window.zmToggle=function(){var o=document.body.classList.toggle('zm-open');document.body.classList.remove('zm-opening');if(!o){return;}document.body.classList.add('zm-opening');setTimeout(done,3000);requestAnimationFrame(function(){requestAnimationFrame(function(){var r=document.querySelector('.zm-hud__button');if(r){r.click();}requestAnimationFrame(zoom);});});};document.addEventListener('click',function(e){if(e.isTrusted&&!document.body.classList.contains('zm-open')&&e.target.closest&&e.target.closest('.zm-root')&&!e.target.closest('.map-toggle')){window.zmToggle();}},true);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('zm-open')){window.zmToggle();}});document.addEventListener('wheel',function(e){var c=e.target.closest&&e.target.closest('.zm-clip');if(!c){return;}var r=c.closest('.zm-root');var g;try{g=JSON.parse(r.getAttribute('data-qz-ttrpg-map-cfg')).yaml;}catch(x){return;}var s=sc();if((e.deltaY<0&&g.maxZoom&&s>=g.maxZoom-0.001)||(e.deltaY>0&&g.minZoom&&s<=g.minZoom+0.001)){e.preventDefault();e.stopImmediatePropagation();}},{capture:true,passive:false});(function f(){document.querySelectorAll('.zm-marker').forEach(function(m){var i=m.querySelector('.zm-marker-inv');var r=i&&/scale\(([\d.]+)\)/.exec(i.style.transform||'');if(!r){return;}m.querySelectorAll('.zm-marker-label,.zm-marker-tooltip').forEach(function(l){l.style.scale=r[1];l.style.transformOrigin=(l.style.bottom==='100%')?'50% 100%':'50% 0';});});requestAnimationFrame(f);})();})();"></button>
 
 ```zoommap
 imageBases:
@@ -74,10 +80,10 @@ view:
 |[[The World/NPCs/Coach Meatgrip\|Coach Meatgrip]]|Retired grudgby player and coach for the [[Mithril Stronghearts\|Mithril Stronghearts]].|Dwarf|Grudgby Coach|
 |[[The World/NPCs/Fabio\|Fabio]]|The majestic Fabio.|Horse|Horse|
 |[[The World/NPCs/Gizmo Rockstein\|Gizmo Rockstein]]|A gnome artificer that is more than meets the eye.|[[z_assets/CLI/races/gnome\|Gnome]]|Artificer|
-|[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]|Captain of the [[Sandstone Sentinels\|Sandstone Sentinels]] in [[Port 7\|Port 7]].|Human|Guard Captain|
 |[[The World/NPCs/Grease\|Grease]]|[[Gizmo\|Gizmo]]'s former assisstant and mechanic of [[The Gizmo\|The Gizmo]]|[[z_assets/CLI/races/half-orc\|Half-Orc]]|Mechanic|
-|[[The World/NPCs/Hot Pockets\|Hot Pockets]]|An enterprising merchant and businessman.|Gnome|Merchant|
+|[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]|Captain of the [[Sandstone Sentinels\|Sandstone Sentinels]] in [[Port 7\|Port 7]].|Human|Guard Captain|
 |[[The World/NPCs/Jason\|Jason]]|A bright young boy.|Human|Ship Hand|
+|[[The World/NPCs/Hot Pockets\|Hot Pockets]]|An enterprising merchant and businessman.|Gnome|Merchant|
 |[[The World/NPCs/Kiki the Mokonoko\|Kiki the Mokonoko]]|An orange mokonoko with a parrot head and affinity to fire. It is proud and bold, always leading when walking.|Mokonoko|Mount|
 |[[The World/NPCs/Lunchbox Dreggs\|Lunchbox Dreggs]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]] and assistant florist.|Goliath|Assistant Florist|
 |[[The World/NPCs/Max Steel\|Max Steel]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]], now head of security for [[Valor's Vault\|Valor's Vault]].|Half-Orc|Bouncer|
@@ -94,13 +100,13 @@ view:
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|A ranger from the party of heroes that can travel through planes.|Harengon|Adventurer|
 |[[_Players and PCs/PCs/Copernicus\|Copernicus]]|A traveling author on the search for the Purple Lights|[[z_assets/CLI/races/gnome\|Gnome]]|Author|
 |[[_Players and PCs/PCs/Duriks\|Duriks]]|A dwarven craftsman that inspires others through song.|Dwarf|Craftsman|
-|[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|[[z_assets/CLI/races/human\|Human]]|Mailman|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|Half-Elf druid on a search to find her destiny.|Half-Elf|Adventurer|
+|[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|[[z_assets/CLI/races/human\|Human]]|Mailman|
 |[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Adventurer|
-|[[_Players and PCs/PCs/Igvar\|Igvar]]|Short goblin Rune Knight|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Adventurer|
 |[[_Players and PCs/PCs/John Faruz\|John Faruz]]|A prodigous wizard with limitless imagination and potential.|Human-[[aasimar-mpmm\|Aasimar]]|Adventurer|
-|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|Human|Thief|
 |[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Adventurer|
+|[[_Players and PCs/PCs/Igvar\|Igvar]]|Short goblin Rune Knight|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Adventurer|
+|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|Human|Thief|
 |[[_Players and PCs/PCs/Ovo\|Ovo]]|A mystical guardian charged with protecting [[John Faruz\|John Faruz]].|Owlin|Guardian|
 |[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|A traveling bard and a gambling addict.|[[z_assets/CLI/races/halfling\|Halfling]]|Adventurer|
 |[[_Players and PCs/PCs/Rook Sandstone\|Rook Sandstone]]|Earth Genasi Paladin with a love for mayonnaise.|Earth Genasi|Adventurer|
