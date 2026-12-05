@@ -56,4 +56,19 @@ modified: 2026-12-05T02:31:43.058Z
 _Session lists last updated December 5, 2026_
 
 ## 📜 Featured Character
-No published characters yet.
+### [[_Players and PCs/PCs/Remy LeBlanc|Remy LeBlanc]]
+
+![[app://689f5a4574f8cfa1b8a8fa5f8176a841b90b/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Remy LeBlanc/IMG-Remy LeBlanc-20261125022041920.webp?1795544441921|z_assets/images/Remy LeBlanc/IMG-Remy LeBlanc-20261125022041920.webp]]
+
+|Basic Information||
+|---|---|
+|Race|Halfling|
+|Class|College of Eloquence Bard|
+|Gender|Male|
+|Occupation|Adventurer|
+|Home|Unknown|
+|Current Location|[[The World/Settlements/Port 7\|Port 7]]|
+
+A traveling bard and a gambling addict.
+
+_Featured on December 5, 2026_
