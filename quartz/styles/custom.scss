@@ -369,6 +369,9 @@ body.zm-open .map-toggle {
   display: none;
 }
 
+p:has(> .map-caption) {
+  display: none;
+}
 .zm-root:not(.zm-big) {
   position: relative !important;
 }
