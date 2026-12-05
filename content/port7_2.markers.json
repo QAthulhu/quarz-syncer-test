@@ -1,0 +1,38 @@
+{
+  "size": {
+    "w": 4096,
+    "h": 2810
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [],
+  "bases": [
+    {
+      "path": "z_assets/images/Port 7/IMG-Port 7 Map-2.webp"
+    }
+  ],
+  "overlays": [],
+  "activeBase": "z_assets/images/Port 7/IMG-Port 7 Map-2.webp",
+  "measurement": {
+    "displayUnit": "km",
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}
