@@ -1,6 +1,6 @@
 ---
 publish: true
-created: 2026-06-24T17:27:43.615Z
+created: 2026-12-04T17:23:07.218Z
 modified: 2026-12-04T17:23:07.218Z
 ---
 
@@ -55,19 +55,19 @@ The greater world remains undiscovered, but kingdoms have arisen in the East.
 
 
 ## 📜 Featured Character
-### [[_Players and PCs/PCs/Maya intra Meti|Maya intra Meti]]
+### [[_Players and PCs/PCs/Omisha|Omisha]]
 
-![](app://bdd933962e13c47a4d4d95d34f55c177ba48/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Maya intra Meti/IMG-Maya intra Meti-20261125022129236.webp?1795544489237)
+![](app://63aa4afe6228930558a41a4c74ff9864d29d/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Omisha-20240829043457794.webp?1724877297791)
 
 Basic Information
 
 Race
 
-[[z_assets/CLI/races/human|Human]]
+Aasimar
 
 Class
 
-[[z_assets/CLI/classes/wizard-order-of-scribes-tce|Order of Scribes]] [[z_assets/CLI/classes/wizard|Wizard]]
+Grave Domain Cleric
 
 Gender
 
@@ -75,7 +75,7 @@ Female
 
 Occupation
 
-Mercenary
+Adventurer
 
 Home
 
@@ -83,8 +83,8 @@ Unknown
 
 Current Location
 
-[[The World/Settlements/Port Meridian|Port Meridian]]
+[[The World/Settlements/Port 8|Port 8]]
 
-A Scribe Wizard in search of purpose and knowledge.
+A cleric who must learn to control the power bestowed upon her by her divine lineage.
 
 🎲 Random Article

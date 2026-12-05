@@ -1,8 +1,8 @@
 ---
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
-created: 2024-08-29T21:18:19.638Z
-modified: 2026-12-04T15:55:18.484Z
+created: 2026-12-04T19:49:18.949Z
+modified: 2026-12-05T02:16:42.054Z
 ---
 
 > [!infobox|right]
@@ -33,7 +33,6 @@ modified: 2026-12-04T15:55:18.484Z
 > |Vice Mayor|[[The World/NPCs/Percival Quibblesworth\|Percival Quibblesworth]]|
 > |Guard Captain|[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]|
 
-
 # Overview
 
 **Port 7** is a former port town situated on the eastern coast of [[the Black Lands]]. During the [[Cataclysm]], the Black Lands collided with the western coast of [[Faerûn]], leaving Port 7 landlocked. The town and its surrounding lands were further devastated by a Tarrasque attack.
@@ -44,7 +43,7 @@ Since then, Port 7 has developed into a growing center of trade and a refuge for
 
 
 # Map
-<button class="map-toggle" onclick="zmToggle()">✕ Close map<img src="x" style="display:none" onerror="(function(){if(window.zmToggle){return;}var T=0.45;var cur=null;function sc(r){var w=r.querySelector('.zm-world');var m=w&&/scale3d\(([\d.]+)/.exec(w.style.transform);return m?parseFloat(m[1]):0;}function done(r){setTimeout(function(){r.classList.remove('zm-wait');},60);}function fire(c,b){c.dispatchEvent(new WheelEvent('wheel',{deltaY:-100,clientX:b.left+b.width/2,clientY:b.top+b.height/2,bubbles:true,cancelable:true}));}function fine(r,c,b,n){if(sc(r)>=T||n>8){done(r);return;}fire(c,b);requestAnimationFrame(function(){fine(r,c,b,n+1);});}function zoom(r){var c=r.querySelector('.zm-clip');if(!c){done(r);return;}var b=c.getBoundingClientRect();var s0=sc(r);fire(c,b);requestAnimationFrame(function(){var s1=sc(r);if(s1>=T){done(r);return;}if(s1<=s0){fine(r,c,b,0);return;}var k=Math.ceil(Math.log(T/s1)/Math.log(s1/s0));var i;for(i=0;i<k;i++){fire(c,b);}requestAnimationFrame(function(){fine(r,c,b,0);});});}function open(r){cur=r;document.body.classList.add('zm-open');r.classList.add('zm-big');r.classList.add('zm-wait');setTimeout(function(){r.classList.remove('zm-wait');},3000);requestAnimationFrame(function(){requestAnimationFrame(function(){var h=r.querySelector('.zm-hud__button');if(h){h.click();}requestAnimationFrame(function(){zoom(r);});});});}function close(){if(!cur){return;}cur.classList.remove('zm-big');cur.classList.remove('zm-wait');document.body.classList.remove('zm-open');cur=null;}window.zmToggle=function(){close();};document.addEventListener('click',function(e){if(!e.isTrusted||cur||!e.target.closest){return;}var r=e.target.closest('.zm-root');if(r){open(r);}},true);document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();}});document.addEventListener('nav',function(){close();});document.addEventListener('wheel',function(e){var c=e.target.closest&&e.target.closest('.zm-clip');if(!c){return;}var r=c.closest('.zm-root');var g;try{g=JSON.parse(r.getAttribute('data-qz-ttrpg-map-cfg')).yaml;}catch(x){return;}var s=sc(r);if((e.deltaY<0&&g.maxZoom&&s>=g.maxZoom-0.001)||(e.deltaY>0&&g.minZoom&&s<=g.minZoom+0.001)){e.preventDefault();e.stopImmediatePropagation();}},{capture:true,passive:false});(function f(){document.querySelectorAll('.zm-root').forEach(function(r){var w=r.querySelector('.zm-world');if(!w){return;}var a=parseFloat(w.style.width)||4096;var h=parseFloat(w.style.height)||4096;r.style.setProperty('--zs',String(320/Math.max(a,h)));});document.querySelectorAll('.zm-marker').forEach(function(m){var i=m.querySelector('.zm-marker-inv');var r=i&&/scale\(([\d.]+)\)/.exec(i.style.transform||'');if(!r){return;}m.querySelectorAll('.zm-marker-label,.zm-marker-tooltip').forEach(function(l){l.style.scale=r[1];l.style.transformOrigin=(l.style.bottom==='100%')?'50% 100%':'50% 0';});});requestAnimationFrame(f);})();})();"></button>
+<button class="map-toggle" onclick="zmToggle()">✕ Close map<img src="x" style="display:none" onerror="(function(){if(window.zmToggle){return;}var T=0.45;var cur=null;function sc(r){var w=r.querySelector('.zm-world');var m=w&&/scale3d\(([\d.]+)/.exec(w.style.transform);return m?parseFloat(m[1]):0;}function done(r){setTimeout(function(){r.classList.remove('zm-wait');},60);}function fire(c,b){c.dispatchEvent(new WheelEvent('wheel',{deltaY:-100,clientX:b.left+b.width/2,clientY:b.top+b.height/2,bubbles:true,cancelable:true}));}function fine(r,c,b,n){if(sc(r)>=T||n>8){done(r);return;}fire(c,b);requestAnimationFrame(function(){fine(r,c,b,n+1);});}function zoom(r){var c=r.querySelector('.zm-clip');if(!c){done(r);return;}var b=c.getBoundingClientRect();var s0=sc(r);fire(c,b);requestAnimationFrame(function(){var s1=sc(r);if(s1>=T){done(r);return;}if(s1<=s0){fine(r,c,b,0);return;}var k=Math.ceil(Math.log(T/s1)/Math.log(s1/s0));var i;for(i=0;i<k;i++){fire(c,b);}requestAnimationFrame(function(){fine(r,c,b,0);});});}function open(r){cur=r;document.body.classList.add('zm-open');r.classList.add('zm-big');r.classList.add('zm-wait');setTimeout(function(){r.classList.remove('zm-wait');},3000);requestAnimationFrame(function(){requestAnimationFrame(function(){var h=r.querySelector('.zm-hud__button');if(h){h.click();}requestAnimationFrame(function(){zoom(r);});});});}function close(){if(!cur){return;}cur.classList.remove('zm-big');cur.classList.remove('zm-wait');document.body.classList.remove('zm-open');cur=null;}window.zmToggle=function(){close();};document.addEventListener('click',function(e){if(!e.isTrusted||cur||!e.target.closest){return;}var r=e.target.closest('.zm-root');if(r){open(r);}},true);document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();}});document.addEventListener('nav',function(){close();});document.addEventListener('wheel',function(e){var c=e.target.closest&&e.target.closest('.zm-clip');if(!c){return;}var r=c.closest('.zm-root');var g;try{g=JSON.parse(r.getAttribute('data-qz-ttrpg-map-cfg')).yaml;}catch(x){return;}var s=sc(r);if((e.deltaY<0&&g.maxZoom&&s>=g.maxZoom-0.001)||(e.deltaY>0&&g.minZoom&&s<=g.minZoom+0.001)){e.preventDefault();e.stopImmediatePropagation();}},{capture:true,passive:false});(function f(){document.querySelectorAll('.zm-root').forEach(function(r){var w=r.querySelector('.zm-world');if(!w){return;}var a=parseFloat(w.style.width)||4096;var h=parseFloat(w.style.height)||4096;var s=320/Math.min(a,h);r.style.setProperty('--zs',String(s));r.style.setProperty('--zx',Math.round((320-a*s)/2)+'px');r.style.setProperty('--zy',Math.round((320-h*s)/2)+'px');});document.querySelectorAll('.zm-marker').forEach(function(m){var i=m.querySelector('.zm-marker-inv');var r=i&&/scale\(([\d.]+)\)/.exec(i.style.transform||'');if(!r){return;}m.querySelectorAll('.zm-marker-label,.zm-marker-tooltip').forEach(function(l){l.style.scale=r[1];l.style.transformOrigin=(l.style.bottom==='100%')?'50% 100%':'50% 0';});});requestAnimationFrame(f);})();})();"></button>
 
 ```zoommap
 imageBases:
@@ -71,35 +70,39 @@ view:
 ```
 ```zoommap
 imageBases:
-  - path: z_assets/images/Faerun Map/IMG-Faerun Map-20260713175514537.png
-markers: faerun.markers.json
+  - path: z_assets/images/Port 7/IMG-Port 7 Map-2.webp
+markers: port7_2.markers.json
 markerLayers:
   - Default
-minZoom: 0.25
-maxZoom: 2
+minZoom: 0.13
+maxZoom: 1.3
 wrap: false
 responsive: false
-height: 600px
+height: 800px
 resizable: false
 resizeHandle: native
 render: dom
 imageRendering: auto
-id: map-faerun-1
+id: map-port7-2
 align: left
-width: 800px
+width: 751px
+view:
+  zoom: 0.3505
+  centerX: 0.303353
+  centerY: 0.406792
 ```
 # People
 #### Citizens
 |Name|Description|Race|Occupation|
 |---|---|---|---|
-|[[_Players and PCs/PCs/Barney Soggybottom\|Barney Soggybottom]]|A former fisherman on the search for an actual job to pay bills.|Human|Rat-catcher|
 |[[_Players and PCs/PCs/Hjalmar Tordorroch\|Hjalmar Tordorroch]]|A writer and musician working as chief storyteller and head curator of the [[Hall of Heroes\|Hall of Heroes]]|Human|Curator|
+|[[_Players and PCs/PCs/Barney Soggybottom\|Barney Soggybottom]]|A former fisherman on the search for an actual job to pay bills.|Human|Rat-catcher|
 |[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|A retired adventurer and the current mayor of [[Port 7\|Port 7]].|Human|Mayor|
 |[[The World/NPCs/Coach Meatgrip\|Coach Meatgrip]]|Retired grudgby player and coach for the [[Mithril Stronghearts\|Mithril Stronghearts]].|Dwarf|Grudgby Coach|
 |[[The World/NPCs/Fabio\|Fabio]]|The majestic Fabio.|Horse|Horse|
 |[[The World/NPCs/Gizmo Rockstein\|Gizmo Rockstein]]|A gnome artificer that is more than meets the eye.|[[z_assets/CLI/races/gnome\|Gnome]]|Artificer|
-|[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]|Captain of the [[Sandstone Sentinels\|Sandstone Sentinels]] in [[Port 7\|Port 7]].|Human|Guard Captain|
 |[[The World/NPCs/Grease\|Grease]]|[[Gizmo\|Gizmo]]'s former assisstant and mechanic of [[The Gizmo\|The Gizmo]]|[[z_assets/CLI/races/half-orc\|Half-Orc]]|Mechanic|
+|[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]|Captain of the [[Sandstone Sentinels\|Sandstone Sentinels]] in [[Port 7\|Port 7]].|Human|Guard Captain|
 |[[The World/NPCs/Hot Pockets\|Hot Pockets]]|An enterprising merchant and businessman.|Gnome|Merchant|
 |[[The World/NPCs/Jason\|Jason]]|A bright young boy.|Human|Ship Hand|
 |[[The World/NPCs/Kiki the Mokonoko\|Kiki the Mokonoko]]|An orange mokonoko with a parrot head and affinity to fire. It is proud and bold, always leading when walking.|Mokonoko|Mount|
@@ -115,12 +118,12 @@ width: 800px
 |Name|Description|Race|Occupation|
 |---|---|---|---|
 |[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|A strange foreign wizard in thick robes that can control the forces of gravity.|Unknown|Adventurer|
-|[[_Players and PCs/PCs/Copernicus\|Copernicus]]|A traveling author on the search for the Purple Lights|[[z_assets/CLI/races/gnome\|Gnome]]|Author|
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|A ranger from the party of heroes that can travel through planes.|Harengon|Adventurer|
+|[[_Players and PCs/PCs/Copernicus\|Copernicus]]|A traveling author on the search for the Purple Lights|[[z_assets/CLI/races/gnome\|Gnome]]|Author|
 |[[_Players and PCs/PCs/Duriks\|Duriks]]|A dwarven craftsman that inspires others through song.|Dwarf|Craftsman|
 |[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|[[z_assets/CLI/races/human\|Human]]|Mailman|
-|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Adventurer|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|Half-Elf druid on a search to find her destiny.|Half-Elf|Adventurer|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Adventurer|
 |[[_Players and PCs/PCs/Igvar\|Igvar]]|Short goblin Rune Knight|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Adventurer|
 |[[_Players and PCs/PCs/John Faruz\|John Faruz]]|A prodigous wizard with limitless imagination and potential.|Human-[[aasimar-mpmm\|Aasimar]]|Adventurer|
 |[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|Human|Thief|
