@@ -310,7 +310,8 @@ body.zm-open .map-toggle {
   z-index: 10001;
 }
 
-// Thumbnails: every map that isn't full screen
+// Thumbnails: every map that isn't full screen. A 320px square; the script
+// sets --zs, --zx, --zy so the map covers it, centred.
 .zm-root:not(.zm-big) {
   display: inline-block !important;
   vertical-align: top;
@@ -330,9 +331,8 @@ body.zm-open .map-toggle {
     display: none !important;
   }
 
-  // --zs is set by the script: 320px divided by the map's own size
   .zm-world {
-    transform: scale(var(--zs, 0.078125)) !important;
+    transform: translate(var(--zx, 0px), var(--zy, 0px)) scale(var(--zs, 0.078125)) !important;
     transform-origin: 0 0 !important;
   }
 }
