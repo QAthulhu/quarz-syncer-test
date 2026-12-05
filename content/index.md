@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-06-24T17:27:43.615Z
-modified: 2026-12-05T02:31:43.058Z
+modified: 2026-12-05T14:19:36.248Z
 ---
 
 
@@ -56,19 +56,20 @@ modified: 2026-12-05T02:31:43.058Z
 _Session lists last updated December 5, 2026_
 
 ## 📜 Featured Character
-### [[_Players and PCs/PCs/Remy LeBlanc|Remy LeBlanc]]
+### [[_Players and PCs/PCs/Manny the Manotaur|Manny the Manotaur]]
 
-![[app://689f5a4574f8cfa1b8a8fa5f8176a841b90b/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Remy LeBlanc/IMG-Remy LeBlanc-20261125022041920.webp?1795544441921|z_assets/images/Remy LeBlanc/IMG-Remy LeBlanc-20261125022041920.webp]]
+![[app://689f5a4574f8cfa1b8a8fa5f8176a841b90b/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Manny the Manotaur/IMG-Manny the Manotaur-20261125021633016.webp?1795544193018|IMG-Manny the Manotaur-20261125021633016.webp]]
 
 |Basic Information||
 |---|---|
-|Race|Halfling|
-|Class|College of Eloquence Bard|
+|Race|[[centaur-mpmm\|Centaur]]-[[minotaur-mpmm\|Minotaur]]|
+|Class|[[z_assets/CLI/classes/barbarian-path-of-the-totem-warrior\|Path of the Totem Warrior]] [[z_assets/CLI/classes/barbarian\|Barbarian]]|
 |Gender|Male|
 |Occupation|Adventurer|
-|Home|Unknown|
-|Current Location|[[The World/Settlements/Port 7\|Port 7]]|
+|Home|[[The World/Regions/The Ring of Hooves\|The Ring of Hooves]]|
+|Current Location|[[The World/Settlements/Port Meridian\|Port Meridian]]|
 
-A traveling bard and a gambling addict.
+An outcast of the [[Windhoof|Windhoof]], he seeks to bring home a trophy to earn his place.
 
 _Featured on December 5, 2026_
+<button onclick="var s=document.body.dataset.slug||'index';var r='../'.repeat(s.split('/').length-1)||'./';fetch(r+'static/contentIndex.json').then(function(x){return x.json();}).then(function(d){var k=Object.keys(d).filter(function(p){return /^(the-world\/npcs|_players-and-pcs\/pcs)\/[^\/]+$/.test(p)&&!/\/index$/.test(p);});if(k.length){location.href=r+k[Math.floor(Math.random()*k.length)];}});">🎲 Random Character</button>
