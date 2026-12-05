@@ -1,7 +1,7 @@
 ---
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
-created: 2026-12-04T19:49:18.949Z
+created: 2024-08-29T21:18:19.638Z
 modified: 2026-12-05T02:16:42.054Z
 ---
 
@@ -95,8 +95,8 @@ view:
 #### Citizens
 |Name|Description|Race|Occupation|
 |---|---|---|---|
-|[[_Players and PCs/PCs/Hjalmar Tordorroch\|Hjalmar Tordorroch]]|A writer and musician working as chief storyteller and head curator of the [[Hall of Heroes\|Hall of Heroes]]|Human|Curator|
 |[[_Players and PCs/PCs/Barney Soggybottom\|Barney Soggybottom]]|A former fisherman on the search for an actual job to pay bills.|Human|Rat-catcher|
+|[[_Players and PCs/PCs/Hjalmar Tordorroch\|Hjalmar Tordorroch]]|A writer and musician working as chief storyteller and head curator of the [[Hall of Heroes\|Hall of Heroes]]|Human|Curator|
 |[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|A retired adventurer and the current mayor of [[Port 7\|Port 7]].|Human|Mayor|
 |[[The World/NPCs/Coach Meatgrip\|Coach Meatgrip]]|Retired grudgby player and coach for the [[Mithril Stronghearts\|Mithril Stronghearts]].|Dwarf|Grudgby Coach|
 |[[The World/NPCs/Fabio\|Fabio]]|The majestic Fabio.|Horse|Horse|
