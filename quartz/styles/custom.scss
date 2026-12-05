@@ -359,3 +359,32 @@ body.zm-open .map-toggle {
 .zm-root.zm-wait > * {
   visibility: hidden !important;
 }
+
+// =============================================================================
+// 9. MAP THUMBNAIL CAPTIONS
+//    The text comes from a <span class="map-caption"> above each map in the
+//    note; the script copies it onto the map as data-caption.
+// =============================================================================
+.map-caption {
+  display: none;
+}
+
+.zm-root:not(.zm-big) {
+  position: relative !important;
+}
+
+.zm-root:not(.zm-big)[data-caption]::after {
+  content: attr(data-caption);
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  padding: 1.6rem 0.7rem 0.5rem;
+  font: 600 0.95rem/1.2 $font-sans;
+  color: #fff;
+  text-align: left;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+  pointer-events: none;
+}
