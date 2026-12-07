@@ -391,3 +391,13 @@ p:has(> .map-caption) {
   background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
   pointer-events: none;
 }
+// Featured character card (filled in by the script on the index page)
+.fc-card {
+  margin: 0 0 1rem;
+}
+
+.fc-card .callout[data-callout^="infobox"] {
+  float: none !important;
+  margin: 0 0 1rem !important;
+  max-width: 380px;
+}
