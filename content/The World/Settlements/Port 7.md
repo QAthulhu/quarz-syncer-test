@@ -125,12 +125,12 @@ view:
 |[[_Players and PCs/PCs/Copernicus\|Copernicus]]|A traveling author on the search for the Purple Lights|[[z_assets/CLI/races/gnome\|Gnome]]|Author|
 |[[_Players and PCs/PCs/Duriks\|Duriks]]|A dwarven craftsman that inspires others through song.|Dwarf|Craftsman|
 |[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|[[z_assets/CLI/races/human\|Human]]|Mailman|
-|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|Half-Elf druid on a search to find her destiny.|Half-Elf|Adventurer|
 |[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Adventurer|
+|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|Half-Elf druid on a search to find her destiny.|Half-Elf|Adventurer|
 |[[_Players and PCs/PCs/Igvar\|Igvar]]|Short goblin Rune Knight|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Adventurer|
 |[[_Players and PCs/PCs/John Faruz\|John Faruz]]|A prodigous wizard with limitless imagination and potential.|Human-[[aasimar-mpmm\|Aasimar]]|Adventurer|
-|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|Human|Thief|
 |[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Adventurer|
+|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|Human|Thief|
 |[[_Players and PCs/PCs/Ovo\|Ovo]]|A mystical guardian charged with protecting [[John Faruz\|John Faruz]].|Owlin|Guardian|
 |[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|A traveling bard and a gambling addict.|[[z_assets/CLI/races/halfling\|Halfling]]|Adventurer|
 |[[_Players and PCs/PCs/Rook Sandstone\|Rook Sandstone]]|Earth Genasi Paladin with a love for mayonnaise.|Earth Genasi|Adventurer|
