@@ -1,6 +1,6 @@
 ---
 publish: true
-created: 2026-06-24T17:27:43.615Z
+created: 2026-12-08T04:22:04.691Z
 modified: 2026-12-08T04:22:04.691Z
 ---
 
@@ -53,22 +53,22 @@ modified: 2026-12-08T04:22:04.691Z
 |The Masquerade of Mysteries|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E01 - The Masquerade - 01-27-25\|The Masquerade]]|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E02 - The Masquerade Unveiled - 02-02-25\|The Masquerade Unveiled]]|2|
 |To Hell And Back Again|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|1|
 
-_Session lists last updated December 8, 2026_
+_Session lists last updated December 9, 2026_
 
 ## 📜 Featured Character
-### [[_Players and PCs/PCs/Nanduin|Nanduin]]
+### [[_Players and PCs/PCs/Robo-Brocc|Robo-Brocc]]
 
 |Basic Information||
 |---|---|
-|Race|[[z_assets/CLI/races/human\|Human]]|
-|Class|[[z_assets/CLI/classes/sorcerer-shadow-magic-xge\|Shadow Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|
+|Race|Construct|
+|Class|Paladin-Sorcerer|
 |Gender|Male|
-|Occupation|Spy|
-|Home|Unknown|
-|Current Location|[[The World/Settlements/St. Joss\|St. Joss]]|
+|Occupation|Adventurer|
+|Home|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|
+|Current Location|[[The World/POI/The All-Mind\|The All-Mind]]|
 
-A spy for [[The Harpers|The Harpers]] with a smile that goes from ear to ear.
+A construct created by [[Gizmo|Gizmo]] and given life by [[The Party of Heroes|The Party of Heroes]]. Gave his life to save [[The Made|The Made]].
 
-_Featured on December 8, 2026_
+_Featured on December 9, 2026_
 
 <button onclick="window.fcPick&&fcPick()">🎲 Random Character<img src="x" style="display:none" onerror="(function(){if(window.fcPick){window.fcPick();return;}function rel(){var s=document.body.dataset.slug||'index';return '../'.repeat(s.split('/').length-1)||'./';}function abs(v,b){try{return new URL(v,b).href;}catch(e){return v;}}window.fcPick=function(){var r=rel();var h=[].filter.call(document.querySelectorAll('h1,h2'),function(x){return /Featured Character/.test(x.textContent);})[0];if(!h){console.warn('fcPick: heading not found');return;}fetch(r+'static/contentIndex.json',{cache:'no-cache'}).then(function(x){return x.json();}).then(function(d){var k=Object.keys(d).filter(function(p){return /^(the-world\/npcs|_players-and-pcs\/pcs)\/[^\/]+$/.test(p)&&!/\/index$/.test(p);});if(!k.length){console.warn('fcPick: no character pages found');return;}var slug=k[Math.floor(Math.random()*k.length)];var url=abs(r+slug,document.baseURI);var card=document.createElement('div');card.className='fc-card';var t=document.createElement('h3');var a=document.createElement('a');a.href=url;a.textContent=d[slug].title||slug;t.appendChild(a);card.appendChild(t);var slot=document.createElement('div');card.appendChild(slot);if(d[slug].description){var q=document.createElement('p');q.textContent=d[slug].description;card.appendChild(q);}var n=h.nextElementSibling;var old=[];while(n&&!/^H[12]$/.test(n.tagName)){if(!n.querySelector('button')){old.push(n);}n=n.nextElementSibling;}old.forEach(function(e){e.remove();});h.insertAdjacentElement('afterend',card);return fetch(url).then(function(x){return x.text();}).then(function(html){var doc=new DOMParser().parseFromString(html,'text/html');var ib=doc.querySelector('.callout[data-callout^=infobox]');if(!ib){return;}var c=document.importNode(ib,true);[].forEach.call(c.querySelectorAll('[src]'),function(e){e.setAttribute('src',abs(e.getAttribute('src'),url));});[].forEach.call(c.querySelectorAll('[href]'),function(e){e.setAttribute('href',abs(e.getAttribute('href'),url));});slot.appendChild(c);});}).catch(function(e){console.error('fcPick failed:',e);});};window.fcPick();})();"></button>
