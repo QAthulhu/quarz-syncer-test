@@ -391,13 +391,81 @@ p:has(> .map-caption) {
   background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
   pointer-events: none;
 }
-// Featured character card (filled in by the script on the index page)
+// Featured character card, laid out like the original Obsidian card
 .fc-card {
   margin: 0 0 1rem;
 }
 
-.fc-card .callout[data-callout^="infobox"] {
-  float: none !important;
-  margin: 0 0 1rem !important;
+.fc-card .fc-grid {
+  display: grid;
+  grid-template-columns: 200px auto;
+  gap: 1rem;
+  align-items: stretch;
+  margin-bottom: 1rem;
+}
+
+.fc-card .fc-grid.fc-noimg {
+  grid-template-columns: auto;
+}
+
+.fc-card .fc-img {
+  position: relative;
+  min-height: 200px;
+}
+
+.fc-card .fc-img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: top;
+  border-radius: 6px;
+}
+
+.fc-card .fc-info {
+  border: 1px solid $sand;
+  border-radius: 2px;
   max-width: 380px;
+  overflow: hidden;
+}
+
+.fc-card .fc-head {
+  font-weight: 700;
+  text-align: center;
+  padding: 3px;
+  background: $sand;
+  color: $text;
+  border-bottom: 1px solid $sand;
+}
+
+.fc-card .fc-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  border-bottom: 1px solid $sand;
+}
+
+.fc-card .fc-row:last-child {
+  border-bottom: 0;
+}
+
+.fc-card .fc-label {
+  padding: 1px 4px;
+  white-space: nowrap;
+  font-weight: 700;
+  border-right: 1px solid $sand;
+  min-width: 150px;
+}
+
+.fc-card .fc-value {
+  padding: 1px 4px;
+}
+
+.fc-card .fc-desc {
+  max-width: calc(200px + 1rem + 380px);
+  box-sizing: border-box;
+  border: 1px solid $sand;
+  border-radius: 6px;
+  padding: 0.75rem;
+  background: $row-alt;
 }
