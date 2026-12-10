@@ -1,7 +1,7 @@
 ---
 publish: true
-created: 2026-12-08T04:22:04.691Z
-modified: 2026-12-08T04:22:04.691Z
+created: 2026-06-24T17:27:43.615Z
+modified: 2026-12-10T18:39:47.545Z
 ---
 
 
@@ -53,22 +53,22 @@ modified: 2026-12-08T04:22:04.691Z
 |The Masquerade of Mysteries|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E01 - The Masquerade - 01-27-25\|The Masquerade]]|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E02 - The Masquerade Unveiled - 02-02-25\|The Masquerade Unveiled]]|2|
 |To Hell And Back Again|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|1|
 
-_Session lists last updated December 9, 2026_
+_Session lists last updated December 11, 2026_
 
 ## 📜 Featured Character
-### [[_Players and PCs/PCs/Robo-Brocc|Robo-Brocc]]
+### [[_Players and PCs/PCs/Kinch na Shannach|Kinch na Shannach]]
 
 |Basic Information||
 |---|---|
-|Race|Construct|
-|Class|Paladin-Sorcerer|
+|Race|Human|
+|Class|[[z_assets/CLI/classes/rogue-arcane-trickster\|Arcane Trickster]] [[z_assets/CLI/classes/rogue\|Rogue]]|
 |Gender|Male|
-|Occupation|Adventurer|
-|Home|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|
-|Current Location|[[The World/POI/The All-Mind\|The All-Mind]]|
+|Occupation|Thief|
+|Home|[[The World/Settlements/Northwood\|Northwood]]|
+|Current Location|[[The World/Settlements/Port 7\|Port 7]]|
 
-A construct created by [[Gizmo|Gizmo]] and given life by [[The Party of Heroes|The Party of Heroes]]. Gave his life to save [[The Made|The Made]].
+A member of the [[Takers Guild|Takers Guild]].
 
-_Featured on December 9, 2026_
+_Featured on December 11, 2026_
 
-<button onclick="window.fcPick&&fcPick()">🎲 Random Character<img src="x" style="display:none" onerror="(function(){if(window.fcPick){window.fcPick();return;}function rel(){var s=document.body.dataset.slug||'index';return '../'.repeat(s.split('/').length-1)||'./';}function abs(v,b){try{return new URL(v,b).href;}catch(e){return v;}}window.fcPick=function(){var r=rel();var h=[].filter.call(document.querySelectorAll('h1,h2'),function(x){return /Featured Character/.test(x.textContent);})[0];if(!h){console.warn('fcPick: heading not found');return;}fetch(r+'static/contentIndex.json',{cache:'no-cache'}).then(function(x){return x.json();}).then(function(d){var k=Object.keys(d).filter(function(p){return /^(the-world\/npcs|_players-and-pcs\/pcs)\/[^\/]+$/.test(p)&&!/\/index$/.test(p);});if(!k.length){console.warn('fcPick: no character pages found');return;}var slug=k[Math.floor(Math.random()*k.length)];var url=abs(r+slug,document.baseURI);var card=document.createElement('div');card.className='fc-card';var t=document.createElement('h3');var a=document.createElement('a');a.href=url;a.textContent=d[slug].title||slug;t.appendChild(a);card.appendChild(t);var slot=document.createElement('div');card.appendChild(slot);if(d[slug].description){var q=document.createElement('p');q.textContent=d[slug].description;card.appendChild(q);}var n=h.nextElementSibling;var old=[];while(n&&!/^H[12]$/.test(n.tagName)){if(!n.querySelector('button')){old.push(n);}n=n.nextElementSibling;}old.forEach(function(e){e.remove();});h.insertAdjacentElement('afterend',card);return fetch(url).then(function(x){return x.text();}).then(function(html){var doc=new DOMParser().parseFromString(html,'text/html');var ib=doc.querySelector('.callout[data-callout^=infobox]');if(!ib){return;}var c=document.importNode(ib,true);[].forEach.call(c.querySelectorAll('[src]'),function(e){e.setAttribute('src',abs(e.getAttribute('src'),url));});[].forEach.call(c.querySelectorAll('[href]'),function(e){e.setAttribute('href',abs(e.getAttribute('href'),url));});slot.appendChild(c);});}).catch(function(e){console.error('fcPick failed:',e);});};window.fcPick();})();"></button>
+<button onclick="window.fcPick&&fcPick()">🎲 Random Article<img src="x" style="display:none" onerror="(function(){if(window.fcPick){window.fcPick();return;}function rel(){var s=document.body.dataset.slug||'index';return '../'.repeat(s.split('/').length-1)||'./';}function abs(v,b){try{return new URL(v,b).href;}catch(e){return v;}}function el(tag,cls,txt){var e=document.createElement(tag);if(cls){e.className=cls;}if(txt){e.textContent=txt;}return e;}function fix(root,url){[].forEach.call(root.querySelectorAll('[src]'),function(e){e.setAttribute('src',abs(e.getAttribute('src'),url));});[].forEach.call(root.querySelectorAll('[href]'),function(e){e.setAttribute('href',abs(e.getAttribute('href'),url));});}window.fcPick=function(){var r=rel();var h=[].filter.call(document.querySelectorAll('h1,h2'),function(x){return /Featured Character/.test(x.textContent);})[0];if(!h){console.warn('fcPick: heading not found');return;}fetch(r+'static/contentIndex.json',{cache:'no-cache'}).then(function(x){return x.json();}).then(function(d){var k=Object.keys(d).filter(function(p){return /^(the-world\/npcs|_players-and-pcs\/pcs)\/[^\/]+$/.test(p)&&!/\/index$/.test(p);});if(!k.length){console.warn('fcPick: no character pages found');return;}var slug=k[Math.floor(Math.random()*k.length)];var url=abs(r+slug,document.baseURI);var card=el('div','fc-card');var t=el('h3');var a=el('a');a.href=url;a.textContent=d[slug].title||slug;t.appendChild(a);card.appendChild(t);var grid=el('div','fc-grid');grid.style.display='none';card.appendChild(grid);if(d[slug].description){card.appendChild(el('div','fc-desc',d[slug].description));}var n=h.nextElementSibling;var old=[];while(n&&!/^H[12]$/.test(n.tagName)){if(!n.querySelector('button')){old.push(n);}n=n.nextElementSibling;}old.forEach(function(e){e.remove();});h.insertAdjacentElement('afterend',card);return fetch(url).then(function(x){return x.text();}).then(function(html){var doc=new DOMParser().parseFromString(html,'text/html');var ib=doc.querySelector('.callout[data-callout^=infobox]');if(!ib){return;}var vals={};[].forEach.call(ib.querySelectorAll('tbody tr'),function(tr){var c=tr.children;if(c.length>1){vals[c[0].textContent.trim()]=c[1].innerHTML;}});var img=ib.querySelector('img');if(img){var left=el('div','fc-img');var im=document.createElement('img');im.src=abs(img.getAttribute('src'),url);im.alt=img.getAttribute('alt')||'';im.onerror=function(){grid.classList.add('fc-noimg');left.remove();};left.appendChild(im);grid.appendChild(left);}else{grid.classList.add('fc-noimg');}var info=el('div','fc-info');info.appendChild(el('div','fc-head','Basic Information'));var cls=((vals['Subclass']||'')+' '+(vals['Class']||'')).trim();[['Race',vals['Race']],['Class',cls],['Gender',vals['Gender']],['Occupation',vals['Occupation']],['Home',vals['Home']],['Current Location',vals['Current Location']]].forEach(function(p){var row=el('div','fc-row');row.appendChild(el('div','fc-label',p[0]));var v=el('div','fc-value');v.innerHTML=p[1]||'';fix(v,url);row.appendChild(v);info.appendChild(row);});grid.appendChild(info);grid.style.display='';});}).catch(function(e){console.error('fcPick failed:',e);});};window.fcPick();})();"></button>
