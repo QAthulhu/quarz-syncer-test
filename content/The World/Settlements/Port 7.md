@@ -110,8 +110,8 @@ view:
 |[[The World/NPCs/Jason\|Jason]]|A bright young boy.|Human|Ship Hand|
 |[[The World/NPCs/Kiki the Mokonoko\|Kiki the Mokonoko]]|An orange mokonoko with a parrot head and affinity to fire. It is proud and bold, always leading when walking.|Mokonoko|Mount|
 |[[The World/NPCs/Lunchbox Dreggs\|Lunchbox Dreggs]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]] and assistant florist.|Goliath|Assistant Florist|
-|[[The World/NPCs/Meowra\|Meowra]]|A cleric at a temple in [[Port 7\|Port 7]]|Tabaxi|Cleric|
 |[[The World/NPCs/Max Steel\|Max Steel]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]], now head of security for [[Valor's Vault\|Valor's Vault]].|Half-Orc|Bouncer|
+|[[The World/NPCs/Meowra\|Meowra]]|A cleric at a temple in [[Port 7\|Port 7]]|Tabaxi|Cleric|
 |[[The World/NPCs/Nine Featherfalls\|Nine Featherfalls]]|The local cleric of [[Port 7\|Port 7]] and tavern owner of [[The Solemn Sphere\|The Solemn Sphere]]|Human|Innkeeper|
 |[[The World/NPCs/Percival Quibblesworth\|Percival Quibblesworth]]|The Vice Mayor of [[Port 7\|Port 7]].|Human|Vice Mayor|
 |[[The World/NPCs/Robutt\|Robutt]]|A robot created by [[Gizmo Rockson\|Gizmo Rockson]].|Robot|Servant|
@@ -121,17 +121,17 @@ view:
 |Name|Description|Race|Occupation|
 |---|---|---|---|
 |[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|A strange foreign wizard in thick robes that can control the forces of gravity.|Unknown|Adventurer|
-|[[_Players and PCs/PCs/Duriks\|Duriks]]|A dwarven craftsman that inspires others through song.|Dwarf|Craftsman|
-|[[_Players and PCs/PCs/Copernicus\|Copernicus]]|A traveling author on the search for the Purple Lights|[[z_assets/CLI/races/gnome\|Gnome]]|Author|
-|[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|[[z_assets/CLI/races/human\|Human]]|Mailman|
-|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Adventurer|
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|A ranger from the party of heroes that can travel through planes.|Harengon|Adventurer|
+|[[_Players and PCs/PCs/Copernicus\|Copernicus]]|A traveling author on the search for the Purple Lights|[[z_assets/CLI/races/gnome\|Gnome]]|Author|
+|[[_Players and PCs/PCs/Duriks\|Duriks]]|A dwarven craftsman that inspires others through song.|Dwarf|Craftsman|
+|[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|[[z_assets/CLI/races/human\|Human]]|Mailman|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|Half-Elf druid on a search to find her destiny.|Half-Elf|Adventurer|
-|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|A prodigous wizard with limitless imagination and potential.|Human-[[aasimar-mpmm\|Aasimar]]|Adventurer|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Adventurer|
 |[[_Players and PCs/PCs/Igvar\|Igvar]]|Short goblin Rune Knight|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Adventurer|
+|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|A prodigous wizard with limitless imagination and potential.|Human-[[aasimar-mpmm\|Aasimar]]|Adventurer|
+|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|Human|Thief|
 |[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Adventurer|
 |[[_Players and PCs/PCs/Ovo\|Ovo]]|A mystical guardian charged with protecting [[John Faruz\|John Faruz]].|Owlin|Guardian|
-|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|Human|Thief|
 |[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|A traveling bard and a gambling addict.|[[z_assets/CLI/races/halfling\|Halfling]]|Adventurer|
 |[[_Players and PCs/PCs/Rook Sandstone\|Rook Sandstone]]|Earth Genasi Paladin with a love for mayonnaise.|Earth Genasi|Adventurer|
 |[[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain\|Seven Solemn Sun Fells The Mountain]]|A dragonborn cleric that saved the world.|Dragonborn|Adventurer|
