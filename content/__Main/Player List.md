@@ -1,6 +1,6 @@
 ---
 publish: true
-created: 2026-07-13T17:00:31.181Z
+created: 2026-12-04T17:06:45.664Z
 modified: 2026-12-04T17:06:45.664Z
 ---
 
@@ -186,7 +186,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Alcibiades of Myr|Alcibiades of Myr]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Alcibiades of Myr/IMG-Alcibiades of Myr-20260630002329945.webp?1782750210293|IMG-Alcibiades of Myr-20260630002329945.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Alcibiades of Myr/IMG-Alcibiades of Myr-20260630002329945.webp?1782750210293|IMG-Alcibiades of Myr-20260630002329945.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -194,7 +194,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Alistair Vael|Alistair Vael]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -202,7 +202,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Alyx Featherpaw|Alyx Featherpaw]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Alyx Featherpaw/IMG-Alyx Featherpaw-20261125021849801.webp?1795544329805|IMG-Alyx Featherpaw-20261125021849801.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Alyx Featherpaw/IMG-Alyx Featherpaw-20261125021849801.webp?1795544329805|IMG-Alyx Featherpaw-20261125021849801.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -210,7 +210,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Ariqun|Ariqun]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Ariqun-20251023231757800.webp?1761232677794|Ariqun-20251023231757800.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Ariqun-20251023231757800.webp?1761232677794|Ariqun-20251023231757800.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -218,7 +218,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Ashtaron Vire|Ashtaron Vire]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -226,7 +226,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Barney Soggybottom|Barney Soggybottom]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Barney Soggybottom-20250616231730052.webp?1750087050035|Barney Soggybottom-20250616231730052.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Barney Soggybottom-20250616231730052.webp?1750087050035|Barney Soggybottom-20250616231730052.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -234,7 +234,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Bartholomeus|Bartholomeus]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -242,7 +242,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Brocc|Brocc]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Brocc/IMG-Brocc-20261125034511804.webp?1795549511805|IMG-Brocc-20261125034511804.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Brocc/IMG-Brocc-20261125034511804.webp?1795549511805|IMG-Brocc-20261125034511804.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -250,7 +250,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Cad Cloudpaw|Cad Cloudpaw]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Cadd Cloudpaw-20240828032434117.webp?1724786674097|Cadd Cloudpaw-20240828032434117.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Cadd Cloudpaw-20240828032434117.webp?1724786674097|Cadd Cloudpaw-20240828032434117.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -258,7 +258,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Copernicus|Copernicus]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Copernicus-20250901205842831.webp?1756731522828|Copernicus-20250901205842831.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Copernicus-20250901205842831.webp?1756731522828|Copernicus-20250901205842831.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -266,7 +266,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Dakresh|Dakresh]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Dakresh-20260520001249139.webp?1779207169120|Dakresh-20260520001249139.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Dakresh-20260520001249139.webp?1779207169120|Dakresh-20260520001249139.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -274,7 +274,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Delilah Honeybunch|Delilah Honeybunch]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -282,7 +282,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Dirge|Dirge]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -290,7 +290,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Duriks|Duriks]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -298,7 +298,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Professor Ebon Shwa|Professor Ebon Shwa]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -306,7 +306,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Exorian|Exorian]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -314,7 +314,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Franklyn Woo|Franklyn Woo]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Franklyn Woo/IMG-Franklyn Woo-20261125021957693.webp?1795544397695|IMG-Franklyn Woo-20261125021957693.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Franklyn Woo/IMG-Franklyn Woo-20261125021957693.webp?1795544397695|IMG-Franklyn Woo-20261125021957693.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -322,7 +322,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Grandpa Joe|Grandpa Joe]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Grandpa Joe/IMG-Grandpa Joe-C.webp?1784473817789|IMG-Grandpa Joe-C.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Grandpa Joe/IMG-Grandpa Joe-C.webp?1784473817789|IMG-Grandpa Joe-C.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -330,7 +330,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Hana of the Hidden Valley|Hana of the Hidden Valley]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Hana of the Hidden Valley-20251024025454496.webp?1761245694486|Hana of the Hidden Valley-20251024025454496.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Hana of the Hidden Valley-20251024025454496.webp?1761245694486|Hana of the Hidden Valley-20251024025454496.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -338,7 +338,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Helga Rykov|Helga Rykov]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Helga Rykov/IMG-Helga Rykov-20261125023819470.webp?1795545499472|IMG-Helga Rykov-20261125023819470.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Helga Rykov/IMG-Helga Rykov-20261125023819470.webp?1795545499472|IMG-Helga Rykov-20261125023819470.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -346,7 +346,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Hjalmar Tordorroch|Hjalmar Tordorroch]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Hjalmar Tordorroch-20250616231623998.webp?1750086983996|Hjalmar Tordorroch-20250616231623998.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Hjalmar Tordorroch-20250616231623998.webp?1750086983996|Hjalmar Tordorroch-20250616231623998.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -354,7 +354,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Igvar|Igvar]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Igvar-20240829205837201.webp?1724936317182|Igvar-20240829205837201.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Igvar-20240829205837201.webp?1724936317182|Igvar-20240829205837201.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -362,7 +362,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Jace of the Hidden Valley|Jace of the Hidden Valley]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Jace of the Hidden Valley-20240828192101469.webp?1724844061456|Jace of the Hidden Valley-20240828192101469.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Jace of the Hidden Valley-20240828192101469.webp?1724844061456|Jace of the Hidden Valley-20240828192101469.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -370,7 +370,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Jack Cole|Jack Cole]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -378,7 +378,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Jamila|Jamila]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -386,7 +386,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/John Faruz|John Faruz]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/John Faruz-20240828040105061.webp?1724788865059|John Faruz-20240828040105061.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/John Faruz-20240828040105061.webp?1724788865059|John Faruz-20240828040105061.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -394,7 +394,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Kale|Kale]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -402,7 +402,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Kinch na Shannach|Kinch na Shannach]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Kinch na Shannach-20251024030619883.webp?1761246379880|Kinch na Shannach-20251024030619883.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Kinch na Shannach-20251024030619883.webp?1761246379880|Kinch na Shannach-20251024030619883.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -410,7 +410,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Leda Swanec|Leda Swanec]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Leda Swanec/IMG-Leda Swanec-20260630002436477.webp?1782750276734|IMG-Leda Swanec-20260630002436477.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Leda Swanec/IMG-Leda Swanec-20260630002436477.webp?1782750276734|IMG-Leda Swanec-20260630002436477.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -418,7 +418,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Lilix Malorum|Lilix Malorum]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -426,7 +426,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Manny the Manotaur|Manny the Manotaur]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Manny the Manotaur/IMG-Manny the Manotaur-20261125021633016.webp?1795544193018|IMG-Manny the Manotaur-20261125021633016.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Manny the Manotaur/IMG-Manny the Manotaur-20261125021633016.webp?1795544193018|IMG-Manny the Manotaur-20261125021633016.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -434,7 +434,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Maya intra Meti|Maya intra Meti]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Maya intra Meti/IMG-Maya intra Meti-20261125022129236.webp?1795544489237|IMG-Maya intra Meti-20261125022129236.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Maya intra Meti/IMG-Maya intra Meti-20261125022129236.webp?1795544489237|IMG-Maya intra Meti-20261125022129236.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -442,7 +442,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Nakia|Nakia]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -450,7 +450,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Nanduin|Nanduin]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -458,7 +458,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Omisha|Omisha]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Omisha-20240829043457794.webp?1724877297791|Omisha-20240829043457794.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Omisha-20240829043457794.webp?1724877297791|Omisha-20240829043457794.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -466,7 +466,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Ovo|Ovo]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Ovo/Ovo-20251020065735565.webp?1760914655532|Ovo-20251020065735565.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Ovo/Ovo-20251020065735565.webp?1760914655532|Ovo-20251020065735565.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -474,7 +474,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Petal Bramblefoot|Petal Bramblefoot]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Petal Bramblefoot/IMG-Petal Bramblefoot-20261125022252855.webp?1795544572856|IMG-Petal Bramblefoot-20261125022252855.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Petal Bramblefoot/IMG-Petal Bramblefoot-20261125022252855.webp?1795544572856|IMG-Petal Bramblefoot-20261125022252855.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -482,7 +482,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Remy LeBlanc|Remy LeBlanc]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Remy LeBlanc/IMG-Remy LeBlanc-20261125022041920.webp?1795544441921|IMG-Remy LeBlanc-20261125022041920.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Remy LeBlanc/IMG-Remy LeBlanc-20261125022041920.webp?1795544441921|IMG-Remy LeBlanc-20261125022041920.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -490,7 +490,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Robo-Brocc|Robo-Brocc]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Robo-Brocc-20241202122439630.webp?1733113479583|Robo-Brocc-20241202122439630.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Robo-Brocc-20241202122439630.webp?1733113479583|Robo-Brocc-20241202122439630.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -504,7 +504,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Selendis Dawnwhisper|Selendis Dawnwhisper]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -512,7 +512,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Sergey Rykov|Sergey Rykov]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Sergey Rykov/IMG-Sergey Rykov-20261126015933751.webp?1795629573753|IMG-Sergey Rykov-20261126015933751.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Sergey Rykov/IMG-Sergey Rykov-20261126015933751.webp?1795629573753|IMG-Sergey Rykov-20261126015933751.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -526,7 +526,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Stanislav Rykov|Stanislav Rykov]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Stanislav Rykov/IMG-Stanislav Rykov-20261126013634998.webp?1795628194999|IMG-Stanislav Rykov-20261126013634998.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Stanislav Rykov/IMG-Stanislav Rykov-20261126013634998.webp?1795628194999|IMG-Stanislav Rykov-20261126013634998.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -534,7 +534,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Tatiana Rykov|Tatiana Rykov]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Tatiana Rykov/IMG-Tatiana Rykov-20261126021813736.webp?1795630693737|IMG-Tatiana Rykov-20261126021813736.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Tatiana Rykov/IMG-Tatiana Rykov-20261126021813736.webp?1795630693737|IMG-Tatiana Rykov-20261126021813736.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -542,7 +542,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Thawne|Thawne]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -550,7 +550,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Trunko|Trunko]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -558,7 +558,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Valor Strongheart|Valor Strongheart]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Valor Strongheart/04 - Valor Strongheart-mayor.webp?1761237302226|04 - Valor Strongheart-mayor.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Valor Strongheart/04 - Valor Strongheart-mayor.webp?1761237302226|04 - Valor Strongheart-mayor.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -566,7 +566,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Vladmir Rykov|Vladmir Rykov]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Vladmir Rykov/IMG-Vladmir Rykov-20261126015752328.webp?1795629472329|IMG-Vladmir Rykov-20261126015752328.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Vladmir Rykov/IMG-Vladmir Rykov-20261126015752328.webp?1795629472329|IMG-Vladmir Rykov-20261126015752328.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -574,7 +574,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Volgin Rykov|Volgin Rykov]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Volgin Rykov/IMG-Volgin Rykov-20261126012159801.webp?1795627319802|IMG-Volgin Rykov-20261126012159801.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Volgin Rykov/IMG-Volgin Rykov-20261126012159801.webp?1795627319802|IMG-Volgin Rykov-20261126012159801.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -582,7 +582,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Xiān Wáng Zuò|Xiān Wáng Zuò]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Xiān Wáng Zuò/IMG-Xiān Wáng Zuò-20261125021927096.webp?1795544367096|IMG-Xiān Wáng Zuò-20261125021927096.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Xiān Wáng Zuò/IMG-Xiān Wáng Zuò-20261125021927096.webp?1795544367096|IMG-Xiān Wáng Zuò-20261125021927096.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -590,7 +590,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Yuri Skorinov|Yuri Skorinov]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Yuri Skorinov-20260520002346978.webp?1779207826897|Yuri Skorinov-20260520002346978.webp]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Yuri Skorinov-20260520002346978.webp?1779207826897|Yuri Skorinov-20260520002346978.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -598,7 +598,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Zlya Grimer|Zlya Grimer]]
 
-![[app://b574b81c06dc2bc8007234d8c1fdf6cfc72a/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://8c628c0bbc6d3ec460ecf6abe4dba3764556/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
