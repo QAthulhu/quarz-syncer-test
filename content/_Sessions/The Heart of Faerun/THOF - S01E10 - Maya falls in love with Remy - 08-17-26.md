@@ -2,7 +2,7 @@
 publish: true
 title: Maya falls in love with Remy
 created: 2026-08-17
-modified: 2026-12-12T20:21:46.484Z
+modified: 2026-12-12T20:22:52.175Z
 ---
 
 
@@ -104,4 +104,4 @@ Brief session summary. ^summary
 
 # Gallery
 > [!gallery|3]
-> ![[z_assets/images/THOF - S01E10 - Maya falls in love with Remy - 08-17-26/IMG-THOF - S01E10 - Maya falls in love with Remy - 08-17-26-20261124232553089.webp]]
+> ![[z_assets/images/THOF - S01E10 - Maya falls in love with Remy - 08-17-26/IMG-THOF - S01E10 - Maya falls in love with Remy - 08-17-26-20261124232553089.webp|Maya and Remy in the pocket dimension]]
