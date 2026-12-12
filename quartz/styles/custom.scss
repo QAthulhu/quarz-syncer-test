@@ -633,6 +633,62 @@ $gallery-radius: 6px;
 
   .gl-prev { left: 2vw; }
   .gl-next { right: 2vw; }
+
+  img { cursor: zoom-in; }
+
+  .gl-nav { position: fixed; background: rgba(20, 12, 8, 0.6); }
+
+  .gl-cap {
+    position: fixed;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    margin: 0;
+    text-align: center;
+    pointer-events: none;
+    text-shadow: 0 1px 3px #000;
+  }
+
+  .gl-x,
+  .gl-open {
+    position: fixed;
+    top: 12px;
+    z-index: 2;
+    border: none;
+    border-radius: 8px;
+    background: rgba(20, 12, 8, 0.7);
+    color: #fff8ec;
+    font-size: 1rem;
+    line-height: 1;
+    padding: 0.65em 0.9em;
+    cursor: pointer;
+    text-decoration: none;
+
+    &:hover {
+      background: rgba(20, 12, 8, 0.9);
+    }
+  }
+
+  .gl-x { left: 12px; font-size: 1.2rem; }
+  .gl-open { right: 12px; }
+
+  // actual size: scroll / drag to pan; tap the image again to go back
+  &.gl-full {
+    display: block;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+
+    img {
+      display: block;
+      max-width: none;
+      max-height: none;
+      width: auto;
+      height: auto;
+      margin: 0 auto;
+      border-radius: 0;
+      cursor: zoom-out;
+    }
+  }
 }
 
 // Statblock: centred on the page, portrait as a circle
