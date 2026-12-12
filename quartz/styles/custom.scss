@@ -548,6 +548,22 @@ $gallery-radius: 6px;
       border-radius: $gallery-radius;
       break-inside: avoid;
     }
+
+    // each picture sits in a figure so it can carry its caption
+    .gl-fig {
+      margin: 0 0 $gallery-gap;
+      break-inside: avoid;
+
+      img { margin: 0; }
+
+      figcaption {
+        padding: 4px 2px 0;
+        text-align: center;
+        font-size: 0.85rem;
+        line-height: 1.3;
+        color: $text;
+      }
+    }
   }
 
   @for $n from 1 through 6 {
@@ -563,6 +579,8 @@ $gallery-radius: 6px;
   column-count: auto;
   grid-template-columns: repeat(4, 1fr);
   gap: $gallery-gap;
+
+  .gl-fig { margin: 0; }
 
   img {
     aspect-ratio: 1;
