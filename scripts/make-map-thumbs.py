@@ -158,6 +158,22 @@ def patch_map_script(text):
     return text
 
 
+WIKI = re.compile(r"\[\[[^\]\n]*\]\]")
+
+
+def fix_table_links(text):
+    """In table rows, escape the '|' inside [[path|alias]] so it doesn't split the cell."""
+    out, fenced = [], False
+    for line in text.split("\n"):
+        if line.lstrip().startswith("```"):
+            fenced = not fenced
+        body = line.lstrip("> ")
+        if not fenced and "[[" in body and "|" in WIKI.sub("", body):
+            line = WIKI.sub(lambda m: re.sub(r"(?<!\\)\|", r"\\|", m.group(0)), line)
+        out.append(line)
+    return "\n".join(out)
+
+
 def candidates(text):
     """Map base images in zoommap blocks that are big enough to need a light copy."""
     for block in FENCE.finditer(text):
@@ -172,7 +188,7 @@ def main():
     notes = {}
     for md in CONTENT.rglob("*.md"):
         text = md.read_text(encoding="utf-8").replace("\r\n", "\n")
-        if "```zoommap" in text or "app://" in text or "\n^" in text or "[!gallery" in text or "function open(r){cur=r;" in text:
+        if "```zoommap" in text or "app://" in text or "\n^" in text or "[!gallery" in text or "function open(r){cur=r;" in text or "[[" in text:
             notes[md] = text
 
     # pass 1: find every big map image, reuse cached copies, make the missing ones
@@ -213,6 +229,7 @@ def main():
             new = hide_block_ids(new)
         new = add_gallery_viewer(new)
         new = patch_map_script(new)
+        new = fix_table_links(new)
         if new != text:
             md.write_text(new, encoding="utf-8")
             print(f"updated {md}")
