@@ -478,3 +478,9 @@ h1:has(+ .statblock-plugin-parent),
 h2:has(+ .statblock-plugin-parent) {
   clear: both;
 }
+
+// Keep the statblock at its natural width instead of stretching across the page
+.statblock-plugin-parent {
+  width: fit-content;
+  max-width: 100%;
+}
