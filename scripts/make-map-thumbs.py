@@ -168,6 +168,33 @@ QUOTE_NO_TITLE = re.compile(r"^(>\s*)\[!quote\][ \t]*$")
 WIKI = re.compile(r"\[\[[^\]\n]*\]\]")
 
 
+ROW_START = re.compile(r"^((?:>\s*)*)\s*\|")
+
+
+def join_split_rows(text):
+    """A table cell that ended with a line break splits its row in two; glue them back."""
+    lines, out, fenced, i = text.split("\n"), [], False, 0
+    while i < len(lines):
+        line = lines[i]
+        if line.lstrip().startswith("```"):
+            fenced = not fenced
+        if not fenced and ROW_START.match(line) and not line.rstrip().endswith("|"):
+            j, parts = i + 1, [line.rstrip()]
+            while j < len(lines) and j - i <= 3 and lines[j].strip() and not lines[j].lstrip("> ").startswith("```"):
+                parts.append(ROW_START.sub("|", lines[j], count=1).strip() if ROW_START.match(lines[j]) else lines[j].strip())
+                done = lines[j].rstrip().endswith("|")
+                j += 1
+                if done:
+                    break
+            if parts[-1].endswith("|") and len(parts) > 1:
+                out.append(" ".join(parts))
+                i = j
+                continue
+        out.append(line)
+        i += 1
+    return "\n".join(out)
+
+
 def fix_table_links(text):
     """In table rows, escape the '|' inside [[path|alias]] so it doesn't split the cell."""
     out, fenced = [], False
@@ -336,6 +363,7 @@ def main():
             new = hide_block_ids(new)
         new = add_gallery_viewer(new)
         new = patch_map_script(new)
+        new = join_split_rows(new)
         new = fix_table_links(new)
         if new != text:
             md.write_text(new, encoding="utf-8")
