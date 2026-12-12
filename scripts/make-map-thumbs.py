@@ -167,6 +167,22 @@ def main():
                 READY[Path(src)] = ok
                 print(f"thumb {Path(src).name}: {info}" if ok else f"skip {src}: {info}")
 
+    # the map plugin takes the image from the markers file ("bases"/"activeBase"),
+    # so point those at the light copies too
+    for src, ok in list(READY.items()):
+        if not ok:
+            continue
+        rel = Path(src).relative_to(CONTENT).as_posix()
+        for js in CONTENT.rglob("*.json"):
+            try:
+                body = js.read_text(encoding="utf-8")
+            except Exception:
+                continue
+            old = f'"{rel}"'
+            if old in body:
+                js.write_text(body.replace(old, f'"{rel}.thumb.webp"'), encoding="utf-8")
+                print(f"updated {js}")
+
     # pass 2: point the notes at the light copies and fix statblock images
     for md, text in notes.items():
         new = text
