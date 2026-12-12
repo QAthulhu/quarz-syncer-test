@@ -9,8 +9,9 @@ The full image is still published, and the map swaps to it when it is opened.
 It also fixes images inside baked Fantasy Statblocks: Obsidian saved their
 address as app://...The%20Black%20Lands/<path>, which a website cannot load.
 Those are rewritten to the published address (with the original file name as a
-fallback). This runs over every note on every build; notes in the repo are
-never changed.
+fallback). Block ids that sit alone on a line (for example "^statblock" after
+a statblock) would show up as visible text, so they become invisible anchors.
+This runs over every note on every build; notes in the repo are never changed.
 """
 from urllib.parse import quote, unquote
 import hashlib
@@ -112,6 +113,20 @@ def fix_app_src(m):
     return f'src="{first}" onerror="this.onerror=null;this.src=\'{orig}\'"'
 
 
+BLOCK_ID = re.compile(r"^\^([A-Za-z0-9_-]+)[ \t]*$")
+
+
+def hide_block_ids(text):
+    """Turn a lone '^id' line into an invisible anchor (skips code blocks)."""
+    out, fenced = [], False
+    for line in text.split("\n"):
+        if line.lstrip().startswith("```"):
+            fenced = not fenced
+        m = None if fenced else BLOCK_ID.match(line)
+        out.append(f'<span id="^{m.group(1)}"></span>' if m else line)
+    return "\n".join(out)
+
+
 def candidates(text):
     """Map base images in zoommap blocks that are big enough to need a light copy."""
     for block in FENCE.finditer(text):
@@ -126,7 +141,7 @@ def main():
     notes = {}
     for md in CONTENT.rglob("*.md"):
         text = md.read_text(encoding="utf-8").replace("\r\n", "\n")
-        if "```zoommap" in text or "app://" in text:
+        if "```zoommap" in text or "app://" in text or "\n^" in text:
             notes[md] = text
 
     # pass 1: find every big map image, reuse cached copies, make the missing ones
@@ -147,6 +162,8 @@ def main():
             new = FENCE.sub(fix_block, new)
         if "app://" in new:
             new = APP_SRC.sub(fix_app_src, new)
+        if "\n^" in new:
+            new = hide_block_ids(new)
         if new != text:
             md.write_text(new, encoding="utf-8")
             print(f"updated {md}")
