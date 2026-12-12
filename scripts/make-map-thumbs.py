@@ -13,15 +13,19 @@ fallback). This runs over every note on every build; notes in the repo are
 never changed.
 """
 from urllib.parse import quote, unquote
+import hashlib
 import os
 import re
+import shutil
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 from PIL import Image
 
 Image.MAX_IMAGE_PIXELS = None
 CONTENT = Path(sys.argv[1] if len(sys.argv) > 1 else "content")
+CACHE = Path(os.environ.get("THUMB_CACHE", ".thumb-cache"))  # kept between builds by the workflow
 MIN_BYTES = 1_500_000
 QUALITY = 50
 EXT = r"(?:webp|png|jpe?g)"
@@ -29,23 +33,46 @@ FENCE = re.compile(r"(```zoommap\n)(.*?)(\n```)", re.S)
 LINE = re.compile(r"^(\s*-?\s*path:\s*)(.+?\." + EXT + r")(\s*)$", re.I | re.M)
 
 
-def make_thumb(src: Path, dst: Path) -> bool:
-    if dst.exists():
-        return True
+def digest(src: Path) -> str:
+    h = hashlib.sha1()
+    with open(src, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()[:20] + f"-q{QUALITY}.webp"
+
+
+def render(job):
+    """Make one light copy. Runs in a worker process."""
+    src, dst, cached = job
     try:
         im = Image.open(src)
         im.load()
         if max(im.size) > 16383:
-            print(f"skip (too big for webp): {src}")
-            return False
+            return src, False, "too big for webp"
         has_alpha = im.mode in ("RGBA", "LA") or "transparency" in im.info
         im = im.convert("RGBA" if has_alpha else "RGB")
-        im.save(dst, "WEBP", quality=QUALITY, method=4)
-        print(f"thumb {src.name}: {src.stat().st_size/1e6:.1f} MB -> {dst.stat().st_size/1e6:.1f} MB")
-        return True
+        im.save(cached, "WEBP", quality=QUALITY, method=4)
+        shutil.copyfile(cached, dst)
+        return src, True, f"{Path(src).stat().st_size/1e6:.1f} MB -> {Path(dst).stat().st_size/1e6:.1f} MB"
     except Exception as e:  # never fail the build because of a thumbnail
-        print(f"skip ({e}): {src}")
-        return False
+        return src, False, str(e)
+
+
+READY = {}  # source image -> True when its light copy is in place
+
+
+def plan(src: Path, dst: Path, jobs: dict):
+    """Use the cached copy if the image is unchanged, otherwise queue it."""
+    if src in READY or src in jobs:
+        return
+    CACHE.mkdir(parents=True, exist_ok=True)
+    cached = CACHE / digest(src)
+    if cached.exists():
+        shutil.copyfile(cached, dst)
+        READY[src] = True
+        print(f"cached {src.name}")
+    else:
+        jobs[src] = (str(src), str(dst), str(cached))
 
 
 def fix_block(m):
@@ -54,8 +81,7 @@ def fix_block(m):
         src = CONTENT / rel
         if rel.endswith(".thumb.webp") or not src.is_file() or src.stat().st_size < MIN_BYTES:
             return l.group(0)
-        dst = src.with_name(src.name + ".thumb.webp")
-        if not make_thumb(src, dst):
+        if not READY.get(src):
             return l.group(0)
         return l.group(1) + rel + ".thumb.webp" + l.group(3)
 
@@ -86,13 +112,45 @@ def fix_app_src(m):
     return f'src="{first}" onerror="this.onerror=null;this.src=\'{orig}\'"'
 
 
-for md in CONTENT.rglob("*.md"):
-    text = md.read_text(encoding="utf-8")
-    new = text.replace("\r\n", "\n")
-    if "```zoommap" in new:
-        new = FENCE.sub(fix_block, new)
-    if "app://" in new:
-        new = APP_SRC.sub(fix_app_src, new)
-    if new != text:
-        md.write_text(new, encoding="utf-8")
-        print(f"updated {md}")
+def candidates(text):
+    """Map base images in zoommap blocks that are big enough to need a light copy."""
+    for block in FENCE.finditer(text):
+        for line in LINE.finditer(block.group(2)):
+            rel = line.group(2).strip().strip("'\"")
+            src = CONTENT / rel
+            if not rel.endswith(".thumb.webp") and src.is_file() and src.stat().st_size >= MIN_BYTES:
+                yield src
+
+
+def main():
+    notes = {}
+    for md in CONTENT.rglob("*.md"):
+        text = md.read_text(encoding="utf-8").replace("\r\n", "\n")
+        if "```zoommap" in text or "app://" in text:
+            notes[md] = text
+
+    # pass 1: find every big map image, reuse cached copies, make the missing ones
+    jobs = {}
+    for text in notes.values():
+        for src in candidates(text):
+            plan(src, src.with_name(src.name + ".thumb.webp"), jobs)
+    if jobs:
+        with ProcessPoolExecutor(max_workers=min(3, len(jobs))) as pool:
+            for src, ok, info in pool.map(render, jobs.values()):
+                READY[Path(src)] = ok
+                print(f"thumb {Path(src).name}: {info}" if ok else f"skip {src}: {info}")
+
+    # pass 2: point the notes at the light copies and fix statblock images
+    for md, text in notes.items():
+        new = text
+        if "```zoommap" in new:
+            new = FENCE.sub(fix_block, new)
+        if "app://" in new:
+            new = APP_SRC.sub(fix_app_src, new)
+        if new != text:
+            md.write_text(new, encoding="utf-8")
+            print(f"updated {md}")
+
+
+if __name__ == "__main__":
+    main()
