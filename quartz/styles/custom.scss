@@ -417,13 +417,19 @@ p:has(> .map-caption) {
 
 .fc-card .fc-img img {
   position: absolute;
-  left: 17%;
-  top: 18.5%;
-  width: 71%;
-  height: 65%;
+  left: 13%;
+  top: 14%;
+  width: 74%;
+  height: 72%;
   object-fit: cover;
   object-position: top;
-  border-radius: 2px;
+  // soft edges: the picture fades out into the frame
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 22%, #000 78%, transparent),
+    linear-gradient(to bottom, transparent, #000 22%, #000 78%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 22%, #000 78%, transparent),
+    linear-gradient(to bottom, transparent, #000 22%, #000 78%, transparent);
+  mask-composite: intersect;
 }
 
 .fc-card .fc-img::after {
