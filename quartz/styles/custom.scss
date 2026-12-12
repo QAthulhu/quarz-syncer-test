@@ -469,3 +469,12 @@ p:has(> .map-caption) {
   padding: 0.75rem;
   background: $row-alt;
 }
+
+// ---------------------------------------------------------------------------
+// Fantasy Statblocks: start below the infobox instead of squeezing beside it
+// ---------------------------------------------------------------------------
+.statblock-plugin-parent,
+h1:has(+ .statblock-plugin-parent),
+h2:has(+ .statblock-plugin-parent) {
+  clear: both;
+}
