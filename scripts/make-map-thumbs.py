@@ -164,6 +164,7 @@ def patch_map_script(text):
     return text
 
 
+QUOTE_NO_TITLE = re.compile(r"^(>\s*)\[!quote\][ \t]*$")
 WIKI = re.compile(r"\[\[[^\]\n]*\]\]")
 
 
@@ -174,6 +175,8 @@ def fix_table_links(text):
         if line.lstrip().startswith("```"):
             fenced = not fenced
         body = line.lstrip("> ")
+        if not fenced:
+            line = QUOTE_NO_TITLE.sub(r"\1[!quote|untitled]", line)
         if not fenced and "[[" in body and "|" in WIKI.sub("", body):
             line = WIKI.sub(lambda m: re.sub(r"(?<!\\)\|", r"\\|", m.group(0)), line)
         out.append(line)
@@ -281,7 +284,7 @@ def main():
     notes = {}
     for md in CONTENT.rglob("*.md"):
         text = md.read_text(encoding="utf-8").replace("\r\n", "\n")
-        if "```zoommap" in text or "app://" in text or "\n^" in text or "[!gallery" in text or "function open(r){cur=r;" in text or "[[" in text:
+        if "```zoommap" in text or "app://" in text or "\n^" in text or "[!gallery" in text or "function open(r){cur=r;" in text or "[[" in text or "[!quote]" in text:
             notes[md] = text
 
     # pass 1: find every big map image, reuse cached copies, make the missing ones
