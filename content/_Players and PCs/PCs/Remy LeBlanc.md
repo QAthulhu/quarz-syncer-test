@@ -3,7 +3,7 @@ publish: true
 aliases:
   - None
 description: A traveling bard and a gambling addict.
-created: 2026-12-05T13:59:25.606Z
+created: 2025-02-12T18:36:29.377Z
 modified: 2026-12-05T13:59:25.606Z
 ---
 

@@ -7,7 +7,7 @@ aliases:
   - Saint Joseph
 description: |
   A cunning con-artist that will stop at nothing to raise his own status.
-created: 2026-12-05T14:48:29.586Z
+created: 2025-01-27T16:49:27.240Z
 modified: 2026-12-05T14:48:29.586Z
 ---
 
