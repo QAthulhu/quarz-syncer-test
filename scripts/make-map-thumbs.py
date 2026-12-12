@@ -139,6 +139,25 @@ def add_gallery_viewer(text):
     return text
 
 
+SW_JS = (
+    "function sw(r){var im=r.querySelector('.zm-image');var s=im&&im.getAttribute('src')||'';"
+    "if(!/\\.thumb\\.webp(\\?.*)?$/.test(s)){return;}var f=s.replace(/\\.thumb\\.webp(\\?.*)?$/,'');"
+    "var p=new Image();p.onload=function(){im.onload=null;im.src=f;};p.src=f;}"
+)
+
+
+def patch_map_script(text):
+    """Keeps every note's map script up to date, so old notes need no manual edits."""
+    if "function open(r){cur=r;" not in text:
+        return text
+    # smaller screens open the map less zoomed in
+    text = text.replace("var T=0.45;", "var T=Math.min(0.45,Math.max(0.15,innerWidth/1500));")
+    # open the full-size image when a light copy is shown
+    if "function sw(" not in text:
+        text = text.replace("function open(r){cur=r;", SW_JS + "function open(r){sw(r);cur=r;")
+    return text
+
+
 def candidates(text):
     """Map base images in zoommap blocks that are big enough to need a light copy."""
     for block in FENCE.finditer(text):
@@ -153,7 +172,7 @@ def main():
     notes = {}
     for md in CONTENT.rglob("*.md"):
         text = md.read_text(encoding="utf-8").replace("\r\n", "\n")
-        if "```zoommap" in text or "app://" in text or "\n^" in text or "[!gallery" in text:
+        if "```zoommap" in text or "app://" in text or "\n^" in text or "[!gallery" in text or "function open(r){cur=r;" in text:
             notes[md] = text
 
     # pass 1: find every big map image, reuse cached copies, make the missing ones
@@ -193,6 +212,7 @@ def main():
         if "\n^" in new:
             new = hide_block_ids(new)
         new = add_gallery_viewer(new)
+        new = patch_map_script(new)
         if new != text:
             md.write_text(new, encoding="utf-8")
             print(f"updated {md}")

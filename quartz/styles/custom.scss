@@ -306,8 +306,10 @@ body.zm-open .map-toggle {
   display: inline-block;
   position: fixed;
   top: 12px;
-  right: 12px;
+  left: 12px; // top-left: the map's own buttons (Reset view, Layers) are top-right
   z-index: 10001;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
 }
 
 // Thumbnails: every map that isn't full screen. A 320px square; the script
@@ -369,8 +371,13 @@ body.zm-open .map-toggle {
   display: none;
 }
 
-p:has(> .map-caption) {
+// hide the caption paragraph, but never the paragraph that holds the close button
+p:has(> .map-caption):not(:has(> .map-toggle)) {
   display: none;
+}
+
+p:has(> .map-toggle) {
+  margin: 0;
 }
 .zm-root:not(.zm-big) {
   position: relative !important;
@@ -646,4 +653,79 @@ $gallery-radius: 6px;
   border-radius: 50%;
   border: 2px solid #7a200d;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+// ---------------------------------------------------------------------------
+// Mobile layout (phones and narrow windows)
+// ---------------------------------------------------------------------------
+@media all and (max-width: 800px) {
+  // search / contents / backlinks stack instead of sitting in three squeezed columns
+  .left.sidebar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    height: auto;
+    padding-bottom: 0.5rem;
+
+    .toc,
+    .backlinks,
+    .flex-component {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    // contents and backlinks as compact wrapping rows instead of tall lists
+    .toc-content,
+    .backlinks ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.2rem 1.1rem;
+      max-height: none;
+      padding-left: 0;
+      margin: 0.4rem 0 0;
+    }
+
+    .toc-content li,
+    .backlinks li {
+      margin: 0;
+    }
+
+    .backlinks {
+      margin-top: 0;
+    }
+  }
+
+  // the infobox goes full width above the text instead of squeezing it
+  .callout.infobox {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 1rem 0;
+  }
+
+  // featured character: portrait on top, details below
+  .fc-card .fc-grid {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .fc-card .fc-info,
+  .fc-card .fc-desc {
+    width: 100%;
+    max-width: none;
+  }
+
+  // galleries: two columns at most
+  .callout[data-callout="gallery"] > .callout-content {
+    column-count: 2;
+  }
+
+  .callout[data-callout="gallery"][data-callout-metadata~="wiki"] > .callout-content {
+    column-count: auto;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .statblock-plugin-parent {
+    width: 100%;
+  }
 }
