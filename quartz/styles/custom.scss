@@ -610,3 +610,23 @@ $gallery-radius: 6px;
   .gl-prev { left: 2vw; }
   .gl-next { right: 2vw; }
 }
+
+// Statblock: centred on the page, portrait as a circle
+.statblock-plugin-parent {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+// Statblock portrait
+.statblock-plugin-parent .image-container img {
+  display: block;
+  flex-shrink: 0;
+  max-width: none;
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  border: 2px solid #7a200d;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
