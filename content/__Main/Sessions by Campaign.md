@@ -106,6 +106,12 @@ modified: 2026-12-04T17:06:56.255Z
 |13|[[_Sessions/The Heart of Faerun/THOF - S01E13 - AW - 09-13-26\|AW]]|September 13, 2026|10|
 |14|[[_Sessions/The Heart of Faerun/THOF - S01E14 - AW - 10-04-26\|AW]]|October 04, 2026|10|
 
+## The Iron Hunt
+
+|Session|Title|Date|Lvl|
+|---|---|---|---|
+|1|[[_Sessions/One Shots/The Iron Hunt/TIH - S01E01 - aw - 10-11-26\|aw]]|October 11, 2026|5|
+
 ## The Masquerade of Mysteries
 
 |Session|Title|Date|Lvl|
