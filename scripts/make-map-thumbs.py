@@ -127,6 +127,18 @@ def hide_block_ids(text):
     return "\n".join(out)
 
 
+GALLERY_TAG = (
+    '<img src="x" alt="" style="display:none" onerror="' + "(function(){if(window.glb){return;}window.glb=1;var o=null,L=[],i=0;function show(){o.querySelector('img').src=L[i].src;var a=L[i].getAttribute('alt')||'';o.querySelector('.gl-cap').textContent=(a.indexOf('/')<0&&a.indexOf('.')<0)?a:'';}function close(){if(o){o.remove();o=null;}}function go(d){i=(i+d+L.length)%L.length;show();}function mk(t,c,x){var e=document.createElement(t);e.className=c;if(x){e.textContent=x;}return e;}document.addEventListener('click',function(e){var t=e.target;if(o){if(t.classList&&t.classList.contains('gl-nav')){go(t.classList.contains('gl-prev')?-1:1);return;}if(t.tagName==='IMG'||(t.classList&&t.classList.contains('gl-cap'))){return;}close();return;}if(t.tagName!=='IMG'||!t.closest){return;}var g=t.closest('.callout[data-callout=gallery]');if(!g){return;}L=[].slice.call(g.querySelectorAll('img'));i=L.indexOf(t);o=mk('div','gl-over');o.appendChild(mk('button','gl-nav gl-prev','‹'));o.appendChild(document.createElement('img'));o.appendChild(mk('button','gl-nav gl-next','›'));o.appendChild(mk('div','gl-cap'));document.body.appendChild(o);show();});document.addEventListener('keydown',function(e){if(!o){return;}if(e.key==='Escape'){close();}if(e.key==='ArrowLeft'){go(-1);}if(e.key==='ArrowRight'){go(1);}});document.addEventListener('nav',close);})();" + '">'
+)
+
+
+def add_gallery_viewer(text):
+    """Notes with a [!gallery] callout get a click-to-enlarge viewer."""
+    if "[!gallery" in text and "window.glb" not in text:
+        return text.rstrip("\n") + "\n\n" + GALLERY_TAG + "\n"
+    return text
+
+
 def candidates(text):
     """Map base images in zoommap blocks that are big enough to need a light copy."""
     for block in FENCE.finditer(text):
@@ -141,7 +153,7 @@ def main():
     notes = {}
     for md in CONTENT.rglob("*.md"):
         text = md.read_text(encoding="utf-8").replace("\r\n", "\n")
-        if "```zoommap" in text or "app://" in text or "\n^" in text:
+        if "```zoommap" in text or "app://" in text or "\n^" in text or "[!gallery" in text:
             notes[md] = text
 
     # pass 1: find every big map image, reuse cached copies, make the missing ones
@@ -164,6 +176,7 @@ def main():
             new = APP_SRC.sub(fix_app_src, new)
         if "\n^" in new:
             new = hide_block_ids(new)
+        new = add_gallery_viewer(new)
         if new != text:
             md.write_text(new, encoding="utf-8")
             print(f"updated {md}")
