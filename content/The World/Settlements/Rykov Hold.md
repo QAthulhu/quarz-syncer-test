@@ -2,7 +2,7 @@
 publish: true
 description: A massive wall that surrounds the [[Feywild]], with one iron gate and the Rykov homes outside it.
 created: 2026-11-24T17:40:21.940Z
-modified: 2026-12-12T19:19:00.758Z
+modified: 2026-12-12T19:34:36.875Z
 ---
 
 
@@ -18,10 +18,13 @@ modified: 2026-12-12T19:19:00.758Z
 > ---|---|
 > Type | Village |
 > Govt Type | Hereditary clan leadership |
-> Ruler |  |
-> Officials | [object Object],[object Object] |
 > Liege | [[The World/Settlements/Herds of the Heart.md|Herds of the Heart]] |
 > Realm | [[The World/Settlements/Herds of the Heart.md|Herds of the Heart]] |
+>
+> |Position|Official|
+> |---|---|
+> |The Herdmother|[[The World/NPCs/Irina Rykov\|Irina Rykov]]|
+> |Voice of the Herdcall|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|
 
 # Overview
 Home of the Rykovs of the [[Ironhoof]]. A wall miles long that faces the forest, not the world, with one great iron gate and the clan’s tents behind it.

@@ -2,7 +2,7 @@
 publish: true
 description: A land ruled by [[The Gods of Destruction]] and [[The Betrayer God]]
 created: 2024-08-29T21:18:19.623Z
-modified: 2026-12-04T18:38:55.210Z
+modified: 2026-12-12T19:34:36.803Z
 ---
 
 > [!infobox]
@@ -18,7 +18,10 @@ modified: 2026-12-04T18:38:55.210Z
 > ---|---|
 > Govt Type |  |
 > Ruler |  |
-> Officials |  |
+>
+> |Position|Official|
+> |---|---|
+> |-|-|
 
 # Overview
 Basic overview

@@ -57,18 +57,18 @@ modified: 2026-12-12T15:43:32.520Z
 _Session lists last updated December 13, 2026_
  
 ## 📜 Featured Character
-**[[_Players and PCs/PCs/Jamila|Jamila]]**
+**[[_Players and PCs/PCs/Manny the Manotaur|Manny the Manotaur]]**
 
 |Basic Information||
 |---|---|
-|Race|Half-Orc|
-|Class|Barbarian|
+|Race|[[centaur-mpmm\|Centaur]]-[[minotaur-mpmm\|Minotaur]]|
+|Class|[[z_assets/CLI/classes/barbarian-path-of-the-totem-warrior\|Path of the Totem Warrior]] [[z_assets/CLI/classes/barbarian\|Barbarian]]|
 |Gender|Male|
-|Occupation|Priest|
-|Home||
-|Current Location|[[The World/Regions/Pazunia\|Pazunia]]|
+|Occupation|Adventurer|
+|Home|[[The World/Regions/The Ring of Hooves\|The Ring of Hooves]]|
+|Current Location|[[The World/Settlements/Port Meridian\|Port Meridian]]|
 
-A barbarian priest spreading the word of [[Jesu|Jesu]].
+An outcast of the [[Windhoof|Windhoof]], he seeks to bring home a trophy to earn his place.
 
 _Featured on December 13, 2026_
  

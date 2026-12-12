@@ -2,7 +2,7 @@
 publish: true
 description: The four concentric rings of [[Herds of the Heart]] at the center of [[Faerûn]].
 created: 2026-11-24T17:24:09.069Z
-modified: 2026-12-12T19:14:10.004Z
+modified: 2026-12-12T19:34:36.808Z
 ---
 
 
@@ -19,7 +19,12 @@ modified: 2026-12-12T19:14:10.004Z
 > ---|---|
 > Govt Type | Confederation |
 > Ruler | [[The World/NPCs/Yelena Temnikov.md|Yelena Temnikov]] |
-> Officials | [[The World/NPCs/Irina Rykov.md|Irina Rykov]],[[The World/NPCs/Dusha Nazarov.md|Dusha Nazarov]],[[The World/NPCs/Oksana Skorinov.md|Oksana Skorinov]] |
+>
+> |Position|Official|
+> |---|---|
+> |-|-|
+> |-|-|
+> |-|-|
 
 # Overview
 Basic overview
@@ -48,6 +53,6 @@ Basic overview
 |Name|Description|
 |---|---|
 |[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
-|[[The World/Factions/Spirithoof\|Spirithoof]]|The Nazarov clan, lorekeepers and farmers in the second ring.|
 |[[The World/Factions/Shadowhoof\|Shadowhoof]]|The Temnikov clan, merchants that hold the outermost ring.|
+|[[The World/Factions/Spirithoof\|Spirithoof]]|The Nazarov clan, lorekeepers and farmers in the second ring.|
 |[[The World/Factions/Windhoof\|Windhoof]]|The Skorinov clan, messengers that hold the third ring.|
