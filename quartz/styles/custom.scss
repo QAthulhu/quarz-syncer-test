@@ -484,3 +484,51 @@ h2:has(+ .statblock-plugin-parent) {
   width: fit-content;
   max-width: 100%;
 }
+
+// ---------------------------------------------------------------------------
+// Gallery:  > [!gallery|3]  followed by image embeds  (3 = number of columns)
+// ---------------------------------------------------------------------------
+$gallery-gap: 8px;
+$gallery-radius: 6px;
+
+.callout[data-callout="gallery"] {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 1rem 0;
+
+  > .callout-title {
+    display: none;
+  }
+
+  > .callout-content {
+    display: block; // the theme makes callouts a grid, which would block the columns
+    padding: 0;
+    column-count: 3;
+    column-gap: $gallery-gap;
+
+    p {
+      display: contents; // let the images flow into the columns
+    }
+
+    br {
+      display: none;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0 0 $gallery-gap;
+      border-radius: $gallery-radius;
+      break-inside: avoid;
+    }
+  }
+
+  @for $n from 1 through 6 {
+    &[data-callout-metadata~="#{$n}"] > .callout-content {
+      column-count: $n;
+    }
+  }
+}
