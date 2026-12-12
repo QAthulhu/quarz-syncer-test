@@ -5,7 +5,7 @@ aliases:
   - Mayor Valor
 description: A retired adventurer and the current mayor of [[Port 7]].
 created: 2024-08-29T21:18:19.905Z
-modified: 2026-12-12T17:19:11.989Z
+modified: 2026-12-12T17:53:31.240Z
 cssclasses:
   - json5e-monster
 ---
@@ -24,8 +24,8 @@ cssclasses:
 > | Race | Human |
 > | Gender | Male |
 > | Age | 32 |
-> | Height | 5'10" |
-> | Weight | 185 |
+> | Height | 6'2" |
+> | Weight | 215 |
 > | Occupation | Mayor |
 > | Home | [[The World/Settlements/Port 7.md\|Port 7]] |
 > | Current Location | [[The World/Settlements/Port 7.md\|Port 7]] |

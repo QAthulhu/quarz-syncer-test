@@ -8,7 +8,7 @@ aliases:
 description: |
   A cunning con-artist that will stop at nothing to raise his own status.
 created: 2025-01-27T16:49:27.240Z
-modified: 2026-12-05T14:48:29.586Z
+modified: 2026-12-12T17:53:12.858Z
 ---
 
 > [!infobox]
@@ -25,12 +25,12 @@ modified: 2026-12-05T14:48:29.586Z
 > |:------|:--------|
 > | Race | Human |
 > | Gender | Male |
-> | Age | 96 |
+> | Age | Unknown |
 > | Height | 5'9 |
 > | Weight | 170 |
 > | Occupation | ~~Con~~ Business Man |
-> | Home | [[The World/Settlements/Enchanted Kingdom.md\|Enchanted Kingdom]] |
-> | Current Location | [[The World/Settlements/Port Meridian.md\|Port Meridian]] |
+> | Home | [[The World/Settlements/St. Joss.md\|St. Joss]] |
+> | Current Location | [[Waterdeep\|Waterdeep]] |
 > 
 > ### ⚔️ Rules & Stats
 > | Field | Detail |
@@ -74,13 +74,10 @@ A brief description
 
 
 # Gallery
-```ad-gallery
-```img-gallery  
-path: z_assets/images/Grandpa Joe  
-sortby: name
-sort: asc
-type: vertical  
-columns: 3
-gutter: 8
-radius: 6  
-```
+> [!gallery|3]
+> ![[z_assets/images/Grandpa Joe/IMG-Grandpa Joe-0.webp]]
+> ![[z_assets/images/Grandpa Joe/IMG-Grandpa Joe-A.webp]]
+> ![[z_assets/images/Grandpa Joe/IMG-Grandpa Joe-B.webp]]
+> ![[z_assets/images/Grandpa Joe/IMG-Grandpa Joe-C.webp]]
+> ![[z_assets/images/Grandpa Joe/IMG-Grandpa Joe-D.webp]]
+> ![[z_assets/images/Grandpa Joe/IMG-Grandpa Joe-Z-Painting.webp]]
