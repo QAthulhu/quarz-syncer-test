@@ -39,8 +39,6 @@ jobs:
           python scripts/make-map-thumbs.py content
       - name: Build Quartz
         run: npx quartz build
-      - name: Build Quartz
-        run: npx quartz build
       - uses: actions/upload-pages-artifact@v4
         with:
           path: public
