@@ -27,6 +27,12 @@ jobs:
       - run: npm ci
       - name: Install Quartz plugins
         run: npx quartz plugin install
+      - name: Restore map thumbnail cache
+        uses: actions/cache@v4
+        with:
+          path: .thumb-cache
+          key: map-thumbs-${{ github.run_id }}
+          restore-keys: map-thumbs-
       - name: Make light copies of big map images
         run: |
           pip install pillow
