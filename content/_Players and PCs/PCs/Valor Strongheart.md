@@ -5,7 +5,7 @@ aliases:
   - Mayor Valor
 description: A retired adventurer and the current mayor of [[Port 7]].
 created: 2024-08-29T21:18:19.905Z
-modified: 2026-12-12T17:06:31.738Z
+modified: 2026-12-12T17:19:11.989Z
 cssclasses:
   - json5e-monster
 ---
@@ -105,7 +105,8 @@ Built [[Valor's Vault]]
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands.                                                  |
 
 
-> [!gallery|3]
+# Gallery
+> [!gallery|wiki 3]
 > ![[z_assets/images/Valor Strongheart/01 - Valor Strongheart-1.webp]]
 > ![[z_assets/images/Valor Strongheart/02 - Valor Strongheart-2.webp]]
 > ![[z_assets/images/Valor Strongheart/03 - Valor Strongheart-3.webp]]
