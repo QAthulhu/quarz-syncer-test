@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: qathulhu.github.io/quarz-syncer-test
+  baseUrl: qathulhu.github.io/the-black-lands
   ignorePatterns:
     - private
     - templates
