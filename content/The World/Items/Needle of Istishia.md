@@ -1,0 +1,28 @@
+---
+publish: true
+aliases:
+  - ""
+description: A compass made of water, enchanted by [[Istishia]] to point to what the holder wants most.
+created: 2026-12-18T21:01:38.708Z
+modified: 2026-12-18T21:01:38.712Z
+---
+
+
+> [!infobox]
+> # Needle of Istishia
+> ![[z_assets/images/Needle of Istisha-20260607140637756.webp|Needle of Istisha-20260607140637756.webp]]
+> ###### Basic Information
+> Type | Stat
+> ---|---
+> Type | Wondrous Item
+> Rarity | Legendary
+> Attunement | None
+> Value | Priceless
+> Weight | 
+> Owner | [[_Players and PCs/PCs/Remy LeBlanc.md|Remy LeBlanc]]
+> Other Names | 
+>
+
+# Overview
+
+
