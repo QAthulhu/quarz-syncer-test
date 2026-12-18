@@ -1,0 +1,59 @@
+---
+publish: true
+title: Pass Without Trace
+created: 2025-05-04
+modified: 2026-12-18T15:47:31.665Z
+---
+
+
+## Previously On
+![[TBL - S04E02 - En Garde!- 04-27-25#^summary]]
+
+## Player Characters
+| Name                                                                             | Class                                          | Race                                            | Description                                                              | Player |
+| -------------------------------------------------------------------------------- | ---------------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------ | ------ |
+| [[_Players and PCs/PCs/Duriks.md\|Duriks]]                                       | Bard                                           | Dwarf                                           | A dwarven craftsman that inspires others through song.                   | Gab    |
+| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]] | [[z_assets/CLI/classes/druid.md\|Druid]]       | Half-Elf                                        | Half-Elf druid on a search to find her destiny.                          | Mia    |
+| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                             | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]] | Centaur Sorcerer whose courage and strength is only beaten by her heart. | Thea   |
+| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                               | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | Human-[[aasimar-mpmm\|Aasimar]]                 | A prodigous wizard with limitless imagination and potential.             | Thorr  |
+| [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]                 | [[z_assets/CLI/classes/rogue.md\|Rogue]]       | Human                                           | A member of the [[Takers Guild]].                                        | Leo    |
+| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]     | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]  | Life domain cleric of [[Lliira]] struggling with matters of the heart.   | Rio    |
+| [[_Players and PCs/PCs/Ovo.md\|Ovo]]                                             | [[z_assets/CLI/classes/ranger.md\|Ranger]]     | Owlin                                           | A mystical guardian charged with protecting [[John Faruz]].              | Thorr  |
+| [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]                           | [[z_assets/CLI/classes/bard.md\|Bard]]         | [[z_assets/CLI/races/halfling.md\|Halfling]]    | A traveling bard and a gambling addict.                                  | TJ     |
+
+
+## NPCs
+| Name                                                     | Class                                                | Race                                   | Description                                            | Occupation |
+| -------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------- | ------------------------------------------------------ | ---------- |
+| [[_Players and PCs/PCs/Alistair Vael.md\|Alistair Vael]] | Barbarian                                            | Human                                  | A fallen paladin on a search for death.                | Adventurer |
+| [[_Players and PCs/PCs/Copernicus.md\|Copernicus]]       | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]] | [[z_assets/CLI/races/gnome.md\|Gnome]] | A traveling author on the search for the Purple Lights | Author     |
+| [[The World/NPCs/Marwenna.md\|Marwenna]]                 |                                                      | Celestial                              | The celestial grandmother of [[John Faruz]].           | Celestial  |
+
+
+## Locations
+| Name                                  | Description                                                    |
+| ------------------------------------- | -------------------------------------------------------------- |
+| [[The World/Regions/Cania.md\|Cania]] | The eighth layer of [[Hell]] made of ice and snow.             |
+| [[The World/Regions/Hell.md\|Hell]]   | The Nine Hells, an outer plane where devils and demons reside. |
+
+
+## Factions
+| Name | Description |
+| ---- | ----------- |
+
+
+## Summary
+[[John Faruz]] makes the difficult choice to remain in another plane alongside his grandmother [[Marwenna]], parting ways with [[The Party of Heroes]]. In his absence, [[Ovo]] reveals that he is not merely a pet owl, but a Guardian assigned to watch over [[John Faruz]]. With his ward now gone, he chooses to join the party to honor his duty. In the frozen wastes of [[Cania]], the party meets [[Copernicus]], a wandering author who offers his knowledge to help them navigate the treacherous terrain. Though separated, [[John Faruz]] provides aid from afar, using his planar connection to open a portal and allow [[The Party of Heroes]] to escape from Hell. The party awakens once again in [[The Black Lands]], returned to the world of the living. ^summary
+
+## Outline
+- [[John Faruz]] decides to stay in another plane with [[Marwenna]] while [[Alcibiades of Myr]] stays to search for [[Nanduin]]
+- [[Ovo]] reveals that he is not just a pet owl but a Guardian charged with protecting and watching over [[John Faruz]] and joins the party because of his disappearance
+- [[The Party of Heroes]] meet [[Copernicus]], a traveling author who helps guide them through [[Cania]]
+- [[Alistair Vael]] is still killing his way through [[Hell]] as penance as last seen in [[THABA - E01 - Riverbound- 03-16-25]]
+- With [[John Faruz]]'s help from the outer planes, he opens a portal for [[The Party of Heroes]] to escape back to the living world and they awaken in [[The Black Lands]]
+
+## Key Events
+- Description of any important information that the party learned.
+
+## Items Of Importance 
+- Description

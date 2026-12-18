@@ -1,0 +1,60 @@
+---
+publish: true
+title: And Really Bad Eggs
+created: 2024-09-15
+modified: 2026-12-18T15:46:57.535Z
+---
+
+
+## Previously On
+![[TBL - S03E03 - 28 Cells Later - 09-08-24#^summary]]
+
+## Player Characters
+| Name                                                                             | Class                                          | Race                                            | Description                                                                                                     | Player |
+| -------------------------------------------------------------------------------- | ---------------------------------------------- | ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ------ |
+| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]] | [[z_assets/CLI/classes/druid.md\|Druid]]       | Half-Elf                                        | Half-Elf druid on a search to find her destiny.                                                                 | Mia    |
+| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                             | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]] | Centaur Sorcerer whose courage and strength is only beaten by her heart.                                        | Thea   |
+| [[_Players and PCs/PCs/Igvar.md\|Igvar]]                                         | [[z_assets/CLI/classes/fighter.md\|Fighter]]   | [[z_assets/CLI/races/goblin-mpmm.md\|Goblin]]   | Short goblin Rune Knight                                                                                        | Toplis |
+| [[_Players and PCs/PCs/Jace of the Hidden Valley.md\|Jace of the Hidden Valley]] | Monk                                           | Half-Elf                                        | Way of Shadow monk who will protect cousin at all costs                                                         | Igi    |
+| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                               | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | Human-[[aasimar-mpmm\|Aasimar]]                 | A prodigous wizard with limitless imagination and potential.                                                    | Thorr  |
+| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]     | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]  | Life domain cleric of [[Lliira]] struggling with matters of the heart.                                          | Rio    |
+| [[_Players and PCs/PCs/Robo-Brocc.md\|Robo-Brocc]]                               | Paladin-Sorcerer                               | Construct                                       | A construct created by [[Gizmo]] and given life by [[The Party of Heroes]]. Gave his life to save [[The Made]]. | TJ     |
+
+
+## NPCs
+| Name                                       | Class | Race  | Description                              | Occupation |
+| ------------------------------------------ | ----- | ----- | ---------------------------------------- | ---------- |
+| [[The World/NPCs/Bluebeard.md\|Bluebeard]] | \-    | Human | An intellectual and philosophical pirate | Pirate     |
+
+
+## Locations
+| Name | Description |
+| ---- | ----------- |
+
+
+## Factions
+| Name | Description |
+| ---- | ----------- |
+
+
+## Summary
+[[The Party of Heroes]] wakes up on a pirate ship, having been taken by [[Bluebeard]] and his crew because of a bounty on their heads. The ship is caught in a storm and the heroes along with the crew try their best to survive. They crash on a deserted island and must work together to build shelter and gather food. That night, the pirates and the heroes bond over meals and alcohol and Bluebeard reveals that [[Daughters of Lethander|whoever set the bounty]], said that they should prioritize [[Jace of the Hidden Valley]] and [[Hana of the Hidden Valley]]. The next morning, the crew are attacked by treants in the woods and must escape on the repaired ship. As they sail away from the island, they see it rise up revealing itself to be a giant turtle. ^summary
+
+## Outline
+- Wake up on pirate ship
+- Storm comes in
+- Crash on island
+- [[Bluebeard]] must bring [[The Party of Heroes]] back alive, but if it cannot be helped, then bringing back only [[Hana of the Hidden Valley]] and [[Jace of the Hidden Valley]] would suffice.
+- Party at night, played never have I ever
+- Repair ship in the morning
+- Pirate crew goes in the forest to hunt, but some are killed by treants
+- The party tries to rescue the crew and escapes on the ship
+- The island rises and is a turtle
+
+## Key Events
+- New magical items: Boots of Elvenkind, Helm of Comprehend Languages, Bagpipes of Stealth
+- [[Brocc]] motivates [[Bluebeard]] by teaching him daily affirmations
+- [[Daughters of Lethander|Someone]] is in search of [[Hana of the Hidden Valley]] and [[Jace of the Hidden Valley]]
+
+## Items Of Importance 
+- Bagpipes of Stealth
