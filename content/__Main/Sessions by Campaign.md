@@ -1,34 +1,18 @@
 ---
 publish: true
-created: 2026-03-04T19:32:48.912Z
-modified: 2026-12-04T17:06:56.255Z
+created: 2026-12-18T16:08:14.356Z
+modified: 2026-12-18T16:08:14.357Z
 ---
 
-## It's Always Sunny in Port 7
+## Main Campaigns
 
-|Session|Title|Date|Lvl|
-|---|---|---|---|
-|1|[[_Sessions/One Shots/It's Always Sunny in Port 7/IASIP7 - S01E01 - Valor Loses Port 7 in a Bet - 06-15-25\|Valor Loses Port 7 in a Bet]]|June 15, 2025|5|
-
-## News Team Assemble
-
-|Session|Title|Date|Lvl|
-|---|---|---|---|
-|1|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|August 02, 2026|3|
-
-## Silence of the Yams
-
-|Session|Title|Date|Lvl|
-|---|---|---|---|
-|1|[[_Sessions/One Shots/Silence of the Yams/SOTY - S01E01 - Air Spud - 09-27-26\|Air Spud]]|September 27, 2026|3|
-
-## The Black Lands - S02
+### The Black Lands - S02
 
 |Session|Title|Date|Lvl|
 |---|---|---|---|
 |99|[[_Sessions/The Black Lands/Season 2/TBL - S02 - Epilogue - 08-25-24\|Epilogue]]|August 25, 2024|8|
 
-## The Black Lands - S03
+### The Black Lands - S03
 
 |Session|Title|Date|Lvl|
 |---|---|---|---|
@@ -53,7 +37,7 @@ modified: 2026-12-04T17:06:56.255Z
 |19|[[_Sessions/The Black Lands/Season 3/TBL - S03E19 - The Vote - 03-23-25\|The Vote]]|March 23, 2025|10|
 |20|[[_Sessions/The Black Lands/Season 3/TBL - S03E20 - Light and Shadows - 03-30-25\|Light and Shadows]]|March 30, 2025|10|
 
-## The Black Lands - S04
+### The Black Lands - S04
 
 |Session|Title|Date|Lvl|
 |---|---|---|---|
@@ -72,7 +56,7 @@ modified: 2026-12-04T17:06:56.255Z
 |13|[[_Sessions/The Black Lands/Season 4/TBL - S04E13 - Duncantown - Blood and Brumestone - 08-10-25\|Duncantown Blood and Brumestone]]|August 10, 2025|10|
 |14|[[_Sessions/The Black Lands/Season 4/TBL - S04E14 - The Merchant at the Crossroads - 08-17-25\|The Merchant at the Crossroads]]|August 17, 2025|10|
 
-## The Black Lands Origins
+### The Black Lands Origins
 
 |Session|Title|Date|Lvl|
 |---|---|---|---|
@@ -81,13 +65,7 @@ modified: 2026-12-04T17:06:56.255Z
 |3|[[_Sessions/Black Lands Origins/BLO - E03 - Luvie Origins - The Last Joy - 05-11-25\|Luvie Origins - The Last Joy]]|May 11, 2025|20|
 |4|[[_Sessions/Black Lands Origins/BLO - E04 - Luvie Origins - A Candle in the Rain- 06-01-25\|Luvie Origins - A Candle in the Rain]]|June 01, 2025|20|
 
-## The Game of Valrois
-
-|Session|Title|Date|Lvl|
-|---|---|---|---|
-|1|[[_Sessions/One Shots/The Game of Valrois/TGOV - E01 - Wedding Troubles - 02-22-25\|Wedding Troubles]]|February 22, 2025|3|
-
-## The Heart of Faerun
+### The Heart of Faerun
 
 |Session|Title|Date|Lvl|
 |---|---|---|---|
@@ -106,21 +84,15 @@ modified: 2026-12-04T17:06:56.255Z
 |13|[[_Sessions/The Heart of Faerun/THOF - S01E13 - AW - 09-13-26\|AW]]|September 13, 2026|10|
 |14|[[_Sessions/The Heart of Faerun/THOF - S01E14 - AW - 10-04-26\|AW]]|October 04, 2026|10|
 
-## The Iron Hunt
+## One Shots
 
-|Session|Title|Date|Lvl|
-|---|---|---|---|
-|1|[[_Sessions/One Shots/The Iron Hunt/TIH - S01E01 - aw - 10-11-26\|aw]]|October 11, 2026|5|
-
-## The Masquerade of Mysteries
-
-|Session|Title|Date|Lvl|
-|---|---|---|---|
-|1|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E01 - The Masquerade - 01-27-25\|The Masquerade]]|January 27, 2025|2|
-|2|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E02 - The Masquerade Unveiled - 02-02-25\|The Masquerade Unveiled]]|February 02, 2025||
-
-## To Hell And Back Again
-
-|Session|Title|Date|Lvl|
-|---|---|---|---|
-|1|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|March 16, 2025|10|
+|Campaign|Session|Title|Date|Lvl|
+|---|---|---|---|---|
+|The Masquerade of Mysteries|1|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E01 - The Masquerade - 01-27-25\|The Masquerade]]|January 27, 2025|2|
+|The Masquerade of Mysteries|2|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E02 - The Masquerade Unveiled - 02-02-25\|The Masquerade Unveiled]]|February 02, 2025|2|
+|The Game of Valrois|1|[[_Sessions/One Shots/The Game of Valrois/TGOV - E01 - Wedding Troubles - 02-22-25\|Wedding Troubles]]|February 22, 2025|3|
+|To Hell And Back Again|1|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|March 16, 2025|10|
+|It's Always Sunny in Port 7|1|[[_Sessions/One Shots/It's Always Sunny in Port 7/IASIP7 - S01E01 - Valor Loses Port 7 in a Bet - 06-15-25\|Valor Loses Port 7 in a Bet]]|June 15, 2025|5|
+|News Team Assemble|1|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|August 02, 2026|3|
+|Silence of the Yams|1|[[_Sessions/One Shots/Silence of the Yams/SOTY - S01E01 - Air Spud - 09-27-26\|Air Spud]]|September 27, 2026|3|
+|The Iron Hunt|1|[[_Sessions/One Shots/The Iron Hunt/TIH - S01E01 - aw - 10-11-26\|aw]]|October 11, 2026|5|
