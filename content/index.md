@@ -1,7 +1,7 @@
 ---
 publish: true
-created: 2026-06-24T17:27:43.615Z
-modified: 2026-12-12T15:43:32.520Z
+created: 2026-12-18T17:06:13.727Z
+modified: 2026-12-18T17:06:13.727Z
 ---
 
  
@@ -10,7 +10,6 @@ modified: 2026-12-12T15:43:32.520Z
 > The greater world remains undiscovered, but kingdoms have arisen in the East.
  
 # World
-[[Background]]
 - [[The Black Lands]]
 - [[Port 7]]
 - [[The Party of Heroes]]
@@ -34,25 +33,25 @@ modified: 2026-12-12T15:43:32.520Z
 |August 02, 2026|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|News Team Assemble|1|3|
  
 ## 🎲 Campaigns
-|Campaign|First Session|Latest Session|Episodes|
-|---|---|---|---|
-|The Black Lands - S02|[[_Sessions/The Black Lands/Season 2/TBL - S02 - Epilogue - 08-25-24\|Epilogue]]|[[_Sessions/The Black Lands/Season 2/TBL - S02 - Epilogue - 08-25-24\|Epilogue]]|1|
-|The Black Lands - S03|[[_Sessions/The Black Lands/Season 3/TBL - S03E01 - Highway to Hell - 08-25-24\|Highway to Hell]]|[[_Sessions/The Black Lands/Season 3/TBL - S03E20 - Light and Shadows - 03-30-25\|Light and Shadows]]|20|
-|The Black Lands - S04|[[_Sessions/The Black Lands/Season 4/TBL - S04E01 - We Meet Again - 04-20-25\|We Meet Again]]|[[_Sessions/The Black Lands/Season 4/TBL - S04E14 - The Merchant at the Crossroads - 08-17-25\|The Merchant at the Crossroads]]|14|
-|The Black Lands Origins|[[_Sessions/Black Lands Origins/BLO - E01 - Helga Origins - 04-06-25\|Helga Origins]]|[[_Sessions/Black Lands Origins/BLO - E04 - Luvie Origins - A Candle in the Rain- 06-01-25\|Luvie Origins - A Candle in the Rain]]|4|
-|The Heart of Faerun|[[_Sessions/The Heart of Faerun/THOF - S01E01 - AW - 05-17-26\|aw]]|[[_Sessions/The Heart of Faerun/THOF - S01E14 - AW - 10-04-26\|AW]]|14|
+|Campaign|Description|First Session|Latest Session|Episodes|
+|---|---|---|---|---|
+|[[_campaigns/Main Campaigns/The Black Lands Campaign\|The Black Lands - S02]]|The heroes of Port 7 try to save The Black Lands.|[[_Sessions/The Black Lands/Season 2/TBL - S02 - Epilogue - 08-25-24\|Epilogue]]|[[_Sessions/The Black Lands/Season 2/TBL - S02 - Epilogue - 08-25-24\|Epilogue]]|1|
+|[[_campaigns/Main Campaigns/The Black Lands Campaign\|The Black Lands - S03]]|The heroes of Port 7 try to save The Black Lands.|[[_Sessions/The Black Lands/Season 3/TBL - S03E01 - Highway to Hell - 08-25-24\|Highway to Hell]]|[[_Sessions/The Black Lands/Season 3/TBL - S03E20 - Light and Shadows - 03-30-25\|Light and Shadows]]|20|
+|[[_campaigns/Main Campaigns/The Black Lands Campaign\|The Black Lands - S04]]|The heroes of Port 7 try to save The Black Lands.|[[_Sessions/The Black Lands/Season 4/TBL - S04E01 - We Meet Again - 04-20-25\|We Meet Again]]|[[_Sessions/The Black Lands/Season 4/TBL - S04E14 - The Merchant at the Crossroads - 08-17-25\|The Merchant at the Crossroads]]|14|
+|[[_campaigns/Main Campaigns/The Black Lands Origins Campaign\|The Black Lands Origins]]|The origins of [[The Party of Heroes\|The Party of Heroes]].|[[_Sessions/Black Lands Origins/BLO - E01 - Helga Origins - 04-06-25\|Helga Origins]]|[[_Sessions/Black Lands Origins/BLO - E04 - Luvie Origins - A Candle in the Rain- 06-01-25\|Luvie Origins - A Candle in the Rain]]|4|
+|[[_campaigns/Main Campaigns/The Heart of Faerun Campaign\|The Heart of Faerun]]|[[Remy LeBlanc\|Remy LeBlanc]] employs [[The Tidemother's Table Crew\|The Tidemother's Table Crew]] on his quest to find the [[Heart of Faerun\|Heart of Faerun]].|[[_Sessions/The Heart of Faerun/THOF - S01E01 - AW - 05-17-26\|aw]]|[[_Sessions/The Heart of Faerun/THOF - S01E14 - AW - 10-04-26\|AW]]|14|
 
 ## 🎭 One Shots
 
-|One Shot|First Session|Latest Session|Episodes|
-|---|---|---|---|
-|It's Always Sunny in Port 7|[[_Sessions/One Shots/It's Always Sunny in Port 7/IASIP7 - S01E01 - Valor Loses Port 7 in a Bet - 06-15-25\|Valor Loses Port 7 in a Bet]]|[[_Sessions/One Shots/It's Always Sunny in Port 7/IASIP7 - S01E01 - Valor Loses Port 7 in a Bet - 06-15-25\|Valor Loses Port 7 in a Bet]]|1|
-|News Team Assemble|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|1|
-|Silence of the Yams|[[_Sessions/One Shots/Silence of the Yams/SOTY - S01E01 - Air Spud - 09-27-26\|Air Spud]]|[[_Sessions/One Shots/Silence of the Yams/SOTY - S01E01 - Air Spud - 09-27-26\|Air Spud]]|1|
-|The Game of Valrois|[[_Sessions/One Shots/The Game of Valrois/TGOV - E01 - Wedding Troubles - 02-22-25\|Wedding Troubles]]|[[_Sessions/One Shots/The Game of Valrois/TGOV - E01 - Wedding Troubles - 02-22-25\|Wedding Troubles]]|1|
-|The Iron Hunt|[[_Sessions/One Shots/The Iron Hunt/TIH - S01E01 - aw - 10-11-26\|aw]]|[[_Sessions/One Shots/The Iron Hunt/TIH - S01E01 - aw - 10-11-26\|aw]]|1|
-|The Masquerade of Mysteries|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E01 - The Masquerade - 01-27-25\|The Masquerade]]|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E02 - The Masquerade Unveiled - 02-02-25\|The Masquerade Unveiled]]|2|
-|To Hell And Back Again|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|1|
+|One Shot|Description|First Session|Latest Session|Episodes|
+|---|---|---|---|---|
+|[[_campaigns/One Shots/It's Always Sunny in Port 7 One Shot\|It's Always Sunny in Port 7]]|[[Valor Strongheart\|Valor Strongheart]] takes on his role as mayor of [[Port 7\|Port 7]].|[[_Sessions/One Shots/It's Always Sunny in Port 7/IASIP7 - S01E01 - Valor Loses Port 7 in a Bet - 06-15-25\|Valor Loses Port 7 in a Bet]]|[[_Sessions/One Shots/It's Always Sunny in Port 7/IASIP7 - S01E01 - Valor Loses Port 7 in a Bet - 06-15-25\|Valor Loses Port 7 in a Bet]]|1|
+|[[_campaigns/One Shots/News Team Assemble One Shot\|News Team Assemble]]|The [[BBC\|BBC]] assembles its news team under [[Fenny Fae\|Fenny Fae]].|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|1|
+|[[_campaigns/One Shots/Silence of the Yams One Shot\|Silence of the Yams]]|A group of potato farmers try to go about their day.|[[_Sessions/One Shots/Silence of the Yams/SOTY - S01E01 - Air Spud - 09-27-26\|Air Spud]]|[[_Sessions/One Shots/Silence of the Yams/SOTY - S01E01 - Air Spud - 09-27-26\|Air Spud]]|1|
+|[[_campaigns/One Shots/The Game of Valrois One Shot\|The Game of Valrois]]|A wedding in [[Valrois\|Valrois]] is interrupted by political intrigue.|[[_Sessions/One Shots/The Game of Valrois/TGOV - E01 - Wedding Troubles - 02-22-25\|Wedding Troubles]]|[[_Sessions/One Shots/The Game of Valrois/TGOV - E01 - Wedding Troubles - 02-22-25\|Wedding Troubles]]|1|
+|[[_campaigns/One Shots/The Iron Hunt One Shot\|The Iron Hunt]]|[[Helga Rykov\|Helga Rykov]] of the [[Ironhoof\|Ironhoof]] and her bodyguards investigate attacks by creatures of the [[Feywild\|Feywild]]s on nearby villages.|[[_Sessions/One Shots/The Iron Hunt/TIH - S01E01 - aw - 10-11-26\|aw]]|[[_Sessions/One Shots/The Iron Hunt/TIH - S01E01 - aw - 10-11-26\|aw]]|1|
+|[[_campaigns/One Shots/The Masquerade of Mysteries One Shot\|The Masquerade of Mysteries]]|Lucky citizens of [[Enchanted Kingdom\|Enchanted Kingdom]] recieve an invitation the eccentric king's Masquerade.|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E01 - The Masquerade - 01-27-25\|The Masquerade]]|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E02 - The Masquerade Unveiled - 02-02-25\|The Masquerade Unveiled]]|2|
+|[[_campaigns/One Shots/To Hell And Back Again One Shot\|To Hell And Back Again]]|[[Gizmo Rockstein\|Gizmo Rockstein]] hires adventurers to dive into [[Hell\|Hell]] in search of what he has lost.|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|1|
 
 _Session lists last updated December 19, 2026_
  

@@ -7,8 +7,8 @@ aliases:
   - Saint Joseph
 description: |
   A cunning con-artist that will stop at nothing to raise his own status.
-created: 2025-01-27T16:49:27.240Z
-modified: 2026-12-12T17:53:12.858Z
+created: 2026-12-18T17:10:23.934Z
+modified: 2026-12-18T17:10:23.934Z
 ---
 
 > [!infobox]
@@ -23,7 +23,7 @@ modified: 2026-12-12T17:53:12.858Z
 > ### 🧍 Basic Information
 > | Field | Detail |
 > |:------|:--------|
-> | Race | Human |
+> | Race | [[z_assets/CLI/races/human.md\|Human]] |
 > | Gender | Male |
 > | Age | Unknown |
 > | Height | 5'9 |

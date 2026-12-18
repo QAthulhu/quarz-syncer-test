@@ -10,13 +10,13 @@ modified: 2026-12-18T15:46:56.870Z
 The party answers a job call from [[Agahnim]] seeking worthy adventurers willing to venture into [[Hell]] for a reward.
 
 ## Player Characters
-| Name                                                                   | Class     | Race     | Description                                                      | Player |
-| ---------------------------------------------------------------------- | --------- | -------- | ---------------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Alistair Vael.md\|Alistair Vael]]               | Barbarian | Human    | A fallen paladin on a search for death.                          | Toplis |
-| [[_Players and PCs/PCs/Exorian.md\|Exorian]]                           | Accursed  | Leonin   | A leonin cursed with eternal fire.                               | Pando  |
-| [[_Players and PCs/PCs/Jamila.md\|Jamila]]                             | Barbarian | Half-Orc | A barbarian priest spreading the word of [[Jesu]].               | TJ     |
-| [[_Players and PCs/PCs/Nakia.md\|Nakia]]                               | Barbarian | Orc      | A barbarian priest spreading the word of [[Jesu]].               | Thea   |
-| [[_Players and PCs/PCs/Selendis Dawnwhisper.md\|Selendis Dawnwhisper]] | Ranger    | Eladrin  | An eladrin ranger on a search for a cure for a child's sickness. | Thorr  |
+| Name                                                                   | Class                                            | Race                                            | Description                                                      | Player |
+| ---------------------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------- | ---------------------------------------------------------------- | ------ |
+| [[_Players and PCs/PCs/Alistair Vael.md\|Alistair Vael]]               | [[z_assets/CLI/classes/barbarian.md\|Barbarian]] | [[z_assets/CLI/races/human.md\|Human]]          | A fallen paladin on a search for death.                          | Toplis |
+| [[_Players and PCs/PCs/Exorian.md\|Exorian]]                           | Accursed                                         | Leonin                                          | A leonin cursed with eternal fire.                               | Pando  |
+| [[_Players and PCs/PCs/Jamila.md\|Jamila]]                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]] | [[z_assets/CLI/races/half-orc.md\|Half-Orc]]    | A barbarian priest spreading the word of [[Jesu]].               | TJ     |
+| [[_Players and PCs/PCs/Nakia.md\|Nakia]]                               | [[z_assets/CLI/classes/barbarian.md\|Barbarian]] | [[z_assets/CLI/races/orc-mpmm.md\|Orc]]         | A barbarian priest spreading the word of [[Jesu]].               | Thea   |
+| [[_Players and PCs/PCs/Selendis Dawnwhisper.md\|Selendis Dawnwhisper]] | [[z_assets/CLI/classes/ranger.md\|Ranger]]       | [[z_assets/CLI/races/eladrin-mpmm.md\|Eladrin]] | An eladrin ranger on a search for a cure for a child's sickness. | Thorr  |
 
 
 ## NPCs

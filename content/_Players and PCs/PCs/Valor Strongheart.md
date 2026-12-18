@@ -4,8 +4,8 @@ aliases:
   - Blake Blackblade
   - Mayor Valor
 description: A retired adventurer and the current mayor of [[Port 7]].
-created: 2024-08-29T21:18:19.905Z
-modified: 2026-12-12T17:53:31.240Z
+created: 2026-12-18T17:10:25.757Z
+modified: 2026-12-18T17:10:25.758Z
 cssclasses:
   - json5e-monster
 ---
@@ -21,7 +21,7 @@ cssclasses:
 > ### 🧍 Basic Information
 > | Field | Detail |
 > |:------|:--------|
-> | Race | Human |
+> | Race | [[z_assets/CLI/races/human.md\|Human]] |
 > | Gender | Male |
 > | Age | 32 |
 > | Height | 6'2" |

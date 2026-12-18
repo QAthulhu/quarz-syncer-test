@@ -10,11 +10,11 @@ modified: 2026-12-18T15:46:56.474Z
 
 
 ## Player Characters
-| Name                                                 | Class                                    | Race    | Description                                                                           | Player |
-| ---------------------------------------------------- | ---------------------------------------- | ------- | ------------------------------------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Grandpa Joe.md\|Grandpa Joe]] | [[z_assets/CLI/classes/rogue.md\|Rogue]] | Human   | A cunning con-artist that will stop at nothing to raise his own status.
+| Name                                                 | Class                                      | Race                                            | Description                                                                           | Player |
+| ---------------------------------------------------- | ------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------------------------- | ------ |
+| [[_Players and PCs/PCs/Grandpa Joe.md\|Grandpa Joe]] | [[z_assets/CLI/classes/rogue.md\|Rogue]]   | [[z_assets/CLI/races/human.md\|Human]]          | A cunning con-artist that will stop at nothing to raise his own status.
               | Toplis |
-| [[_Players and PCs/PCs/Omisha.md\|Omisha]]           | Cleric                                   | Aasimar | A cleric who must learn to control the power bestowed upon her by her divine lineage. | DQ     |
+| [[_Players and PCs/PCs/Omisha.md\|Omisha]]           | [[z_assets/CLI/classes/cleric.md\|Cleric]] | [[z_assets/CLI/races/aasimar-mpmm.md\|Aasimar]] | A cleric who must learn to control the power bestowed upon her by her divine lineage. | DQ     |
 
 
 ## NPCs

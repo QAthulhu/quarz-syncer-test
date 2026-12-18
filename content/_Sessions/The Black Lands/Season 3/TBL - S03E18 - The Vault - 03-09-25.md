@@ -10,24 +10,24 @@ modified: 2026-12-18T15:47:30.915Z
 ![[TBL - S03E17 - Eternal Night - 03-02-25#^summary]]
 
 ## Player Characters
-| Name                                                             | Class                                          | Race                                            | Description                                                                     | Player |
-| ---------------------------------------------------------------- | ---------------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]] | Warlock                                        | Changeling                                      | A changeling warlock on the hunt for [[The Lucky Sindicate]]                    | Jib    |
-| [[_Players and PCs/PCs/Bartholomeus.md\|Bartholomeus]]           | Wizard                                         | Unknown                                         | A strange foreign wizard in thick robes that can control the forces of gravity. | Igi    |
-| [[_Players and PCs/PCs/Cad Cloudpaw.md\|Cad Cloudpaw]]           | Ranger                                         | Harengon                                        | A ranger from the party of heroes that can travel through planes.               | Pando  |
-| [[_Players and PCs/PCs/Duriks.md\|Duriks]]                       | Bard                                           | Dwarf                                           | A dwarven craftsman that inspires others through song.                          | Gab    |
-| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]             | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]] | Centaur Sorcerer whose courage and strength is only beaten by her heart.        | Thea   |
-| [[_Players and PCs/PCs/Igvar.md\|Igvar]]                         | [[z_assets/CLI/classes/fighter.md\|Fighter]]   | [[z_assets/CLI/races/goblin-mpmm.md\|Goblin]]   | Short goblin Rune Knight                                                        | Toplis |
-| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]               | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | Human-[[aasimar-mpmm\|Aasimar]]                 | A prodigous wizard with limitless imagination and potential.                    | Thorr  |
-| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]             | [[z_assets/CLI/classes/cleric.md\|Cleric]]     | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]  | Life domain cleric of [[Lliira]] struggling with matters of the heart.          | Rio    |
-| [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]           | [[z_assets/CLI/classes/bard.md\|Bard]]         | [[z_assets/CLI/races/halfling.md\|Halfling]]    | A traveling bard and a gambling addict.                                         | TJ     |
+| Name                                                             | Class                                          | Race                                                  | Description                                                                     | Player |
+| ---------------------------------------------------------------- | ---------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------- | ------ |
+| [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]] | [[z_assets/CLI/classes/warlock.md\|Warlock]]   | [[z_assets/CLI/races/changeling-mpmm.md\|Changeling]] | A changeling warlock on the hunt for [[The Lucky Sindicate]]                    | Jib    |
+| [[_Players and PCs/PCs/Bartholomeus.md\|Bartholomeus]]           | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | Unknown                                               | A strange foreign wizard in thick robes that can control the forces of gravity. | Igi    |
+| [[_Players and PCs/PCs/Cad Cloudpaw.md\|Cad Cloudpaw]]           | [[z_assets/CLI/classes/ranger.md\|Ranger]]     | [[z_assets/CLI/races/harengon-mpmm.md\|Harengon]]     | A ranger from the party of heroes that can travel through planes.               | Pando  |
+| [[_Players and PCs/PCs/Duriks.md\|Duriks]]                       | [[z_assets/CLI/classes/bard.md\|Bard]]         | [[z_assets/CLI/races/dwarf.md\|Dwarf]]                | A dwarven craftsman that inspires others through song.                          | Gab    |
+| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]             | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]       | Centaur Sorcerer whose courage and strength is only beaten by her heart.        | Thea   |
+| [[_Players and PCs/PCs/Igvar.md\|Igvar]]                         | [[z_assets/CLI/classes/fighter.md\|Fighter]]   | [[z_assets/CLI/races/goblin-mpmm.md\|Goblin]]         | Short goblin Rune Knight                                                        | Toplis |
+| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]               | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | [[human\|Human]]-[[aasimar-mpmm\|Aasimar]]            | A prodigous wizard with limitless imagination and potential.                    | Thorr  |
+| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]             | [[z_assets/CLI/classes/cleric.md\|Cleric]]     | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]        | Life domain cleric of [[Lliira]] struggling with matters of the heart.          | Rio    |
+| [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]           | [[z_assets/CLI/classes/bard.md\|Bard]]         | [[z_assets/CLI/races/halfling.md\|Halfling]]          | A traveling bard and a gambling addict.                                         | TJ     |
 
 
 ## NPCs
-| Name                                                             | Class                                    | Race       | Description                                                                   | Occupation |
-| ---------------------------------------------------------------- | ---------------------------------------- | ---------- | ----------------------------------------------------------------------------- | ---------- |
-| [[The World/NPCs/Fafnir.md\|Fafnir]]                             | \-                                       | Red Dragon | An ancient red dragon that has made his hoard in the [[House Venture Vault]]. | Red Dragon |
-| [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]] | [[z_assets/CLI/classes/rogue.md\|Rogue]] | Human      | A member of the [[Takers Guild]].                                             | Thief      |
+| Name                                                             | Class                                    | Race                                   | Description                                                                   | Occupation |
+| ---------------------------------------------------------------- | ---------------------------------------- | -------------------------------------- | ----------------------------------------------------------------------------- | ---------- |
+| [[The World/NPCs/Fafnir.md\|Fafnir]]                             | \-                                       | Red Dragon                             | An ancient red dragon that has made his hoard in the [[House Venture Vault]]. | Red Dragon |
+| [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]] | [[z_assets/CLI/classes/rogue.md\|Rogue]] | [[z_assets/CLI/races/human.md\|Human]] | A member of the [[Takers Guild]].                                             | Thief      |
 
 
 ## Locations

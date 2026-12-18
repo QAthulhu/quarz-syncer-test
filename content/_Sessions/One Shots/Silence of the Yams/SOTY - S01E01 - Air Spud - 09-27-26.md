@@ -16,7 +16,7 @@ modified: 2026-12-18T15:46:56.217Z
 | Name                                                             | Class                                            | Race                                            | Description                                                        | Occupation |
 | ---------------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------ | ---------- |
 | [[The World/NPCs/Rusko Skorinov.md\|Rusko Skorinov]]             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]] | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]] | A veteran warrior of the [[Windhoof]] residing in [[Little Mash]]. | Warrior    |
-| [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]] | [[z_assets/CLI/classes/fighter.md\|Fighter]]     | Human                                           | A retired adventurer and the current mayor of [[Port 7]].          | Mayor      |
+| [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]] | [[z_assets/CLI/classes/fighter.md\|Fighter]]     | [[z_assets/CLI/races/human.md\|Human]]          | A retired adventurer and the current mayor of [[Port 7]].          | Mayor      |
 
 
 ## Locations

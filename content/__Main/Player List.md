@@ -9,54 +9,54 @@ modified: 2026-12-04T17:06:45.664Z
 
 | Character                                                                                            | Player | Race                                                       | Class                                                      | Subclass                                                                                                 | Level | Location                                                  | Status |
 | ---------------------------------------------------------------------------------------------------- | ------ | ---------------------------------------------------------- | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----- | --------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]]                                     | Jib    | Changeling                                                 | Warlock                                                    | \-                                                                                                       | 9     | [[The World/Settlements/Bridgertown.md\|Bridgertown]]     | \-     |
-| [[_Players and PCs/PCs/Alistair Vael.md\|Alistair Vael]]                                             | Toplis | Human                                                      | Barbarian                                                  | Path of the Zealot                                                                                       | 10    | [[The World/Regions/Pazunia.md\|Pazunia]]                 | \-     |
-| [[_Players and PCs/PCs/Alyx Featherpaw.md\|Alyx Featherpaw]]                                         | Mia    | [[z_assets/CLI/races/tabaxi-mpmm.md\|Tabaxi]]              | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | [[z_assets/CLI/classes/rogue-swashbuckler-xge.md\|Swashbuckler]]                                         | 6     | [[The World/Settlements/Port Meridian.md\|Port Meridian]] | \-     |
+| [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]]                                     | Jib    | [[z_assets/CLI/races/changeling-mpmm.md\|Changeling]]      | [[z_assets/CLI/classes/warlock.md\|Warlock]]               | \-                                                                                                       | 9     | [[The World/Settlements/Bridgertown.md\|Bridgertown]]     | \-     |
+| [[_Players and PCs/PCs/Alistair Vael.md\|Alistair Vael]]                                             | Toplis | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | [[z_assets/CLI/classes/barbarian-path-of-the-zealot-xge.md\|Path of the Zealot]]                         | 10    | [[The World/Regions/Pazunia.md\|Pazunia]]                 | \-     |
+| [[_Players and PCs/PCs/Alyx Featherpaw.md\|Alyx Featherpaw]]                                         | Mia    | [[z_assets/CLI/races/tabaxi-mpmm.md\|Tabaxi]]              | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | [[z_assets/CLI/classes/rogue-swashbuckler-xge.md\|Swashbuckler]]                                         | 6     | [[The World/Settlements/Port Meridian.md\|Port Meridian]] | Alive  |
 | [[_Players and PCs/PCs/Ariqun.md\|Ariqun]]                                                           | Jham   | [[z_assets/CLI/races/tiefling.md\|Tiefling]]               | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]]       | [[z_assets/CLI/classes/artificer-artillerist-tce.md\|Artillerist]]                                       | 12    | [[The World/Vehicles/The Gizmo.md\|The Gizmo]]            | Alive  |
 | [[_Players and PCs/PCs/Ashtaron Vire.md\|Ashtaron Vire]]                                             | Thorr  | [[z_assets/CLI/races/tiefling.md\|Tiefling]]               | Sorcadin                                                   |                                                                                                          | 20    | [[The World/Regions/Hell.md\|Hell]]                       | Alive  |
-| [[_Players and PCs/PCs/Barney Soggybottom.md\|Barney Soggybottom]]                                   | Mia    | Human                                                      | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | [[z_assets/CLI/classes/ranger-swarmkeeper-tce.md\|Swarmkeeper]]                                          | 5     | [[The World/Settlements/Port 7.md\|Port 7]]               | Alive  |
-| [[_Players and PCs/PCs/Bartholomeus.md\|Bartholomeus]]                                               | Igi    | Unknown                                                    | Wizard                                                     | Graviturgy                                                                                               | 9     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
-| [[_Players and PCs/PCs/Brocc.md\|Brocc]]                                                             | TJ     | Gnome                                                      | Barbarian                                                  | \-                                                                                                       | 8     | Unknown                                                   | \-     |
-| [[_Players and PCs/PCs/Cad Cloudpaw.md\|Cad Cloudpaw]]                                               | Pando  | Harengon                                                   | Ranger                                                     | Horizon Walker                                                                                           | 8     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
+| [[_Players and PCs/PCs/Barney Soggybottom.md\|Barney Soggybottom]]                                   | Mia    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | [[z_assets/CLI/classes/ranger-swarmkeeper-tce.md\|Swarmkeeper]]                                          | 5     | [[The World/Settlements/Port 7.md\|Port 7]]               | Alive  |
+| [[_Players and PCs/PCs/Bartholomeus.md\|Bartholomeus]]                                               | Igi    | Unknown                                                    | [[z_assets/CLI/classes/wizard.md\|Wizard]]                 | Graviturgy                                                                                               | 9     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
+| [[_Players and PCs/PCs/Brocc.md\|Brocc]]                                                             | TJ     | [[z_assets/CLI/races/gnome.md\|Gnome]]                     | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | \-                                                                                                       | 8     | Unknown                                                   | \-     |
+| [[_Players and PCs/PCs/Cad Cloudpaw.md\|Cad Cloudpaw]]                                               | Pando  | [[z_assets/CLI/races/harengon-mpmm.md\|Harengon]]          | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | [[z_assets/CLI/classes/ranger-horizon-walker-xge.md\|Horizon Walker]]                                    | 8     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
 | [[_Players and PCs/PCs/Copernicus.md\|Copernicus]]                                                   | Igi    | [[z_assets/CLI/races/gnome.md\|Gnome]]                     | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]]       | [[z_assets/CLI/classes/artificer-armorer-tce.md\|Armorer]]                                               | 11    | [[The World/Settlements/Port 7.md\|Port 7]]               | Alive  |
 | [[_Players and PCs/PCs/Dakresh.md\|Dakresh]]                                                         | Pando  | [[z_assets/CLI/races/hobgoblin-mpmm.md\|Hobgoblin]]        | [[z_assets/CLI/classes/warlock.md\|Warlock]]               | [[z_assets/CLI/classes/warlock-the-fathomless-tce.md\|The Fathomless]]                                   | 6     | [[The World/Settlements/Port Meridian.md\|Port Meridian]] | Alive  |
-| [[_Players and PCs/PCs/Delilah Honeybunch.md\|Delilah Honeybunch]]                                   | Rio    | Pixie                                                      | Artificer                                                  | None                                                                                                     | 2     | [[The World/POI/Velmont Keep.md\|Velmont Keep]]           | \-     |
+| [[_Players and PCs/PCs/Delilah Honeybunch.md\|Delilah Honeybunch]]                                   | Rio    | Pixie                                                      | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]]       | \-                                                                                                       | 2     | [[The World/POI/Velmont Keep.md\|Velmont Keep]]           | \-     |
 | [[_Players and PCs/PCs/Dirge.md\|Dirge]]                                                             | Leo    | [[z_assets/CLI/races/tiefling.md\|Tiefling]]               | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | [[z_assets/CLI/classes/barbarian-path-of-the-zealot-xge.md\|Path of the Zealot]]                         | 20    | [[The World/Regions/Hell.md\|Hell]]                       | Alive  |
-| [[_Players and PCs/PCs/Duriks.md\|Duriks]]                                                           | Gab    | Dwarf                                                      | Bard                                                       | None                                                                                                     | 2     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
+| [[_Players and PCs/PCs/Duriks.md\|Duriks]]                                                           | Gab    | [[z_assets/CLI/races/dwarf.md\|Dwarf]]                     | [[z_assets/CLI/classes/bard.md\|Bard]]                     | \-                                                                                                       | 2     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
 | [[_Players and PCs/PCs/Exorian.md\|Exorian]]                                                         | Pando  | Leonin                                                     | Accursed                                                   | \-                                                                                                       | 10    | [[The World/Regions/Pazunia.md\|Pazunia]]                 | \-     |
 | [[_Players and PCs/PCs/Franklyn Woo.md\|Franklyn Woo]]                                               | Igi    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | [[z_assets/CLI/classes/ranger-swarmkeeper-tce.md\|Swarmkeeper]]                                          | 7     | [[The World/Settlements/Port 7.md\|Port 7]]               | Alive  |
-| [[_Players and PCs/PCs/Grandpa Joe.md\|Grandpa Joe]]                                                 | Toplis | Human                                                      | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | [[z_assets/CLI/classes/rogue-mastermind-xge.md\|Mastermind]]                                             | 6     | [[Waterdeep\|Waterdeep]]                                  | Alive  |
-| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]]                     | Mia    | Half-Elf                                                   | [[z_assets/CLI/classes/druid.md\|Druid]]                   | [[z_assets/CLI/classes/druid-circle-of-the-moon.md\|Circle of the Moon]]                                 | 9     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
+| [[_Players and PCs/PCs/Grandpa Joe.md\|Grandpa Joe]]                                                 | Toplis | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | [[z_assets/CLI/classes/rogue-mastermind-xge.md\|Mastermind]]                                             | 6     | [[Waterdeep\|Waterdeep]]                                  | Alive  |
+| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]]                     | Mia    | [[z_assets/CLI/races/half-elf.md\|Half-Elf]]               | [[z_assets/CLI/classes/druid.md\|Druid]]                   | [[z_assets/CLI/classes/druid-circle-of-the-moon.md\|Circle of the Moon]]                                 | 9     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
 | [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                                                 | Thea   | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]            | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]]             | [[z_assets/CLI/classes/sorcerer-wild-magic.md\|Wild Magic]]                                              | 9     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
-| [[_Players and PCs/PCs/Hjalmar Tordorroch.md\|Hjalmar Tordorroch]]                                   | Leo    | Human                                                      | Bard                                                       | College of Creation                                                                                      | 5     | [[The World/Settlements/Port 7.md\|Port 7]]               | Alive  |
+| [[_Players and PCs/PCs/Hjalmar Tordorroch.md\|Hjalmar Tordorroch]]                                   | Leo    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/bard.md\|Bard]]                     | [[z_assets/CLI/classes/bard-college-of-creation-tce.md\|College of Creation]]                            | 5     | [[The World/Settlements/Port 7.md\|Port 7]]               | Alive  |
 | [[_Players and PCs/PCs/Igvar.md\|Igvar]]                                                             | Toplis | [[z_assets/CLI/races/goblin-mpmm.md\|Goblin]]              | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | [[z_assets/CLI/classes/fighter-rune-knight-tce.md\|Rune Knight]]                                         | 10    | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
-| [[_Players and PCs/PCs/Jace of the Hidden Valley.md\|Jace of the Hidden Valley]]                     | Igi    | Half-Elf                                                   | Monk                                                       | Way of Shadow                                                                                            | 9     | [[The World/Settlements/Port 8.md\|Port 8]]               | \-     |
-| [[_Players and PCs/PCs/Jack Cole.md\|Jack Cole]]                                                     | Pao    | Human                                                      | Sorcerer                                                   | None                                                                                                     | 3     | [[The World/POI/Velmont Keep.md\|Velmont Keep]]           | \-     |
-| [[_Players and PCs/PCs/Jamila.md\|Jamila]]                                                           | TJ     | Half-Orc                                                   | Barbarian                                                  | \-                                                                                                       | 10    | [[The World/Regions/Pazunia.md\|Pazunia]]                 | \-     |
-| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                                                   | Thorr  | Human-[[aasimar-mpmm\|Aasimar]]                            | [[z_assets/CLI/classes/wizard.md\|Wizard]]                 | [[z_assets/CLI/classes/wizard-school-of-divination.md\|School of Divination]]                            | 9     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
+| [[_Players and PCs/PCs/Jace of the Hidden Valley.md\|Jace of the Hidden Valley]]                     | Igi    | [[z_assets/CLI/races/half-elf.md\|Half-Elf]]               | [[z_assets/CLI/classes/monk.md\|Monk]]                     | [[z_assets/CLI/classes/monk-way-of-shadow.md\|Way of Shadow]]                                            | 9     | [[The World/Settlements/Port 8.md\|Port 8]]               | \-     |
+| [[_Players and PCs/PCs/Jack Cole.md\|Jack Cole]]                                                     | Pao    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]]             | \-                                                                                                       | 3     | [[The World/POI/Velmont Keep.md\|Velmont Keep]]           | \-     |
+| [[_Players and PCs/PCs/Jamila.md\|Jamila]]                                                           | TJ     | [[z_assets/CLI/races/half-orc.md\|Half-Orc]]               | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | \-                                                                                                       | 10    | [[The World/Regions/Pazunia.md\|Pazunia]]                 | \-     |
+| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                                                   | Thorr  | [[human\|Human]]-[[aasimar-mpmm\|Aasimar]]                 | [[z_assets/CLI/classes/wizard.md\|Wizard]]                 | [[z_assets/CLI/classes/wizard-school-of-divination.md\|School of Divination]]                            | 9     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
 | [[_Players and PCs/PCs/Kale.md\|Kale]]                                                               | Jet    | [[z_assets/CLI/races/tiefling.md\|Tiefling]]               | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | [[z_assets/CLI/classes/fighter-samurai-xge.md\|Samurai]]                                                 | 20    | [[The World/Regions/Hell.md\|Hell]]                       | Alive  |
-| [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]                                     | Leo    | Human                                                      | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | [[z_assets/CLI/classes/rogue-arcane-trickster.md\|Arcane Trickster]]                                     | 10    | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
+| [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]                                     | Leo    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | [[z_assets/CLI/classes/rogue-arcane-trickster.md\|Arcane Trickster]]                                     | 10    | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
 | [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                                                 | Rio    | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]             | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-life-domain.md\|Life Domain]]                                              | 10    | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
 | [[_Players and PCs/PCs/Lilix Malorum.md\|Lilix Malorum]]                                             | Thea   | [[z_assets/CLI/races/tiefling.md\|Tiefling]]               | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-grave-domain-xge.md\|Grave Domain]]                                        | 20    | [[The World/Regions/Hell.md\|Hell]]                       | Alive  |
 | [[_Players and PCs/PCs/Manny the Manotaur.md\|Manny the Manotaur]]                                   | Toplis | [[centaur-mpmm\|Centaur]]-[[minotaur-mpmm\|Minotaur]]      | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | [[z_assets/CLI/classes/barbarian-path-of-the-totem-warrior.md\|Path of the Totem Warrior]]               | 6     | [[The World/Settlements/Port Meridian.md\|Port Meridian]] | Alive  |
 | [[_Players and PCs/PCs/Maya intra Meti.md\|Maya intra Meti]]                                         | Leo    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/wizard.md\|Wizard]]                 | [[z_assets/CLI/classes/wizard-order-of-scribes-tce.md\|Order of Scribes]]                                | 6     | [[The World/Settlements/Port Meridian.md\|Port Meridian]] | Alive  |
-| [[_Players and PCs/PCs/Nakia.md\|Nakia]]                                                             | Thea   | Orc                                                        | Barbarian                                                  | \-                                                                                                       | 10    | [[The World/Regions/Pazunia.md\|Pazunia]]                 | \-     |
+| [[_Players and PCs/PCs/Nakia.md\|Nakia]]                                                             | Thea   | [[z_assets/CLI/races/orc-mpmm.md\|Orc]]                    | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | \-                                                                                                       | 10    | [[The World/Regions/Pazunia.md\|Pazunia]]                 | \-     |
 | [[_Players and PCs/PCs/Nanduin.md\|Nanduin]]                                                         | Jib    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]]             | [[z_assets/CLI/classes/sorcerer-shadow-magic-xge.md\|Shadow Magic]]                                      | 8     | [[The World/Settlements/St. Joss.md\|St. Joss]]           | Alive  |
-| [[_Players and PCs/PCs/Omisha.md\|Omisha]]                                                           | DQ     | Aasimar                                                    | Cleric                                                     | Grave Domain                                                                                             | 9     | [[The World/Settlements/Port 8.md\|Port 8]]               | \-     |
+| [[_Players and PCs/PCs/Omisha.md\|Omisha]]                                                           | DQ     | [[z_assets/CLI/races/aasimar-mpmm.md\|Aasimar]]            | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-grave-domain-xge.md\|Grave Domain]]                                        | 9     | [[The World/Settlements/Port 8.md\|Port 8]]               | \-     |
 | [[_Players and PCs/PCs/Ovo.md\|Ovo]]                                                                 | Thorr  | Owlin                                                      | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | [[z_assets/CLI/classes/ranger-fey-wanderer-tce.md\|Fey Wanderer]]                                        | 10    | [[The World/Settlements/Port 7.md\|Port 7]]               | Alive  |
 | [[_Players and PCs/PCs/Petal Bramblefoot.md\|Petal Bramblefoot]]                                     | Thea   | [[z_assets/CLI/races/halfling-stout.md\|Halfling (Stout)]] | [[fighter\|Fighter]]/[[z_assets/CLI/classes/druid\|Druid]] | [[fighter-battle-master\|Battle Master]]/[[druid-circle-of-spores-tce\|Circle of Spores]]                | 6     | [[The World/Settlements/Port Meridian.md\|Port Meridian]] | Alive  |
-| [[_Players and PCs/PCs/Professor Ebon Shwa.md\|Professor Ebon Shwa]]                                 | Pando  | Halfling                                                   | Scholar                                                    | None                                                                                                     | 3     | [[The World/POI/Velmont Keep.md\|Velmont Keep]]           | \-     |
+| [[_Players and PCs/PCs/Professor Ebon Shwa.md\|Professor Ebon Shwa]]                                 | Pando  | [[z_assets/CLI/races/halfling.md\|Halfling]]               | Scholar                                                    | \-                                                                                                       | 3     | [[The World/POI/Velmont Keep.md\|Velmont Keep]]           | \-     |
 | [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]                                               | TJ     | [[z_assets/CLI/races/halfling.md\|Halfling]]               | [[z_assets/CLI/classes/bard.md\|Bard]]                     | [[z_assets/CLI/classes/bard-college-of-eloquence-tce.md\|College of Eloquence]]                          | 9     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
-| [[_Players and PCs/PCs/Robo-Brocc.md\|Robo-Brocc]]                                                   | TJ     | Construct                                                  | Paladin-Sorcerer                                           | \-                                                                                                       | 9     | [[The World/POI/The All-Mind.md\|The All-Mind]]           | \-     |
-| [[_Players and PCs/PCs/Rook Sandstone.md\|Rook Sandstone]]                                           | Igi    | Earth Genasi                                               | Paladin                                                    | \-                                                                                                       | 8     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
-| [[_Players and PCs/PCs/Selendis Dawnwhisper.md\|Selendis Dawnwhisper]]                               | Thorr  | Eladrin                                                    | Ranger                                                     | \-                                                                                                       | 10    | [[The World/Regions/Pazunia.md\|Pazunia]]                 | \-     |
+| [[_Players and PCs/PCs/Robo-Brocc.md\|Robo-Brocc]]                                                   | TJ     | Construct                                                  | [[paladin\|Paladin]]-[[sorcerer\|Sorcerer]]                | \-                                                                                                       | 9     | [[The World/POI/The All-Mind.md\|The All-Mind]]           | \-     |
+| [[_Players and PCs/PCs/Rook Sandstone.md\|Rook Sandstone]]                                           | Igi    | [[z_assets/CLI/races/genasi-earth-mpmm.md\|Earth Genasi]]  | [[z_assets/CLI/classes/paladin.md\|Paladin]]               | \-                                                                                                       | 8     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
+| [[_Players and PCs/PCs/Selendis Dawnwhisper.md\|Selendis Dawnwhisper]]                               | Thorr  | [[z_assets/CLI/races/eladrin-mpmm.md\|Eladrin]]            | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | \-                                                                                                       | 10    | [[The World/Regions/Pazunia.md\|Pazunia]]                 | \-     |
 | [[_Players and PCs/PCs/Sergey Rykov.md\|Sergey Rykov]]                                               | Jham   | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]            | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | [[z_assets/CLI/classes/barbarian-path-of-the-ancestral-guardian-xge.md\|Path of the Ancestral Guardian]] | 5     | [[The World/Settlements/Rykov Hold.md\|Rykov Hold]]       | Alive  |
-| [[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain.md\|Seven Solemn Sun Fells The Mountain]] | Leo    | Dragonborn                                                 | Cleric                                                     | \-                                                                                                       | 8     | [[The World/POI/Seven's Grave.md\|Seven's Grave]]         | \-     |
+| [[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain.md\|Seven Solemn Sun Fells The Mountain]] | Leo    | [[z_assets/CLI/races/dragonborn.md\|Dragonborn]]           | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | \-                                                                                                       | 8     | [[The World/POI/Seven's Grave.md\|Seven's Grave]]         | \-     |
 | [[_Players and PCs/PCs/Stanislav Rykov.md\|Stanislav Rykov]]                                         | Thorr  | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]            | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | [[z_assets/CLI/classes/barbarian-path-of-the-ancestral-guardian-xge.md\|Path of the Ancestral Guardian]] | 5     | [[The World/Settlements/Rykov Hold.md\|Rykov Hold]]       | Alive  |
 | [[_Players and PCs/PCs/Tatiana Rykov.md\|Tatiana Rykov]]                                             | Mia    | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]            | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | [[z_assets/CLI/classes/barbarian-path-of-the-berserker.md\|Path of the Berserker]]                       |       | [[The World/Settlements/Rykov Hold.md\|Rykov Hold]]       | Alive  |
 | [[_Players and PCs/PCs/Thawne.md\|Thawne]]                                                           | Pando  | [[z_assets/CLI/races/tiefling.md\|Tiefling]]               | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | Echo Knight                                                                                              | 20    | [[The World/Regions/Hell.md\|Hell]]                       | Alive  |
-| [[_Players and PCs/PCs/Trunko.md\|Trunko]]                                                           | Thorr  | Loxodon                                                    | Monk                                                       | None                                                                                                     | 2     | [[The World/POI/Velmont Keep.md\|Velmont Keep]]           | \-     |
-| [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]]                                     | Toplis | Human                                                      | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | [[z_assets/CLI/classes/fighter-cavalier-xge.md\|Cavalier]]                                               | 8     | [[The World/Settlements/Port 7.md\|Port 7]]               | Alive  |
+| [[_Players and PCs/PCs/Trunko.md\|Trunko]]                                                           | Thorr  | Loxodon                                                    | [[z_assets/CLI/classes/monk.md\|Monk]]                     | \-                                                                                                       | 2     | [[The World/POI/Velmont Keep.md\|Velmont Keep]]           | \-     |
+| [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]]                                     | Toplis | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | [[z_assets/CLI/classes/fighter-cavalier-xge.md\|Cavalier]]                                               | 8     | [[The World/Settlements/Port 7.md\|Port 7]]               | Alive  |
 | [[_Players and PCs/PCs/Vladmir Rykov.md\|Vladmir Rykov]]                                             | Igi    | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]            | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | [[z_assets/CLI/classes/barbarian-path-of-the-ancestral-guardian-xge.md\|Path of the Ancestral Guardian]] | 5     | [[The World/Settlements/Rykov Hold.md\|Rykov Hold]]       | Alive  |
 | [[_Players and PCs/PCs/Volgin Rykov.md\|Volgin Rykov]]                                               | Toplis | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]            | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | [[z_assets/CLI/classes/barbarian-path-of-the-storm-herald-xge.md\|Path of the Storm Herald]]             |       | [[The World/Settlements/Rykov Hold.md\|Rykov Hold]]       | Alive  |
 | [[_Players and PCs/PCs/Xiān Wáng Zuò.md\|Xiān Wáng Zuò]]                                             | Jham   | [[z_assets/CLI/races/yuan-ti-mpmm.md\|Yuan-Ti]]            | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-life-domain.md\|Life Domain]]                                              | 6     | [[The World/Settlements/Port Meridian.md\|Port Meridian]] | Alive  |
@@ -68,54 +68,54 @@ modified: 2026-12-04T17:06:45.664Z
 
 | Player | Character                                                                                            | Class                                                      | Level |
 | ------ | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- | ----- |
-| DQ     | [[_Players and PCs/PCs/Omisha.md\|Omisha]]                                                           | Cleric                                                     | 9     |
-| Gab    | [[_Players and PCs/PCs/Duriks.md\|Duriks]]                                                           | Bard                                                       | 2     |
-| Igi    | [[_Players and PCs/PCs/Bartholomeus.md\|Bartholomeus]]                                               | Wizard                                                     | 9     |
+| DQ     | [[_Players and PCs/PCs/Omisha.md\|Omisha]]                                                           | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 9     |
+| Gab    | [[_Players and PCs/PCs/Duriks.md\|Duriks]]                                                           | [[z_assets/CLI/classes/bard.md\|Bard]]                     | 2     |
+| Igi    | [[_Players and PCs/PCs/Bartholomeus.md\|Bartholomeus]]                                               | [[z_assets/CLI/classes/wizard.md\|Wizard]]                 | 9     |
 | Igi    | [[_Players and PCs/PCs/Copernicus.md\|Copernicus]]                                                   | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]]       | 11    |
 | Igi    | [[_Players and PCs/PCs/Franklyn Woo.md\|Franklyn Woo]]                                               | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | 7     |
-| Igi    | [[_Players and PCs/PCs/Jace of the Hidden Valley.md\|Jace of the Hidden Valley]]                     | Monk                                                       | 9     |
-| Igi    | [[_Players and PCs/PCs/Rook Sandstone.md\|Rook Sandstone]]                                           | Paladin                                                    | 8     |
+| Igi    | [[_Players and PCs/PCs/Jace of the Hidden Valley.md\|Jace of the Hidden Valley]]                     | [[z_assets/CLI/classes/monk.md\|Monk]]                     | 9     |
+| Igi    | [[_Players and PCs/PCs/Rook Sandstone.md\|Rook Sandstone]]                                           | [[z_assets/CLI/classes/paladin.md\|Paladin]]               | 8     |
 | Igi    | [[_Players and PCs/PCs/Vladmir Rykov.md\|Vladmir Rykov]]                                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 5     |
 | Jet    | [[_Players and PCs/PCs/Kale.md\|Kale]]                                                               | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | 20    |
 | Jham   | [[_Players and PCs/PCs/Ariqun.md\|Ariqun]]                                                           | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]]       | 12    |
 | Jham   | [[_Players and PCs/PCs/Sergey Rykov.md\|Sergey Rykov]]                                               | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 5     |
 | Jham   | [[_Players and PCs/PCs/Xiān Wáng Zuò.md\|Xiān Wáng Zuò]]                                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 6     |
-| Jib    | [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]]                                     | Warlock                                                    | 9     |
+| Jib    | [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]]                                     | [[z_assets/CLI/classes/warlock.md\|Warlock]]               | 9     |
 | Jib    | [[_Players and PCs/PCs/Nanduin.md\|Nanduin]]                                                         | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]]             | 8     |
 | Leo    | [[_Players and PCs/PCs/Dirge.md\|Dirge]]                                                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 20    |
-| Leo    | [[_Players and PCs/PCs/Hjalmar Tordorroch.md\|Hjalmar Tordorroch]]                                   | Bard                                                       | 5     |
+| Leo    | [[_Players and PCs/PCs/Hjalmar Tordorroch.md\|Hjalmar Tordorroch]]                                   | [[z_assets/CLI/classes/bard.md\|Bard]]                     | 5     |
 | Leo    | [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]                                     | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | 10    |
 | Leo    | [[_Players and PCs/PCs/Maya intra Meti.md\|Maya intra Meti]]                                         | [[z_assets/CLI/classes/wizard.md\|Wizard]]                 | 6     |
-| Leo    | [[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain.md\|Seven Solemn Sun Fells The Mountain]] | Cleric                                                     | 8     |
+| Leo    | [[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain.md\|Seven Solemn Sun Fells The Mountain]] | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 8     |
 | Mia    | [[_Players and PCs/PCs/Alyx Featherpaw.md\|Alyx Featherpaw]]                                         | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | 6     |
 | Mia    | [[_Players and PCs/PCs/Barney Soggybottom.md\|Barney Soggybottom]]                                   | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | 5     |
 | Mia    | [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]]                     | [[z_assets/CLI/classes/druid.md\|Druid]]                   | 9     |
 | Mia    | [[_Players and PCs/PCs/Tatiana Rykov.md\|Tatiana Rykov]]                                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           |       |
-| Pando  | [[_Players and PCs/PCs/Cad Cloudpaw.md\|Cad Cloudpaw]]                                               | Ranger                                                     | 8     |
+| Pando  | [[_Players and PCs/PCs/Cad Cloudpaw.md\|Cad Cloudpaw]]                                               | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | 8     |
 | Pando  | [[_Players and PCs/PCs/Dakresh.md\|Dakresh]]                                                         | [[z_assets/CLI/classes/warlock.md\|Warlock]]               | 6     |
 | Pando  | [[_Players and PCs/PCs/Exorian.md\|Exorian]]                                                         | Accursed                                                   | 10    |
 | Pando  | [[_Players and PCs/PCs/Professor Ebon Shwa.md\|Professor Ebon Shwa]]                                 | Scholar                                                    | 3     |
 | Pando  | [[_Players and PCs/PCs/Thawne.md\|Thawne]]                                                           | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | 20    |
-| Pao    | [[_Players and PCs/PCs/Jack Cole.md\|Jack Cole]]                                                     | Sorcerer                                                   | 3     |
-| Rio    | [[_Players and PCs/PCs/Delilah Honeybunch.md\|Delilah Honeybunch]]                                   | Artificer                                                  | 2     |
+| Pao    | [[_Players and PCs/PCs/Jack Cole.md\|Jack Cole]]                                                     | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]]             | 3     |
+| Rio    | [[_Players and PCs/PCs/Delilah Honeybunch.md\|Delilah Honeybunch]]                                   | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]]       | 2     |
 | Rio    | [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                                                 | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 10    |
 | Rio    | [[_Players and PCs/PCs/Zlya Grimer.md\|Zlya Grimer]]                                                 | [[z_assets/CLI/classes/warlock.md\|Warlock]]               | 20    |
 | Thea   | [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                                                 | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]]             | 9     |
 | Thea   | [[_Players and PCs/PCs/Lilix Malorum.md\|Lilix Malorum]]                                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 20    |
-| Thea   | [[_Players and PCs/PCs/Nakia.md\|Nakia]]                                                             | Barbarian                                                  | 10    |
+| Thea   | [[_Players and PCs/PCs/Nakia.md\|Nakia]]                                                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 10    |
 | Thea   | [[_Players and PCs/PCs/Petal Bramblefoot.md\|Petal Bramblefoot]]                                     | [[fighter\|Fighter]]/[[z_assets/CLI/classes/druid\|Druid]] | 6     |
 | Thorr  | [[_Players and PCs/PCs/Ashtaron Vire.md\|Ashtaron Vire]]                                             | Sorcadin                                                   | 20    |
 | Thorr  | [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                                                   | [[z_assets/CLI/classes/wizard.md\|Wizard]]                 | 9     |
 | Thorr  | [[_Players and PCs/PCs/Ovo.md\|Ovo]]                                                                 | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | 10    |
-| Thorr  | [[_Players and PCs/PCs/Selendis Dawnwhisper.md\|Selendis Dawnwhisper]]                               | Ranger                                                     | 10    |
+| Thorr  | [[_Players and PCs/PCs/Selendis Dawnwhisper.md\|Selendis Dawnwhisper]]                               | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | 10    |
 | Thorr  | [[_Players and PCs/PCs/Stanislav Rykov.md\|Stanislav Rykov]]                                         | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 5     |
-| Thorr  | [[_Players and PCs/PCs/Trunko.md\|Trunko]]                                                           | Monk                                                       | 2     |
+| Thorr  | [[_Players and PCs/PCs/Trunko.md\|Trunko]]                                                           | [[z_assets/CLI/classes/monk.md\|Monk]]                     | 2     |
 | Thorr  | [[_Players and PCs/PCs/Yuri Skorinov.md\|Yuri Skorinov]]                                             | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | 6     |
-| TJ     | [[_Players and PCs/PCs/Brocc.md\|Brocc]]                                                             | Barbarian                                                  | 8     |
-| TJ     | [[_Players and PCs/PCs/Jamila.md\|Jamila]]                                                           | Barbarian                                                  | 10    |
+| TJ     | [[_Players and PCs/PCs/Brocc.md\|Brocc]]                                                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 8     |
+| TJ     | [[_Players and PCs/PCs/Jamila.md\|Jamila]]                                                           | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 10    |
 | TJ     | [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]                                               | [[z_assets/CLI/classes/bard.md\|Bard]]                     | 9     |
-| TJ     | [[_Players and PCs/PCs/Robo-Brocc.md\|Robo-Brocc]]                                                   | Paladin-Sorcerer                                           | 9     |
-| Toplis | [[_Players and PCs/PCs/Alistair Vael.md\|Alistair Vael]]                                             | Barbarian                                                  | 10    |
+| TJ     | [[_Players and PCs/PCs/Robo-Brocc.md\|Robo-Brocc]]                                                   | [[paladin\|Paladin]]-[[sorcerer\|Sorcerer]]                | 9     |
+| Toplis | [[_Players and PCs/PCs/Alistair Vael.md\|Alistair Vael]]                                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 10    |
 | Toplis | [[_Players and PCs/PCs/Grandpa Joe.md\|Grandpa Joe]]                                                 | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | 6     |
 | Toplis | [[_Players and PCs/PCs/Igvar.md\|Igvar]]                                                             | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | 10    |
 | Toplis | [[_Players and PCs/PCs/Manny the Manotaur.md\|Manny the Manotaur]]                                   | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 6     |
@@ -190,7 +190,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Jib|Changeling|Warlock|9|-|
+|Jib|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|[[z_assets/CLI/classes/warlock\|Warlock]]|9|-|
 
 ### [[_Players and PCs/PCs/Alistair Vael|Alistair Vael]]
 
@@ -198,7 +198,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Toplis|Human|Barbarian|10|-|
+|Toplis|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/barbarian\|Barbarian]]|10|-|
 
 ### [[_Players and PCs/PCs/Alyx Featherpaw|Alyx Featherpaw]]
 
@@ -206,7 +206,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Mia|[[z_assets/CLI/races/tabaxi-mpmm\|Tabaxi]]|[[z_assets/CLI/classes/rogue\|Rogue]]|6|-|
+|Mia|[[z_assets/CLI/races/tabaxi-mpmm\|Tabaxi]]|[[z_assets/CLI/classes/rogue\|Rogue]]|6|Alive|
 
 ### [[_Players and PCs/PCs/Ariqun|Ariqun]]
 
@@ -230,7 +230,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Mia|Human|[[z_assets/CLI/classes/ranger\|Ranger]]|5|Alive|
+|Mia|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/ranger\|Ranger]]|5|Alive|
 
 ### [[_Players and PCs/PCs/Bartholomeus|Bartholomeus]]
 
@@ -238,7 +238,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Igi|Unknown|Wizard|9|-|
+|Igi|Unknown|[[z_assets/CLI/classes/wizard\|Wizard]]|9|-|
 
 ### [[_Players and PCs/PCs/Brocc|Brocc]]
 
@@ -246,7 +246,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|TJ|Gnome|Barbarian|8|-|
+|TJ|[[z_assets/CLI/races/gnome\|Gnome]]|[[z_assets/CLI/classes/barbarian\|Barbarian]]|8|-|
 
 ### [[_Players and PCs/PCs/Cad Cloudpaw|Cad Cloudpaw]]
 
@@ -254,7 +254,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Pando|Harengon|Ranger|8|-|
+|Pando|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|[[z_assets/CLI/classes/ranger\|Ranger]]|8|-|
 
 ### [[_Players and PCs/PCs/Copernicus|Copernicus]]
 
@@ -278,7 +278,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Rio|Pixie|Artificer|2|-|
+|Rio|Pixie|[[z_assets/CLI/classes/artificer-tce\|Artificer]]|2|-|
 
 ### [[_Players and PCs/PCs/Dirge|Dirge]]
 
@@ -294,7 +294,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Gab|Dwarf|Bard|2|-|
+|Gab|[[z_assets/CLI/races/dwarf\|Dwarf]]|[[z_assets/CLI/classes/bard\|Bard]]|2|-|
 
 ### [[_Players and PCs/PCs/Professor Ebon Shwa|Professor Ebon Shwa]]
 
@@ -302,7 +302,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Pando|Halfling|Scholar|3|-|
+|Pando|[[z_assets/CLI/races/halfling\|Halfling]]|Scholar|3|-|
 
 ### [[_Players and PCs/PCs/Exorian|Exorian]]
 
@@ -326,7 +326,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Toplis|Human|[[z_assets/CLI/classes/rogue\|Rogue]]|6|Alive|
+|Toplis|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/rogue\|Rogue]]|6|Alive|
 
 ### [[_Players and PCs/PCs/Hana of the Hidden Valley|Hana of the Hidden Valley]]
 
@@ -334,7 +334,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Mia|Half-Elf|[[z_assets/CLI/classes/druid\|Druid]]|9|-|
+|Mia|[[z_assets/CLI/races/half-elf\|Half-Elf]]|[[z_assets/CLI/classes/druid\|Druid]]|9|-|
 
 ### [[_Players and PCs/PCs/Helga Rykov|Helga Rykov]]
 
@@ -350,7 +350,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Leo|Human|Bard|5|Alive|
+|Leo|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/bard\|Bard]]|5|Alive|
 
 ### [[_Players and PCs/PCs/Igvar|Igvar]]
 
@@ -366,7 +366,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Igi|Half-Elf|Monk|9|-|
+|Igi|[[z_assets/CLI/races/half-elf\|Half-Elf]]|[[z_assets/CLI/classes/monk\|Monk]]|9|-|
 
 ### [[_Players and PCs/PCs/Jack Cole|Jack Cole]]
 
@@ -374,7 +374,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Pao|Human|Sorcerer|3|-|
+|Pao|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/sorcerer\|Sorcerer]]|3|-|
 
 ### [[_Players and PCs/PCs/Jamila|Jamila]]
 
@@ -382,7 +382,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|TJ|Half-Orc|Barbarian|10|-|
+|TJ|[[z_assets/CLI/races/half-orc\|Half-Orc]]|[[z_assets/CLI/classes/barbarian\|Barbarian]]|10|-|
 
 ### [[_Players and PCs/PCs/John Faruz|John Faruz]]
 
@@ -390,7 +390,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Thorr|Human-[[aasimar-mpmm\|Aasimar]]|[[z_assets/CLI/classes/wizard\|Wizard]]|9|-|
+|Thorr|[[human\|Human]]-[[aasimar-mpmm\|Aasimar]]|[[z_assets/CLI/classes/wizard\|Wizard]]|9|-|
 
 ### [[_Players and PCs/PCs/Kale|Kale]]
 
@@ -406,7 +406,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Leo|Human|[[z_assets/CLI/classes/rogue\|Rogue]]|10|-|
+|Leo|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/rogue\|Rogue]]|10|-|
 
 ### [[_Players and PCs/PCs/Leda Swanec|Leda Swanec]]
 
@@ -446,7 +446,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Thea|Orc|Barbarian|10|-|
+|Thea|[[z_assets/CLI/races/orc-mpmm\|Orc]]|[[z_assets/CLI/classes/barbarian\|Barbarian]]|10|-|
 
 ### [[_Players and PCs/PCs/Nanduin|Nanduin]]
 
@@ -462,7 +462,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|DQ|Aasimar|Cleric|9|-|
+|DQ|[[z_assets/CLI/races/aasimar-mpmm\|Aasimar]]|[[z_assets/CLI/classes/cleric\|Cleric]]|9|-|
 
 ### [[_Players and PCs/PCs/Ovo|Ovo]]
 
@@ -494,13 +494,13 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|TJ|Construct|Paladin-Sorcerer|9|-|
+|TJ|Construct|[[paladin\|Paladin]]-[[sorcerer\|Sorcerer]]|9|-|
 
 ### [[_Players and PCs/PCs/Rook Sandstone|Rook Sandstone]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Igi|Earth Genasi|Paladin|8|-|
+|Igi|[[z_assets/CLI/races/genasi-earth-mpmm\|Earth Genasi]]|[[z_assets/CLI/classes/paladin\|Paladin]]|8|-|
 
 ### [[_Players and PCs/PCs/Selendis Dawnwhisper|Selendis Dawnwhisper]]
 
@@ -508,7 +508,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Thorr|Eladrin|Ranger|10|-|
+|Thorr|[[z_assets/CLI/races/eladrin-mpmm\|Eladrin]]|[[z_assets/CLI/classes/ranger\|Ranger]]|10|-|
 
 ### [[_Players and PCs/PCs/Sergey Rykov|Sergey Rykov]]
 
@@ -522,7 +522,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Leo|Dragonborn|Cleric|8|-|
+|Leo|[[z_assets/CLI/races/dragonborn\|Dragonborn]]|[[z_assets/CLI/classes/cleric\|Cleric]]|8|-|
 
 ### [[_Players and PCs/PCs/Stanislav Rykov|Stanislav Rykov]]
 
@@ -554,7 +554,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Thorr|Loxodon|Monk|2|-|
+|Thorr|Loxodon|[[z_assets/CLI/classes/monk\|Monk]]|2|-|
 
 ### [[_Players and PCs/PCs/Valor Strongheart|Valor Strongheart]]
 
@@ -562,7 +562,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
-|Toplis|Human|[[z_assets/CLI/classes/fighter\|Fighter]]|8|Alive|
+|Toplis|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/fighter\|Fighter]]|8|Alive|
 
 ### [[_Players and PCs/PCs/Vladmir Rykov|Vladmir Rykov]]
 
